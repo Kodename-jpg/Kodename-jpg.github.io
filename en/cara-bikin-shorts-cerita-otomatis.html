@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Google Tag Manager -->
+    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer','GTM-TKZ69BJN');</script>
+    <!-- End Google Tag Manager -->
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-E8PLTTEFKX"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'G-E8PLTTEFKX');
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>How to Make Automated Story YouTube Shorts (Stickman + TTS) — Kodename JPG</title>
+    <meta name="description" content="How to make automated story YouTube Shorts: write a script with a twist, narrate it with TTS, add word-by-word SRT subtitles, animate a stickman, render vertical 9:16, and normalize loudness to −14 LUFS before uploading.">
+    <meta name="robots" content="index, follow">
+    <meta name="author" content="Febriyan">
+    <link rel="canonical" href="https://kodename-jpg.github.io/en/cara-bikin-shorts-cerita-otomatis.html">
+    <link rel="alternate" hreflang="id" href="https://kodename-jpg.github.io/cara-bikin-shorts-cerita-otomatis.html">
+    <link rel="alternate" hreflang="en" href="https://kodename-jpg.github.io/en/cara-bikin-shorts-cerita-otomatis.html">
+    <link rel="alternate" hreflang="x-default" href="https://kodename-jpg.github.io/cara-bikin-shorts-cerita-otomatis.html">
+    <!-- TODO AdSense: tempel kode verifikasi AdSense (ca-pub-...) di sini setelah akun disetujui. Jangan isi ID palsu. -->
+    <meta property="og:title" content="How to Make Automated Story YouTube Shorts (Stickman + TTS) — Kodename JPG">
+    <meta property="og:description" content="How to make automated story YouTube Shorts: write a script with a twist, narrate it with TTS, add word-by-word SRT subtitles, animate a stickman, render vertical 9:16, and normalize loudness to −14 LUFS before uploading.">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Kodename JPG">
+    <meta property="og:url" content="https://kodename-jpg.github.io/en/cara-bikin-shorts-cerita-otomatis.html">
+    <meta property="og:image" content="https://kodename-jpg.github.io/img/og-image.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Kodename JPG — Linux, Web & AI Agent Tutorials">
+    <meta property="og:locale" content="en_US">
+    <meta property="article:published_time" content="2026-11-30">
+    <meta property="article:modified_time" content="2026-11-30">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Libre+Bodoni:wght@500;600;700&family=Public+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/css/style.css">
+    <script>
+        /* Terapkan tema (siang/malam) sebelum halaman digambar, biar tidak berkedip */
+        (function () {
+            try {
+                var t = localStorage.getItem('kodename-theme');
+                if (t !== 'light' && t !== 'dark') {
+                    t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+                }
+                document.documentElement.setAttribute('data-theme', t);
+            } catch (e) {}
+        })();
+    </script>
+<script>
+/* Auto-detect language: redirect to the Indonesian version for Indonesian browsers */
+(function () {
+    try {
+        if (new URLSearchParams(location.search).get('lang')) return;
+        if (localStorage.getItem('site-lang')) return;
+        var lang = (navigator.language || navigator.userLanguage || 'en').toLowerCase();
+        if (lang.indexOf('id') === 0 || lang.indexOf('in') === 0) {
+            var path = location.pathname.replace(/^\/en\//, '');
+            location.replace('/' + path);
+        }
+    } catch (e) {}
+})();
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "How to Make Automated Story YouTube Shorts (Stickman + TTS)",
+  "description": "How to make automated story YouTube Shorts: write a script with a twist, narrate it with TTS, add word-by-word SRT subtitles, animate a stickman, render vertical 9:16, and normalize loudness to −14 LUFS before uploading.",
+  "url": "https://kodename-jpg.github.io/en/cara-bikin-shorts-cerita-otomatis.html",
+  "datePublished": "2026-11-30",
+  "dateModified": "2026-11-30",
+  "inLanguage": "en",
+  "author": {
+    "@type": "Person",
+    "name": "Febriyan",
+    "url": "https://github.com/Kodename-jpg"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Kodename JPG",
+    "url": "https://kodename-jpg.github.io"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://kodename-jpg.github.io/en/cara-bikin-shorts-cerita-otomatis.html"
+  }
+}
+</script>
+</head>
+
+<body>
+    <!-- Google Tag Manager (noscript) -->
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-TKZ69BJN"
+    height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+    <!-- End Google Tag Manager (noscript) -->
+    <header class="topbar">
+    <div class="wrap topbar-inner">
+        <a class="brand" href="/en/" aria-label="Kodename JPG — Home">
+            <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><rect x="2" y="4" width="20" height="16" rx="3" stroke="currentColor" stroke-width="1.8"/><path d="m7 9 3 3-3 3M12 15h5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            <span class="brand-name">Kodename JPG</span>
+        </a>
+        <nav class="mainnav" aria-label="Main navigation">
+            <button onclick="myFunction()" class="dropbtn menu-btn" type="button" aria-label="Open menu" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span>Menu</span></button>
+            <div id="myDropdown" class="dropdown-content nav-links">
+                <a href="/en/">Home</a>
+                <a href="/en/tutorial.html" class="active">Tutorial</a>
+                <a href="/en/arsip.html">Archive</a>
+                <a href="/en/tentang.html">About</a>
+                <a href="/en/proyek.html">Projects</a>
+                <a href="/en/search.html">Search</a>
+            </div>
+        </nav>
+        <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Switch to dark mode" title="Switch to dark mode"><svg class="icon-moon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 13.5A8.5 8.5 0 0 1 10.5 4 8.5 8.5 0 1 0 20 13.5Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg><svg class="icon-sun" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.8"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button>
+        <div class="lang-switch" role="group" aria-label="Choose language"><a href="/cara-bikin-shorts-cerita-otomatis.html" lang="id" onclick="try{localStorage.setItem('site-lang','id')}catch(e){}">ID</a><span class="lang-sep" aria-hidden="true">|</span><span class="lang-active" aria-current="true">EN</span></div>
+    </div>
+</header>
+<div class="container">
+
+<main class="page">
+    <div class="content-box">
+        <br>
+        <h1><b>How to Make Automated Story YouTube Shorts (Stickman + TTS)</b></h1>
+        </br>
+        <p class="tutorial-meta">Written: Nov 30, 2026 · Level: Beginner · Category: Video</p>
+        <br><a href="/en/">Home</a> > <a href="/en/tutorial.html">Tutorial</a> > How to Make Automated Story YouTube Shorts (Stickman + TTS)</br>
+        <button class="accordion">Article List</button>
+        <div class="panel">
+            <b>Archive</b>
+            <hr class="dashed"/><br>
+            <ul class="archive-list">
+                <li><a href="/en/instal-apache-mysql-php-phpmyadmin-di-archlinux.html">Install Apache, MySQL, PHP and phpMyAdmin on Archlinux</a> <span class="archive-date">2021</span></li>
+                <li><a href="/en/konfigurasi-virtual-host-apache-server-di-archlinux.html">Configure an Apache Virtual Host Server on ArchLinux</a> <span class="archive-date">Jun 12, 2021</span></li>
+                <li><a href="/en/cara-deploy-blog-statis-ke-github-pages.html">How to Deploy a Static Blog to GitHub Pages</a> <span class="archive-date">Nov 17, 2026</span></li>
+                <li><a href="/en/cara-daftar-make-fun-dengan-agent.html">How to Sign Up for make.fun with an Agent and Let the Agent Find Bounties on Its Own</a> <span class="archive-date">Nov 17, 2026</span></li>
+                <li><a href="/en/cara-berburu-bug-bounty-dengan-agentic-bug-hunter.html">How to Hunt Bug Bounties with Agentic-Bug-Hunter (Free, Local AI)</a> <span class="archive-date">Nov 18, 2026</span></li>
+                <li><a href="/en/cara-pasang-google-analytics-4-dan-tag-manager-di-blog-statis.html">How to Install Google Analytics 4 and Tag Manager on a Static Blog</a> <span class="archive-date">Nov 26, 2026</span></li>
+                <li><a href="/en/cara-optimasi-seo-blog-github-pages.html">How to Optimize SEO for a GitHub Pages Blog</a> <span class="archive-date">Nov 26, 2026</span></li>
+                <li><a href="/en/cara-ikut-bounty-make-fun-pakai-ai-agent.html">How to Join make.fun Bounties with an AI Agent</a> <span class="archive-date">Nov 26, 2026</span></li>
+                <li><a href="/en/cara-bikin-bot-tank-battle-training.html">How to Build a Tank Bot on battle.training</a> <span class="archive-date">Nov 26, 2026</span></li>
+                <li><a href="/en/cara-bikin-usb-bootable-ventoy.html">How to Make a Bootable Ventoy USB (Detected on Phones and Laptops)</a> <span class="archive-date">Nov 26, 2026</span></li>
+                <li><a href="/en/rekomendasi-linux-ringan-untuk-laptop-lama.html">Small and Lightweight Linux ISOs for Old Laptops (Potato PCs)</a> <span class="archive-date">Nov 28, 2026</span></li>
+                <li><a href="/en/ollama-open-webui-laptop-kentang.html">Local AI on Linux: Ollama + Open WebUI on a Potato Laptop (CPU Only)</a> <span class="archive-date">Nov 28, 2026</span></li>
+                <li><a href="/en/akses-ai-lokal-dari-hp-cloudflare-tunnel.html">Accessing Local AI from Your Phone via LAN &amp; Cloudflare Tunnel</a> <span class="archive-date">Nov 28, 2026</span></li>
+                <li><a href="/en/rag-lokal-dokumen-pribadi-open-webui.html">Building a Private Document Search Web App (Local RAG) with Open WebUI</a> <span class="archive-date">Nov 28, 2026</span></li>
+                <li><a href="/en/cara-mint-nft-gratis-di-bsc-dengan-aman.html">How to Mint Free NFTs on BSC Safely</a> <span class="archive-date">Nov 30, 2026</span></li>
+                <li><a href="/en/cara-bikin-shorts-cerita-otomatis.html">How to Make Automated Story YouTube Shorts (Stickman + TTS)</a> <span class="archive-date">Nov 30, 2026</span></li>
+            </ul>
+        </div>
+        <br>
+        A story Short is a short video, under three minutes, that tells one short story with a single twist at the end — and it can all be made without ever appearing on camera. The narration is read by a synthetic voice (TTS, <i>text-to-speech</i>), the visuals are simple stickman animation, and the subtitles appear word by word in sync with the narration. Once the pipeline is set up properly, one story can go through the same workflow from script to upload.
+        <br>Why stickman and TTS? Because they remove the two biggest barriers to making videos: you don't need to know how to draw, and you don't need to record your own voice. A consistent stickman style becomes the channel's signature — viewers recognize your videos from the art style, not from your face. This tutorial walks through the full pipeline, step by step, from script to upload and scheduling.
+        <br><h2><b>Pipeline Overview</b></h2>
+        <hr class="dashed"/></br>
+        <div class="tutorial-img">
+            <img src="/img/en/diagram-shorts-pipeline.svg" alt="Automated story Shorts pipeline flow: write the script, TTS narration, SRT subtitles, stickman animation, render the video, then upload and schedule"/>
+            <p class="img-caption">Figure 1: The six-step pipeline — work in order, don't jump to rendering before the script and audio are done.</p>
+        </div>
+        <br>The pipeline has six steps: write the script, turn the script into voice narration with TTS, create word-by-word <code>.srt</code> subtitles, animate the stickman scene by scene, render a vertical video, then upload on a consistent schedule. The order matters: the script sets the audio length, the audio sets the subtitle timing, and the subtitles set the animation pace. If one step is done carelessly, the next ones suffer too.
+        <br><h2><b>Step 1: Write the Script</b></h2>
+        <hr class="dashed"/></br>
+        <br>Every good story Short starts with a short, sharp script. One story, one main character, one conflict, and one twist at the end. Don't squeeze two twists or two conflicts into a single video — Shorts viewers have only a few seconds to decide whether to keep watching or <i>scroll</i> past.
+        <br><b>Open with a 2–3 second hook.</b> The first sentence has to make viewers curious. Not an introduction ("Hi, today I want to tell you a story..."), but a line that drops straight into the problem: "The clockmaker could steal time — and he had just stolen mine." A good hook is a promise: viewers stay because they want to know what happens next.
+        <br><b>Just one twist.</b> The twist is the moment the story turns in an unexpected direction — for example, the character who seemed to be the helper turns out to be the cause of the problem. Place the twist in the final third of the story, then close with a single short sentence. If the twist needs a long explanation, the script is too complicated: cut it, don't explain it.
+        <br><b>Keep it short.</b> For a Short, aim for a script that reads aloud in about 60–90 seconds. That's roughly 150–220 words, depending on the narration speed. A script longer than that usually has scenes that can be cut. Read your script out loud before moving on: if a sentence feels rambling when spoken, viewers will feel it too.
+        <div class="callout tip">
+            <b>Tip:</b> Write the script directly in spoken language, not formal written language. Short sentences, everyday words, and one idea per sentence sound far better through TTS than long, nested sentences.
+        </div>
+        <br><h2><b>Step 2: TTS Narration</b></h2>
+        <hr class="dashed"/></br>
+        <br>TTS turns the script into a narration audio file. Pick one voice and use it for every video — the voice is part of the channel's identity, just like the art style. Switching voices from video to video makes the channel feel inconsistent, and loyal viewers will be confused.
+        <br><b>Render one full take.</b> Don't render the narration sentence by sentence and stitch it together — the joins almost always show: uneven pauses, shifting intonation, and volume that goes up and down. Render the entire script in a single pass, then cut the result to match the scenes. That way the rhythm and tone stay in one flow from start to finish.
+        <br><b>Avoid odd punctuation.</b> TTS reads what is written, punctuation included. Marks like "…" (ellipsis) are often read as an overlong pause or spoken strangely, and symbols such as <code>*</code>, <code>#</code>, or <code>/</code> can be read aloud as words. Clean the script of all of them before rendering: replace "…" with a comma or a plain period, and spell out numbers in words when TTS misreads them (for example, "06:00" as "six in the morning").
+        <br><b>Listen to the render before moving on.</b> Check three things: any mispronounced word, any pause that drags too long mid-sentence, and any part where the tone sounds flat at a moment that should feel tense. Fix the script, not the audio — editing the script and re-rendering is far faster than patching an audio file.
+        <br><h2><b>Step 3: Word-by-Word SRT Subtitles</b></h2>
+        <hr class="dashed"/></br>
+        <br>Subtitles on a story Short are more than text at the bottom of the screen — word-by-word subtitles (each word appearing exactly as it is spoken) let viewers watching on mute follow the story, and keep viewers with sound on focused. These subtitles come from an <code>.srt</code> file timed to the narration audio.
+        <br>The <code>.srt</code> format is simple: a sequence number, a start and end time range, then the text. Here are the first two lines of a subtitle file:
+        <div class="c">
+            1<br>
+            00:00:00,000 --&gt; 00:00:01,500<br>
+            Once, there was a clockmaker<br>
+            <br>
+            2<br>
+            00:00:01,500 --&gt; 00:00:03,000<br>
+            who could steal time.
+        </div>
+        <br>For word-by-word subtitles, each word gets its own timing — so one line holds only one or two words. The key is synchronization: listen to the audio while checking the subtitles, and shift the timing whenever a word appears too early or too late. Subtitles off by even half a second already feel distracting.
+        <div class="callout warning">
+            <b>Warning:</b> Don't let the subtitles cover a face or an important movement in the animation. Keep them in the same spot in every video — usually lower center — so viewers never have to hunt for the text in each scene.
+        </div>
+        <br><h2><b>Step 4: Stickman Animation</b></h2>
+        <hr class="dashed"/></br>
+        <br>A stickman is a simple line figure — a round head, a body and limbs drawn as lines — and that simplicity is its strength: you can draw one scene in minutes, and viewers focus on the story, not on the details of the drawing.
+        <br><b>One style for every video.</b> Set your style once — line thickness, colors, head shape, and background — then keep using it. A consistent style makes your videos instantly recognizable in the feed, even before viewers read the title. If the style changes in every video, your channel looks like a random collection of clips.
+        <br><b>One scene per part of the script.</b> Break the script into small scenes: each change of location, new character, or key moment gets its own scene. One scene usually lasts 3–8 seconds. Don't leave a single scene still for too long — if nothing moves for more than a few seconds, viewers think the video is frozen.
+        <br><b>Simple but meaningful movement.</b> A stickman needs no complex animation: head turns, footsteps, and hand gestures are enough to convey emotion. Focus the movement on story moments — the character who is startled, who runs, who points — not on random motion unrelated to the script.
+        <br><h2><b>Step 5: Render the Video</b></h2>
+        <hr class="dashed"/></br>
+        <div class="tutorial-img">
+            <img src="/img/en/diagram-shorts-format.svg" alt="Video format comparison: vertical 9:16 for videos up to 3 minutes (Shorts) and horizontal 16:9 for long videos over 3 minutes"/>
+            <p class="img-caption">Figure 2: Format follows length — Shorts are vertical, long videos are horizontal.</p>
+        </div>
+        <br>Rendering is the process of combining the animation, narration audio, subtitles, and background music into a single <code>.mp4</code> video file. The two things that matter most at this step are format and consistency.
+        <br><b>Vertical 9:16 for videos up to 3 minutes.</b> Shorts are watched on phones held upright, so render at a <code>9:16</code> ratio (for example <code>1080x1920</code> pixels). A horizontal video forced into Shorts shows up small with empty space above and below — viewers scroll past immediately.
+        <br><b>Horizontal 16:9 for long videos over 3 minutes.</b> Once the length passes 3 minutes, your video falls into the long-video category, and the right format is <code>16:9</code> (for example <code>1920x1080</code>). The rule is simple: up to 3 minutes vertical, over 3 minutes horizontal.
+        <br><b>A series keeps one format.</b> If you make a story series across episodes, every episode uses the same format so the channel looks uniform. Don't mix vertical and horizontal within one series.
+        <div class="callout tip">
+            <b>Tip:</b> Render one video to completion before starting the next render. Renders running at the same time compete for memory and CPU — the result can fail halfway or even crash the laptop.
+        </div>
+        <br><h2><b>Step 6: Normalize Loudness to −14 LUFS</b></h2>
+        <hr class="dashed"/></br>
+        <div class="tutorial-img">
+            <img src="/img/en/diagram-shorts-loudness.svg" alt="Loudness normalization flow: compress the audio, limit peaks below 0 dB, raise the gain, until the −14 LUFS target is reached, then measure per segment"/>
+            <p class="img-caption">Figure 3: Three steps to −14 LUFS — measure per segment, not once at the end.</p>
+        </div>
+        <br>Loudness is how loud audio sounds to the human ear — not just how high its peaks are. YouTube normalizes every video to around −14 LUFS (<i>Loudness Units Full Scale</i>), so a video that is too quiet gets turned down by YouTube, and one that is too loud gets forcefully compressed until it sounds crushed. To make your audio sound as loud as other videos, normalize it before uploading.
+        <br><b>Step 1: Compress the audio.</b> A compressor evens out volume differences: parts that are too loud come down, parts that are too quiet come up. The result is narration that sounds even from start to finish, with no word suddenly disappearing or exploding.
+        <br><b>Step 2: Limit the peaks.</b> A limiter keeps audio peaks below <code>0 dB</code> to prevent <i>clipping</i> — a harsh distortion that can't be fixed after rendering. Without a limiter, a single word that is too loud can ruin the whole video.
+        <br><b>Step 3: Raise the gain to the target.</b> After compressing and limiting, raise the overall gain until the integrated loudness reaches −14 LUFS. Measure with a <i>loudness meter</i> — don't rely on your ears, because ears adapt quickly and deceive you.
+        <br><b>Measure per segment, not once at the end.</b> Normalization must be measured per segment after rendering, not only at the start of the process. Multi-segment narration can have different loudness in each part — measure every segment, and fix any that miss before calling the video done.
+        <div class="callout warning">
+            <b>Warning:</b> Don't push the gain past the target just to sound "louder". YouTube will turn it back down, and all that's left is the distortion from a limiter working too hard.
+        </div>
+        <br><h2><b>Step 7: Upload, Schedule, and CTA</b></h2>
+        <hr class="dashed"/></br>
+        <br>A finished video still needs to be uploaded the right way. Three decisions matter at this step: when to upload, how many per day, and what to ask of viewers.
+        <br><b>Upload in the morning: 06:00 or 08:00 WIB.</b> A morning schedule gives the video a full day to gather viewers before night. Pick one of the two times and stick to it — a consistent schedule helps viewers know when a new video appears.
+        <br><b>At most 2 videos per day.</b> Uploading more than that doesn't make the channel grow faster — it makes your videos compete with each other for the same viewers. Two videos a day is plenty for an active story channel, and it leaves you time to keep the next script's quality up.
+        <br><b>CTA only in the last 3 seconds.</b> A call to action such as "subscribe" or "watch the next episode" may appear only in the last 3 seconds of the video — never at the start. A CTA at the start makes viewers feel they are being sold to before they know whether the story is any good. One CTA, once, at the end.
+        <br><b>Hashtags go in the description.</b> Write hashtags in the video description, not in the title. The first three hashtags that show above the title are the most visible — pick the ones most relevant to the story and the format (for example <code>#shorts</code>, <code>#story</code>, and one hashtag specific to your series).
+        <br><h2><b>Tips &amp; Common Mistakes</b></h2>
+        <hr class="dashed"/></br>
+        <br>- <b>The hook in the first seconds, not at second 10.</b> If the first 3 seconds of your video are a logo, an intro, or a channel introduction, viewers are already gone before the story starts. Start with a line of the story.
+        <br>- <b>Multi-segment narration must be one full take.</b> Recording or rendering narration in pieces and stitching it together almost always produces uneven pauses and tone. One full take, then split it to match the scenes.
+        <br>- <b>Don't skip the loudness check.</b> A video whose volume goes up and down makes viewers keep adjusting their phone's volume — and some will choose to close the video instead of bothering. Measure per segment, every time.
+        <br>- <b>Don't change the visual style mid-series.</b> One series, one stickman style, one TTS voice. Consistency is why viewers come back for the next episode.
+        <br>- <b>Don't chase quantity at the cost of the twist.</b> One good story a day is worth far more than three flat ones. If today's script has no strong twist, it's better to wait a day than to upload a story nobody remembers.
+        <br><h2><b>Conclusion</b></h2>
+        <hr class="dashed"/></br>
+        <br>The automated story Shorts pipeline isn't about fancy tools — it's about the discipline of running the same six steps on every video: a script with a hook and a twist, one full-take TTS narration, synchronized word-by-word <code>.srt</code> subtitles, consistent stickman animation, a vertical <code>9:16</code> render, and −14 LUFS loudness measured per segment. Once the flow becomes habit, all that's left is the part that matters most: a story worth telling.
+        <br>Start with one video. Write the script today, render it tomorrow morning, and upload at 06:00 or 08:00 WIB. Once it's live, watch it yourself on your phone: did the hook hold you for the first 3 seconds, are the subtitles in sync, and does the audio sound as loud as the other videos in your feed? The answers to those three questions are the material for improving the next video.
+        <br><h2><b>References</b></h2>
+        <hr class="dashed"/></br>
+        <ol>
+            <li><a href="https://www.youtube.com/shorts">https://www.youtube.com/shorts</a></li>
+            <li><a href="https://support.google.com/youtube/">https://support.google.com/youtube/</a></li>
+        </ol>
+        <hr class="dashed"/>
+        <div class="support-box">
+            <p><b>Like this tutorial?</b> Support the author so there are more free tutorials.</p>
+            <a class="btn btn-primary" href="https://saweria.co/Febri007" target="_blank" rel="noopener">Support via Saweria</a>
+        </div>
+        <div class="article-nav">
+            <a class="prev" href="/en/cara-mint-nft-gratis-di-bsc-dengan-aman.html">&larr; Previous article</a>
+        </div>
+        <section class="comments">
+            <h2>Comments</h2>
+            <!-- Giscus: comments via GitHub Discussions. -->
+            <script src="https://giscus.app/client.js"
+                    data-repo="Kodename-jpg/Kodename-jpg.github.io"
+                    data-repo-id="R_kgDOP4J1PA"
+                    data-category="Announcements"
+                    data-category-id="DIC_kwDOP4J1PM4DMS-8"
+                    data-mapping="pathname"
+                    data-strict="0"
+                    data-reactions-enabled="1"
+                    data-emit-metadata="0"
+                    data-input-position="bottom"
+                    data-theme="preferred_color_scheme"
+                    data-lang="en"
+                    crossorigin="anonymous"
+                    async>
+            </script>
+        </section>
+    </div>
+</main>
+
+
+    <script>
+        function myFunction() {
+            document.getElementById("myDropdown").classList.toggle("show");
+        }
+        window.onclick = function(event) {
+            if (!event.target.matches('.dropbtn')) {
+                var dropdowns = document.getElementsByClassName("dropdown-content");
+                var i;
+                for (i = 0; i < dropdowns.length; i++) {
+                var openDropdown = dropdowns[i];
+                if (openDropdown.classList.contains('show')) {
+                    openDropdown.classList.remove('show');
+                    }
+                }
+            }
+        }
+        </script>
+        <script>
+            var acc = document.getElementsByClassName("accordion");
+            var i
+            for (i = 0; i < acc.length; i++){
+                acc[i].onclick = function(){
+                    this.classList.toggle("active");
+                    this.nextElementSibling.classList.toggle("show");
+                }
+            }
+        </script>
+
+    </div>
+<footer class="site-footer">
+    <div class="wrap footer-inner">
+        <div>
+            <p class="footer-name">Kodename JPG</p>
+            <p class="footer-tag">Linux, web, and AI agent tutorials — written from experience, free to practice.</p>
+        </div>
+        <nav class="footer-nav" aria-label="Footer navigation">
+            <a href="/en/">Home</a>
+            <a href="/en/tutorial.html">Tutorial</a>
+            <a href="/en/arsip.html">Archive</a>
+            <a href="/en/tentang.html">About</a>
+            <a href="/en/proyek.html">Projects</a>
+            <a href="/en/search.html">Search</a>
+        </nav>
+    </div>
+    <div class="wrap footer-bottom">
+        <p>© 2026 Febriyan · Kodename JPG · <a href="/en/privasi.html">Privacy</a> · <a href="/en/syarat.html">Terms</a> · <a href="https://saweria.co/Febri007" target="_blank" rel="noopener">Support via Saweria</a></p>
+    </div>
+</footer>
+    <script src="/js/theme.js"></script>
+</body>
+
+</html>

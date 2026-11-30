@@ -248,6 +248,28 @@ a:hover {
     }
 }
 
+/* Topbar layar kecil (HP): beri ruang untuk switcher bahasa ID/EN.
+   Tanpa ini, baris topbar butuh ~444px di viewport 390px sehingga switcher
+   terdorong keluar layar (terjepit di tepi kanan). Solusi: sembunyikan teks
+   brand (logo tetap ada), rapatkan gap + padding topbar, dan larang
+   switcher/menu mengecil. Tetap satu baris, konsisten di semua halaman. */
+@media (max-width: 480px) {
+    .topbar-inner {
+        gap: 10px;
+        padding: 0 16px;
+    }
+    .brand-name {
+        display: none;
+    }
+    .menu-btn,
+    .lang-switch {
+        flex-shrink: 0;
+    }
+    .lang-switch {
+        padding: 8px 2px;
+    }
+}
+
 .theme-toggle {
     display: inline-flex;
     align-items: center;
@@ -1023,6 +1045,7 @@ p.center {
     align-items: center;
     gap: 6px;
     margin-left: auto;
+    flex-shrink: 0;
     font-size: 14px;
     font-weight: 700;
     white-space: nowrap;

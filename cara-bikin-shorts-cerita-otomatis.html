@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <!-- Google Tag Manager -->
+    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer','GTM-TKZ69BJN');</script>
+    <!-- End Google Tag Manager -->
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-E8PLTTEFKX"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'G-E8PLTTEFKX');
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Cara Bikin YouTube Shorts Cerita Otomatis (Stikman + TTS) — Kodename JPG</title>
+    <meta name="description" content="Cara bikin YouTube Shorts cerita otomatis: tulis naskah ber-twist, sulih suara dengan TTS, subtitle SRT per kata, animasi stikman, render vertikal 9:16, dan normalisasi loudness −14 LUFS sebelum upload.">
+    <meta name="robots" content="index, follow">
+    <meta name="author" content="Febriyan">
+    <link rel="canonical" href="https://kodename-jpg.github.io/cara-bikin-shorts-cerita-otomatis.html">
+    <link rel="alternate" hreflang="id" href="https://kodename-jpg.github.io/cara-bikin-shorts-cerita-otomatis.html">
+    <link rel="alternate" hreflang="en" href="https://kodename-jpg.github.io/en/cara-bikin-shorts-cerita-otomatis.html">
+    <link rel="alternate" hreflang="x-default" href="https://kodename-jpg.github.io/cara-bikin-shorts-cerita-otomatis.html">
+    <!-- TODO AdSense: tempel kode verifikasi AdSense (ca-pub-...) di sini setelah akun disetujui. Jangan isi ID palsu. -->
+    <meta property="og:title" content="Cara Bikin YouTube Shorts Cerita Otomatis (Stikman + TTS) — Kodename JPG">
+    <meta property="og:description" content="Cara bikin YouTube Shorts cerita otomatis: tulis naskah ber-twist, sulih suara dengan TTS, subtitle SRT per kata, animasi stikman, render vertikal 9:16, dan normalisasi loudness −14 LUFS sebelum upload.">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Kodename JPG">
+    <meta property="og:url" content="https://kodename-jpg.github.io/cara-bikin-shorts-cerita-otomatis.html">
+    <meta property="og:image" content="https://kodename-jpg.github.io/img/og-image.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Kodename JPG — Tutorial Linux, Web & AI Agent">
+    <meta property="og:locale" content="id_ID">
+    <meta property="article:published_time" content="2026-11-30">
+    <meta property="article:modified_time" content="2026-11-30">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Libre+Bodoni:wght@500;600;700&family=Public+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <script>
+        /* Terapkan tema (siang/malam) sebelum halaman digambar, biar tidak berkedip */
+        (function () {
+            try {
+                var t = localStorage.getItem('kodename-theme');
+                if (t !== 'light' && t !== 'dark') {
+                    t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+                }
+                document.documentElement.setAttribute('data-theme', t);
+            } catch (e) {}
+        })();
+    </script>
+<script>
+/* Auto-detect bahasa: arahkan ke versi Inggris bila browser bukan Indonesia */
+(function () {
+    try {
+        if (new URLSearchParams(location.search).get('lang')) return;
+        if (localStorage.getItem('site-lang')) return;
+        var lang = (navigator.language || navigator.userLanguage || 'id').toLowerCase();
+        if (lang.indexOf('id') !== 0 && lang.indexOf('in') !== 0) {
+            var path = location.pathname.replace(/^\//, '');
+            location.replace('/en/' + path);
+        }
+    } catch (e) {}
+})();
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Cara Bikin YouTube Shorts Cerita Otomatis (Stikman + TTS)",
+  "description": "Cara bikin YouTube Shorts cerita otomatis: tulis naskah ber-twist, sulih suara dengan TTS, subtitle SRT per kata, animasi stikman, render vertikal 9:16, dan normalisasi loudness −14 LUFS sebelum upload.",
+  "url": "https://kodename-jpg.github.io/cara-bikin-shorts-cerita-otomatis.html",
+  "datePublished": "2026-11-30",
+  "dateModified": "2026-11-30",
+  "inLanguage": "id",
+  "author": {
+    "@type": "Person",
+    "name": "Febriyan",
+    "url": "https://github.com/Kodename-jpg"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Kodename JPG",
+    "url": "https://kodename-jpg.github.io"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://kodename-jpg.github.io/cara-bikin-shorts-cerita-otomatis.html"
+  }
+}
+</script>
+</head>
+
+<body>
+    <!-- Google Tag Manager (noscript) -->
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-TKZ69BJN"
+    height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+    <!-- End Google Tag Manager (noscript) -->
+    <header class="topbar">
+    <div class="wrap topbar-inner">
+        <a class="brand" href="/" aria-label="Kodename JPG — Beranda">
+            <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><rect x="2" y="4" width="20" height="16" rx="3" stroke="currentColor" stroke-width="1.8"/><path d="m7 9 3 3-3 3M12 15h5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            <span class="brand-name">Kodename JPG</span>
+        </a>
+        <nav class="mainnav" aria-label="Navigasi utama">
+            <button onclick="myFunction()" class="dropbtn menu-btn" type="button" aria-label="Buka menu" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span>Menu</span></button>
+            <div id="myDropdown" class="dropdown-content nav-links">
+                <a href="/">Beranda</a>
+                <a href="/tutorial.html" class="active">Tutorial</a>
+                <a href="/arsip.html">Arsip</a>
+                <a href="/tentang.html">Tentang</a>
+                <a href="/proyek.html">Proyek</a>
+                <a href="/search.html">Cari</a>
+            </div>
+        </nav>
+        <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Ganti ke mode malam" title="Ganti ke mode malam"><svg class="icon-moon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 13.5A8.5 8.5 0 0 1 10.5 4 8.5 8.5 0 1 0 20 13.5Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg><svg class="icon-sun" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.8"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button>
+        <div class="lang-switch" role="group" aria-label="Pilih bahasa"><span class="lang-active" aria-current="true">ID</span><span class="lang-sep" aria-hidden="true">|</span><a href="/en/cara-bikin-shorts-cerita-otomatis.html" lang="en" onclick="try{localStorage.setItem('site-lang','en')}catch(e){}">EN</a></div>
+    </div>
+</header>
+<div class="container">
+
+<main class="page">
+    <div class="content-box">
+        <br>
+        <h1><b>Cara Bikin YouTube Shorts Cerita Otomatis (Stikman + TTS)</b></h1>
+        </br>
+        <p class="tutorial-meta">Ditulis: 30 Nov 2026 · Level: Pemula · Kategori: Video</p>
+        <br><a href="/">Home</a> > <a href="/tutorial.html">Tutorial</a> > Cara Bikin YouTube Shorts Cerita Otomatis (Stikman + TTS)</br>
+        <button class="accordion">Daftar Artikel</button>
+        <div class="panel">
+            <b>Arsip</b>
+            <hr class="dashed"/><br>
+            <ul class="archive-list">
+                <li><a href="/instal-apache-mysql-php-phpmyadmin-di-archlinux.html">Instal Apache, MySQL, PHP dan phpMyAdmin di Archlinux</a> <span class="archive-date">2021</span></li>
+                <li><a href="/konfigurasi-virtual-host-apache-server-di-archlinux.html">Konfigurasi Virtual Host Apache Server Di ArchLinux</a> <span class="archive-date">12 Jun 2021</span></li>
+                <li><a href="/cara-deploy-blog-statis-ke-github-pages.html">Cara Deploy Blog Statis ke GitHub Pages</a> <span class="archive-date">17 Nov 2026</span></li>
+                <li><a href="/cara-daftar-make-fun-dengan-agent.html">Cara Daftar make.fun dengan Agent dan Biar Agent Cari Bounty Sendiri</a> <span class="archive-date">17 Nov 2026</span></li>
+                <li><a href="/cara-berburu-bug-bounty-dengan-agentic-bug-hunter.html">Cara Berburu Bug Bounty dengan Agentic-Bug-Hunter (Gratis, AI Lokal)</a> <span class="archive-date">18 Nov 2026</span></li>
+                <li><a href="/cara-pasang-google-analytics-4-dan-tag-manager-di-blog-statis.html">Cara Pasang Google Analytics 4 dan Tag Manager di Blog Statis</a> <span class="archive-date">26 Nov 2026</span></li>
+                <li><a href="/cara-optimasi-seo-blog-github-pages.html">Cara Optimasi SEO Blog GitHub Pages</a> <span class="archive-date">26 Nov 2026</span></li>
+                <li><a href="/cara-ikut-bounty-make-fun-pakai-ai-agent.html">Cara Ikut Bounty make.fun Pakai AI Agent</a> <span class="archive-date">26 Nov 2026</span></li>
+                <li><a href="/cara-bikin-bot-tank-battle-training.html">Cara Bikin Bot Tank di battle.training</a> <span class="archive-date">26 Nov 2026</span></li>
+                <li><a href="/cara-bikin-usb-bootable-ventoy.html">Cara Bikin USB Bootable Ventoy (Kedetek di HP dan Laptop)</a> <span class="archive-date">26 Nov 2026</span></li>
+                <li><a href="/rekomendasi-linux-ringan-untuk-laptop-lama.html">Rekomendasi Linux ISO Kecil dan Ringan untuk Laptop Lama (Kentang)</a> <span class="archive-date">28 Nov 2026</span></li>
+                <li><a href="/ollama-open-webui-laptop-kentang.html">AI Lokal di Linux: Ollama + Open WebUI di Laptop Kentang (CPU Only)</a> <span class="archive-date">28 Nov 2026</span></li>
+                <li><a href="/akses-ai-lokal-dari-hp-cloudflare-tunnel.html">Mengakses AI Lokal dari HP via Jaringan Lokal &amp; Cloudflare Tunnel</a> <span class="archive-date">28 Nov 2026</span></li>
+                <li><a href="/rag-lokal-dokumen-pribadi-open-webui.html">Membuat Web Pencari Dokumen Pribadi (Local RAG) dengan Open WebUI</a> <span class="archive-date">28 Nov 2026</span></li>
+                <li><a href="/cara-mint-nft-gratis-di-bsc-dengan-aman.html">Cara Mint NFT Gratis di BSC dengan Aman</a> <span class="archive-date">30 Nov 2026</span></li>
+                <li><a href="/cara-bikin-shorts-cerita-otomatis.html">Cara Bikin YouTube Shorts Cerita Otomatis (Stikman + TTS)</a> <span class="archive-date">30 Nov 2026</span></li>
+            </ul>
+        </div>
+        <br>
+        Shorts cerita adalah video pendek berdurasi di bawah tiga menit yang menceritakan satu cerita singkat dengan satu twist di akhir — dan semuanya bisa dibuat tanpa tampil di depan kamera. Narasinya dibacakan oleh suara buatan (TTS, <i>text-to-speech</i>), gambarnya berupa animasi stikman sederhana, dan subtitle-nya muncul per kata mengikuti narasi. Sekali pipelinenya rapi, satu cerita bisa selesai dalam satu alur kerja yang sama, dari naskah sampai upload.
+        <br>Kenapa stikman dan TTS? Karena keduanya menghilangkan dua hambatan terbesar bikin video: kamu tidak perlu bisa menggambar dan tidak perlu merekam suara sendiri. Gaya stikman yang konsisten justru jadi ciri khas kanal — penonton mengenali videomu dari gaya gambarnya, bukan dari wajahmu. Tutorial ini menjelaskan pipeline lengkapnya, langkah demi langkah, dari naskah sampai upload dan jadwal tayang.
+        <br><h2><b>Gambaran Pipeline</b></h2>
+        <hr class="dashed"/></br>
+        <div class="tutorial-img">
+            <img src="img/diagram-shorts-pipeline.svg" alt="Alur pipeline Shorts cerita otomatis: tulis naskah, TTS narasi, subtitle SRT, animasi stikman, render video, lalu upload dan jadwal"/>
+            <p class="img-caption">Gambar 1: Enam langkah pipeline — kerjakan berurutan, jangan lompat ke render sebelum naskah dan audio beres.</p>
+        </div>
+        <br>Pipelinenya ada enam langkah: tulis naskah, ubah naskah jadi narasi suara dengan TTS, buat subtitle <code>.srt</code> per kata, buat animasi stikman per adegan, render video vertikal, lalu upload dengan jadwal yang konsisten. Urutannya penting: naskah menentukan durasi audio, audio menentukan timing subtitle, dan subtitle menentukan tempo animasi. Kalau satu langkah dikerjakan asal-asalan, langkah berikutnya ikut berantakan.
+        <br><h2><b>Langkah 1: Tulis Naskah</b></h2>
+        <hr class="dashed"/></br>
+        <br>Semua Shorts cerita yang bagus berawal dari naskah yang pendek dan tajam. Satu cerita, satu tokoh utama, satu konflik, dan satu twist di akhir. Jangan memasukkan dua twist atau dua konflik dalam satu video — penonton Shorts hanya punya waktu beberapa detik untuk memutuskan lanjut menonton atau <i>scroll</i>.
+        <br><b>Buka dengan hook 2–3 detik.</b> Kalimat pertama harus membuat penonton penasaran. Bukan perkenalan ("Halo, hari ini aku mau cerita..."), tapi kalimat yang langsung masuk ke masalah: "Tukang jam itu bisa mencuri waktu — dan dia baru saja mencuri waktuku." Hook yang baik adalah janji: penonton bertahan karena ingin tahu kelanjutannya.
+        <br><b>Satu twist saja.</b> Twist adalah momen ketika cerita berbelok ke arah yang tidak diduga — misalnya tokoh yang dikira penolong ternyata penyebab masalahnya. Letakkan twist di sepertiga akhir cerita, lalu tutup dengan satu kalimat penutup yang singkat. Kalau twist-nya butuh penjelasan panjang, naskahnya terlalu rumit: potong, bukan dijelaskan.
+        <br><b>Jaga durasinya singkat.</b> Untuk Shorts, targetkan naskah yang kalau dibacakan berdurasi sekitar 60–90 detik. Itu kira-kira 150–220 kata, tergantung kecepatan narasi. Naskah yang lebih panjang dari itu biasanya punya adegan yang bisa dipotong. Baca naskahmu keras-keras sebelum lanjut: kalau ada kalimat yang terasa bertele-tele saat dibaca, penonton juga akan merasakannya.
+        <div class="callout tip">
+            <b>Tips:</b> Tulis naskah langsung dalam bentuk narasi lisan, bukan bahasa tulisan formal. Kalimat pendek, kata sehari-hari, dan satu ide per kalimat jauh lebih enak didengar lewat TTS daripada kalimat panjang beranak-pinak.
+        </div>
+        <br><h2><b>Langkah 2: TTS Narasi</b></h2>
+        <hr class="dashed"/></br>
+        <br>TTS mengubah naskah jadi file audio narasi. Pilih satu suara dan pakai suara itu untuk semua video — suara adalah identitas kanal, sama seperti gaya gambar. Ganti-ganti suara di tiap video membuat kanal terasa tidak konsisten, dan penonton setia akan bingung.
+        <br><b>Render satu take utuh.</b> Jangan render narasi per kalimat lalu digabung — sambungannya hampir selalu terdengar: jeda yang tidak rata, intonasi yang berubah, dan volume yang naik-turun. Render seluruh naskah dalam satu kali proses, lalu potong hasilnya mengikuti adegan. Dengan begitu ritme dan nadanya tetap satu aliran dari awal sampai akhir.
+        <br><b>Hindari tanda baca aneh.</b> TTS membaca apa yang tertulis, termasuk tanda baca. Tanda seperti "…" (elipsis) sering dibaca sebagai jeda yang terlalu panjang atau diucapkan secara aneh, dan simbol-simbol seperti <code>*</code>, <code>#</code>, atau <code>/</code> bisa dibacakan sebagai kata. Bersihkan naskah dari semua itu sebelum render: ganti "…" dengan koma atau titik biasa, dan tulis angka dengan kata-kata kalau TTS membacanya salah (misalnya "06:00" jadi "jam enam pagi").
+        <br><b>Dengarkan hasil rendernya sebelum lanjut.</b> Cek tiga hal: ada kata yang salah ucap, ada jeda yang terlalu panjang di tengah kalimat, dan ada bagian yang nadanya terdengar datar di momen yang seharusnya tegang. Perbaiki naskahnya, bukan audionya — mengedit naskah lalu render ulang jauh lebih cepat daripada menambal file audio.
+        <br><h2><b>Langkah 3: Subtitle SRT per Kata</b></h2>
+        <hr class="dashed"/></br>
+        <br>Subtitle Shorts cerita bukan sekadar teks di bawah layar — subtitle per kata (tiap kata muncul tepat saat diucapkan) membuat penonton yang menonton tanpa suara tetap mengikuti cerita, dan membuat penonton yang bersuara tetap fokus. Subtitle seperti ini dibuat dari file <code>.srt</code> yang waktunya disinkronkan dengan audio narasi.
+        <br>Format <code>.srt</code> itu sederhana: nomor urut, rentang waktu mulai dan selesai, lalu teksnya. Contoh dua baris pertama sebuah subtitle:
+        <div class="c">
+            1<br>
+            00:00:00,000 --&gt; 00:00:01,500<br>
+            Dulu, ada tukang jam<br>
+            <br>
+            2<br>
+            00:00:01,500 --&gt; 00:00:03,000<br>
+            yang bisa mencuri waktu.
+        </div>
+        <br>Untuk subtitle per kata, tiap kata mendapat waktunya sendiri — jadi satu baris hanya berisi satu atau dua kata. Kuncinya adalah sinkronisasi: dengarkan audio sambil memeriksa subtitle, dan geser waktunya kalau ada kata yang muncul terlalu cepat atau terlambat. Subtitle yang meleset setengah detik saja sudah terasa mengganggu.
+        <div class="callout warning">
+            <b>Perhatian:</b> Jangan biarkan subtitle menutupi wajah atau gerakan penting animasi. Letakkan subtitle di area yang sama di semua video — biasanya di tengah bawah — supaya penonton tidak perlu mencari-cari teks di setiap adegan.
+        </div>
+        <br><h2><b>Langkah 4: Animasi Stikman</b></h2>
+        <hr class="dashed"/></br>
+        <br>Stikman adalah tokoh garis sederhana — kepala bulat, badan dan anggota gerak berupa garis — dan justru kesederhanaan itulah kelebihannya: kamu bisa menggambar satu adegan dalam hitungan menit, dan penonton fokus ke cerita, bukan ke detail gambar.
+        <br><b>Satu gaya, semua video.</b> Tetapkan sekali gaya gambarmu — ketebalan garis, warna, bentuk kepala, dan latar — lalu pakai terus. Gaya yang konsisten membuat video-video kamu langsung dikenali di feed, bahkan sebelum penonton membaca judulnya. Kalau tiap video gayanya berubah, kanalmu terlihat seperti kumpulan video acak.
+        <br><b>Satu adegan per bagian naskah.</b> Pecah naskah menjadi adegan-adegan kecil: tiap pergantian tempat, tokoh baru, atau momen penting mendapat adegan sendiri. Satu adegan biasanya berdurasi 3–8 detik. Jangan membuat satu adegan diam terlalu lama — kalau tidak ada yang bergerak selama lebih dari beberapa detik, penonton mengira videonya macet.
+        <br><b>Gerakan sederhana tapi bermakna.</b> Stikman tidak butuh animasi rumit: gerakan kepala, langkah kaki, dan gestur tangan sudah cukup untuk menyampaikan emosi. Fokuskan gerakan pada momen cerita — tokoh yang terkejut, yang berlari, yang menunjuk — bukan pada gerakan acak yang tidak ada hubungannya dengan naskah.
+        <br><h2><b>Langkah 5: Render Video</b></h2>
+        <hr class="dashed"/></br>
+        <div class="tutorial-img">
+            <img src="img/diagram-shorts-format.svg" alt="Perbandingan format video: vertikal 9:16 untuk video sampai 3 menit (Shorts) dan horizontal 16:9 untuk video panjang di atas 3 menit"/>
+            <p class="img-caption">Gambar 2: Format mengikuti durasi — Shorts vertikal, video panjang horizontal.</p>
+        </div>
+        <br>Render adalah proses menggabungkan animasi, audio narasi, subtitle, dan musik latar menjadi satu file video <code>.mp4</code>. Dua hal yang paling penting di langkah ini: format dan konsistensi.
+        <br><b>Vertikal 9:16 untuk video sampai 3 menit.</b> Shorts ditonton di HP dalam posisi tegak, jadi render dengan rasio <code>9:16</code> (misalnya <code>1080x1920</code> piksel). Video horizontal yang dipaksa jadi Shorts akan tampil kecil dengan ruang kosong di atas dan bawah — penonton langsung <i>scroll</i>.
+        <br><b>Horizontal 16:9 untuk video panjang di atas 3 menit.</b> Begitu durasi melewati 3 menit, videomu masuk kategori video panjang, dan format yang benar adalah <code>16:9</code> (misalnya <code>1920x1080</code>). Aturannya sederhana: sampai 3 menit vertikal, di atas 3 menit horizontal.
+        <br><b>Serial tetap satu format.</b> Kalau kamu membuat serial cerita berbagi episode, semua episode memakai format yang sama supaya tampilannya seragam di kanal. Jangan mencampur vertikal dan horizontal dalam satu serial.
+        <div class="callout tip">
+            <b>Tips:</b> Render satu video sampai selesai sebelum memulai render berikutnya. Render yang dijalankan berbarengan berebut memori dan CPU — hasilnya bisa gagal di tengah jalan atau malah membuat laptop mati mendadak.
+        </div>
+        <br><h2><b>Langkah 6: Normalisasi Loudness −14 LUFS</b></h2>
+        <hr class="dashed"/></br>
+        <div class="tutorial-img">
+            <img src="img/diagram-shorts-loudness.svg" alt="Alur normalisasi loudness: kompres audio, batasi puncak di bawah 0 dB, naikkan gain, sampai target −14 LUFS, lalu ukur per segmen"/>
+            <p class="img-caption">Gambar 3: Tiga langkah menuju −14 LUFS — ukur per segmen, bukan sekali di akhir.</p>
+        </div>
+        <br>Loudness adalah seberapa keras audio terdengar oleh telinga manusia — bukan sekadar seberapa tinggi puncaknya. YouTube menormalkan semua video ke sekitar −14 LUFS (<i>Loudness Units Full Scale</i>), jadi video yang terlalu pelan akan dikecilkan suaranya oleh YouTube, dan video yang terlalu keras akan dikompres paksa sampai terdengar pecah. Supaya suaramu terdengar sama kerasnya dengan video lain, normalisasi dulu sebelum upload.
+        <br><b>Langkah 1: Kompres audio.</b> Kompresor meratakan perbedaan volume: bagian yang terlalu keras diturunkan, bagian yang terlalu pelan diangkat. Hasilnya narasi terdengar rata dari awal sampai akhir, tidak ada kata yang tiba-tiba hilang atau meledak.
+        <br><b>Langkah 2: Batasi puncak (limit).</b> Limiter menjaga puncak audio tetap di bawah <code>0 dB</code> supaya tidak terjadi <i>clipping</i> — suara pecah yang tidak bisa diperbaiki lagi setelah render. Tanpa limiter, satu kata yang terlalu keras bisa merusak seluruh video.
+        <br><b>Langkah 3: Naikkan gain sampai target.</b> Setelah dikompres dan dilimit, naikkan gain keseluruhan sampai loudness terintegrasi menyentuh −14 LUFS. Ukur dengan <i>loudness meter</i> — jangan mengandalkan telinga, karena telinga cepat beradaptasi dan menipu.
+        <br><b>Ukur per segmen, bukan sekali di akhir.</b> Normalisasi wajib diukur per segmen setelah render, bukan hanya di awal proses. Narasi multi-segmen bisa punya loudness yang berbeda di tiap bagiannya — ukur tiap segmen, dan perbaiki segmen yang meleset sebelum video dianggap selesai.
+        <div class="callout warning">
+            <b>Perhatian:</b> Jangan menaikkan gain sampai melewati target dengan alasan "biar lebih keras". YouTube akan menurunkannya kembali, dan yang tersisa hanya distorsi dari limiter yang bekerja terlalu keras.
+        </div>
+        <br><h2><b>Langkah 7: Upload, Jadwal, dan CTA</b></h2>
+        <hr class="dashed"/></br>
+        <br>Video yang sudah jadi masih perlu diunggah dengan cara yang benar. Tiga keputusan di langkah ini: kapan upload, berapa banyak per hari, dan apa yang diminta dari penonton.
+        <br><b>Upload di pagi hari: 06:00 atau 08:00 WIB.</b> Jadwal pagi memberi video waktu seharian penuh untuk dikumpulkan penonton sebelum malam. Pilih satu dari dua jam itu dan pakai terus — konsistensi jadwal membantu penonton tahu kapan video baru muncul.
+        <br><b>Maksimal 2 video per hari.</b> Mengunggah lebih dari itu tidak membuat kanal tumbuh lebih cepat — justru membuat video-video kamu saling berebut penonton yang sama. Dua video sehari sudah cukup untuk kanal cerita yang aktif, dan memberi kamu waktu untuk menjaga kualitas naskah berikutnya.
+        <br><b>CTA hanya di 3 detik terakhir.</b> Ajakan seperti "subscribe" atau "tonton episode berikutnya" hanya boleh muncul di 3 detik terakhir video — tidak pernah di awal. CTA di awal video membuat penonton merasa sedang dijuali sebelum mereka tahu ceritanya bagus atau tidak. Satu CTA, sekali saja, di akhir.
+        <br><b>Hashtag di deskripsi.</b> Tulis hashtag di deskripsi video, bukan di judul. Tiga hashtag pertama yang muncul di atas judul adalah yang paling terlihat — pilih yang paling relevan dengan cerita dan formatnya (misalnya <code>#shorts</code>, <code>#cerita</code>, dan satu hashtag khusus serimu).
+        <br><h2><b>Tips &amp; Kesalahan Umum</b></h2>
+        <hr class="dashed"/></br>
+        <br>- <b>Hook di menit pertama, bukan di detik ke-10.</b> Kalau 3 detik pertama videomu adalah logo, intro, atau perkenalan kanal, penonton sudah pergi sebelum ceritanya mulai. Mulai dari kalimat cerita.
+        <br>- <b>Narasi multi-segmen harus satu take utuh.</b> Merekam atau me-render narasi per potongan lalu menempelnya hampir selalu menghasilkan jeda dan nada yang tidak rata. Satu take utuh, lalu di-split mengikuti adegan.
+        <br>- <b>Jangan skip pengukuran loudness.</b> Video yang volumenya naik-turun membuat penonton menaik-turunkan volume HP mereka — dan sebagian akan memilih menutup video daripada repot. Ukur per segmen, setiap kali.
+        <br>- <b>Jangan ganti gaya visual di tengah serial.</b> Satu serial, satu gaya stikman, satu suara TTS. Konsistensi adalah alasan penonton kembali ke episode berikutnya.
+        <br>- <b>Jangan kejar kuantitas dengan mengorbankan twist.</b> Satu cerita bagus per hari jauh lebih berharga daripada tiga cerita datar. Kalau naskah hari ini tidak punya twist yang kuat, lebih baik tunda sehari daripada mengunggah cerita yang penontonnya tidak ingat.
+        <br><h2><b>Penutup</b></h2>
+        <hr class="dashed"/></br>
+        <br>Pipeline Shorts cerita otomatis bukan soal alat yang canggih — ini soal disiplin menjalankan enam langkah yang sama di setiap video: naskah ber-hook dan ber-twist, TTS satu take utuh, subtitle <code>.srt</code> per kata yang sinkron, animasi stikman yang konsisten, render vertikal <code>9:16</code>, dan loudness −14 LUFS yang diukur per segmen. Begitu alurnya sudah jadi kebiasaan, yang tersisa hanyalah bagian yang paling penting: cerita yang layak diceritakan.
+        <br>Mulai dari satu video. Tulis naskahnya hari ini, render besok pagi, dan upload jam 06:00 atau 08:00 WIB. Kalau videonya sudah tayang, tonton sendiri di HP: apakah hook-nya menahanmu 3 detik pertama, apakah subtitle-nya sinkron, dan apakah suaranya terdengar sama kerasnya dengan video lain di feed-mu. Jawaban dari tiga pertanyaan itu adalah bahan perbaikan video berikutnya.
+        <br><h2><b>Referensi</b></h2>
+        <hr class="dashed"/></br>
+        <ol>
+            <li><a href="https://www.youtube.com/shorts">https://www.youtube.com/shorts</a></li>
+            <li><a href="https://support.google.com/youtube/">https://support.google.com/youtube/</a></li>
+        </ol>
+        <hr class="dashed"/>
+        <div class="support-box">
+            <p><b>Suka tutorial ini?</b> Dukung penulis biar makin banyak tutorial gratis.</p>
+            <a class="btn btn-primary" href="https://saweria.co/Febri007" target="_blank" rel="noopener">Dukung via Saweria</a>
+        </div>
+        <div class="article-nav">
+            <a class="prev" href="/cara-mint-nft-gratis-di-bsc-dengan-aman.html">&larr; Artikel sebelumnya</a>
+        </div>
+        <section class="comments">
+            <h2>Komentar</h2>
+            <!-- Giscus: komentar via GitHub Discussions. -->
+            <script src="https://giscus.app/client.js"
+                    data-repo="Kodename-jpg/Kodename-jpg.github.io"
+                    data-repo-id="R_kgDOP4J1PA"
+                    data-category="Announcements"
+                    data-category-id="DIC_kwDOP4J1PM4DMS-8"
+                    data-mapping="pathname"
+                    data-strict="0"
+                    data-reactions-enabled="1"
+                    data-emit-metadata="0"
+                    data-input-position="bottom"
+                    data-theme="preferred_color_scheme"
+                    data-lang="id"
+                    crossorigin="anonymous"
+                    async>
+            </script>
+        </section>
+    </div>
+</main>
+
+
+    <script>
+        function myFunction() {
+            document.getElementById("myDropdown").classList.toggle("show");
+        }
+        window.onclick = function(event) {
+            if (!event.target.matches('.dropbtn')) {
+                var dropdowns = document.getElementsByClassName("dropdown-content");
+                var i;
+                for (i = 0; i < dropdowns.length; i++) {
+                var openDropdown = dropdowns[i];
+                if (openDropdown.classList.contains('show')) {
+                    openDropdown.classList.remove('show');
+                    }
+                }
+            }
+        }
+        </script>
+        <script>
+            var acc = document.getElementsByClassName("accordion");
+            var i
+            for (i = 0; i < acc.length; i++){
+                acc[i].onclick = function(){
+                    this.classList.toggle("active");
+                    this.nextElementSibling.classList.toggle("show");
+                }
+            }
+        </script>
+
+    </div>
+<footer class="site-footer">
+    <div class="wrap footer-inner">
+        <div>
+            <p class="footer-name">Kodename JPG</p>
+            <p class="footer-tag">Tutorial Linux, web, dan AI agent — ditulis dari pengalaman, gratis dipraktikkan.</p>
+        </div>
+        <nav class="footer-nav" aria-label="Navigasi footer">
+            <a href="/">Beranda</a>
+            <a href="/tutorial.html">Tutorial</a>
+            <a href="/arsip.html">Arsip</a>
+            <a href="/tentang.html">Tentang</a>
+            <a href="/proyek.html">Proyek</a>
+            <a href="/search.html">Cari</a>
+        </nav>
+    </div>
+    <div class="wrap footer-bottom">
+        <p>© 2026 Febriyan · Kodename JPG · <a href="/privasi.html">Privasi</a> · <a href="/syarat.html">Syarat</a> · <a href="https://saweria.co/Febri007" target="_blank" rel="noopener">Dukung via Saweria</a></p>
+    </div>
+</footer>
+    <script src="js/theme.js"></script>
+</body>
+
+</html>
