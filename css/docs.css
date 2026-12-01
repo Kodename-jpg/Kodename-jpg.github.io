@@ -744,7 +744,8 @@ body.drawer-open { overflow: hidden; }
   .prev-next { grid-template-columns: 1fr; }
   .prev-next .pn-next { text-align: left; }
   .brand-name { font-size: 16px; }
-  .lang-switch { font-size: 13px; }
+  .lang-switch { font-size: 13px; margin-left: auto; }
+  .theme-toggle { order: 5; }
 }
 @media (max-width: 400px) {
   .topbar-inner { gap: 8px; }
