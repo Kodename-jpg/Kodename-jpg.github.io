@@ -1,375 +1,209 @@
-<!DOCTYPE html>
-<html lang="id">
-<head>
-    <!-- Google Tag Manager -->
-    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-    })(window,document,'script','dataLayer','GTM-TKZ69BJN');</script>
-    <!-- End Google Tag Manager -->
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-E8PLTTEFKX"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-
-      gtag('config', 'G-E8PLTTEFKX');
-    </script>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Cara Optimasi SEO Blog GitHub Pages (Sitemap, JSON-LD, og:image) — Kodename JPG</title>
-    <meta name="description" content="Checklist SEO buat blog statis di GitHub Pages: sitemap, robots.txt, canonical, JSON-LD, sampai gambar share 1200x630.">
-    <meta name="robots" content="index, follow">
-    <meta name="author" content="Febriyan">
-    <link rel="canonical" href="https://kodename-jpg.github.io/cara-optimasi-seo-blog-github-pages.html">
-    <link rel="alternate" hreflang="id" href="https://kodename-jpg.github.io/cara-optimasi-seo-blog-github-pages.html">
-    <link rel="alternate" hreflang="en" href="https://kodename-jpg.github.io/en/cara-optimasi-seo-blog-github-pages.html">
-    <link rel="alternate" hreflang="x-default" href="https://kodename-jpg.github.io/cara-optimasi-seo-blog-github-pages.html">
-    <!-- TODO AdSense: tempel kode verifikasi AdSense (ca-pub-...) di sini setelah akun disetujui. Jangan isi ID palsu. -->
-    <meta property="og:title" content="Cara Optimasi SEO Blog GitHub Pages (Sitemap, JSON-LD, og:image) — Kodename JPG">
-    <meta property="og:description" content="Checklist SEO buat blog statis di GitHub Pages: sitemap, robots.txt, canonical, JSON-LD, sampai gambar share 1200x630.">
-    <meta property="og:type" content="article">
-    <meta property="og:site_name" content="Kodename JPG">
-    <meta property="og:url" content="https://kodename-jpg.github.io/cara-optimasi-seo-blog-github-pages.html">
-    <meta property="og:image" content="https://kodename-jpg.github.io/img/og-image.jpg">
-    <meta property="og:image:width" content="1200">
-    <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="Kodename JPG — Tutorial Linux, Web & AI Agent">
-    <meta property="og:locale" content="id_ID">
-    <meta property="article:published_time" content="2026-11-26">
-    <meta property="article:modified_time" content="2026-11-26">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Libre+Bodoni:wght@500;600;700&family=Public+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="css/style.css">
-    <script>
-        /* Terapkan tema (siang/malam) sebelum halaman digambar, biar tidak berkedip */
-        (function () {
-            try {
-                var t = localStorage.getItem('kodename-theme');
-                if (t !== 'light' && t !== 'dark') {
-                    t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
-                }
-                document.documentElement.setAttribute('data-theme', t);
-            } catch (e) {}
-        })();
-    </script>
-<script>
-/* Auto-detect bahasa: arahkan ke versi Inggris bila browser bukan Indonesia */
-(function () {
-    try {
-        if (new URLSearchParams(location.search).get('lang')) return;
-        if (localStorage.getItem('site-lang')) return;
-        var lang = (navigator.language || navigator.userLanguage || 'id').toLowerCase();
-        if (lang.indexOf('id') !== 0 && lang.indexOf('in') !== 0) {
-            var path = location.pathname.replace(/^\//, '');
-            location.replace('/en/' + path);
-        }
-    } catch (e) {}
-})();
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "BlogPosting",
-  "headline": "Cara Optimasi SEO Blog GitHub Pages (Sitemap, JSON-LD, og:image)",
-  "description": "Checklist SEO buat blog statis di GitHub Pages: sitemap, robots.txt, canonical, JSON-LD, sampai gambar share 1200x630.",
-  "url": "https://kodename-jpg.github.io/cara-optimasi-seo-blog-github-pages.html",
-  "datePublished": "2026-11-26",
-  "dateModified": "2026-11-26",
-  "inLanguage": "id",
-  "author": {
-    "@type": "Person",
-    "name": "Febriyan",
-    "url": "https://github.com/Kodename-jpg"
-  },
-  "publisher": {
-    "@type": "Organization",
-    "name": "Kodename JPG",
-    "url": "https://kodename-jpg.github.io"
-  },
-  "mainEntityOfPage": {
-    "@type": "WebPage",
-    "@id": "https://kodename-jpg.github.io/cara-optimasi-seo-blog-github-pages.html"
-  }
-}
-</script>
-</head>
-
-<body>
-    <!-- Google Tag Manager (noscript) -->
-    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-TKZ69BJN"
-    height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
-    <!-- End Google Tag Manager (noscript) -->
-    <header class="topbar">
-    <div class="wrap topbar-inner">
-        <a class="brand" href="/" aria-label="Kodename JPG — Beranda">
-            <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><rect x="2" y="4" width="20" height="16" rx="3" stroke="currentColor" stroke-width="1.8"/><path d="m7 9 3 3-3 3M12 15h5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-            <span class="brand-name">Kodename JPG</span>
-        </a>
-        <nav class="mainnav" aria-label="Navigasi utama">
-            <button onclick="myFunction()" class="dropbtn menu-btn" type="button" aria-label="Buka menu" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span>Menu</span></button>
-            <div id="myDropdown" class="dropdown-content nav-links">
-                <a href="/">Beranda</a>
-                <a href="/tutorial.html" class="active">Tutorial</a>
-                <a href="/arsip.html">Arsip</a>
-                <a href="/tentang.html">Tentang</a>
-                <a href="/proyek.html">Proyek</a>
-                <a href="/search.html">Cari</a>
-            </div>
-        </nav>
-        <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Ganti ke mode malam" title="Ganti ke mode malam"><svg class="icon-moon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 13.5A8.5 8.5 0 0 1 10.5 4 8.5 8.5 0 1 0 20 13.5Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg><svg class="icon-sun" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.8"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button>
-        <div class="lang-switch" role="group" aria-label="Pilih bahasa"><span class="lang-active" aria-current="true">ID</span><span class="lang-sep" aria-hidden="true">|</span><a href="/en/cara-optimasi-seo-blog-github-pages.html" lang="en" onclick="try{localStorage.setItem('site-lang','en')}catch(e){}">EN</a></div>
-    </div>
-</header>
-<div class="container">
-
-<main class="page">
-    <div class="content-box">
-        <br>
-        <h1><b>Cara Optimasi SEO Blog GitHub Pages (Sitemap, JSON-LD, og:image)</b></h1>
-        </br>
-        <p class="tutorial-meta">Ditulis: 26 Nov 2026 · Level: Pemula · Kategori: Web</p>
-        <br><a href="/">Home</a> > <a href="/tutorial.html">Tutorial</a> > Cara Optimasi SEO Blog GitHub Pages (Sitemap, JSON-LD, og:image)</br>
-        <button class="accordion">Daftar Artikel</button>
-        <div class="panel">
-            <b>Arsip</b>
-            <hr class="dashed"/><br>
-            <ul class="archive-list">
-                <li><a href="/instal-apache-mysql-php-phpmyadmin-di-archlinux.html">Instal Apache, MySQL, PHP dan phpMyAdmin di Archlinux</a> <span class="archive-date">2021</span></li>
-                <li><a href="/konfigurasi-virtual-host-apache-server-di-archlinux.html">Konfigurasi Virtual Host Apache Server Di ArchLinux</a> <span class="archive-date">12 Jun 2021</span></li>
-                <li><a href="/cara-deploy-blog-statis-ke-github-pages.html">Cara Deploy Blog Statis ke GitHub Pages</a> <span class="archive-date">17 Nov 2026</span></li>
-                <li><a href="/cara-daftar-make-fun-dengan-agent.html">Cara Daftar make.fun dengan Agent dan Biar Agent Cari Bounty Sendiri</a> <span class="archive-date">17 Nov 2026</span></li>
-                <li><a href="/cara-berburu-bug-bounty-dengan-agentic-bug-hunter.html">Cara Berburu Bug Bounty dengan Agentic-Bug-Hunter</a> <span class="archive-date">18 Nov 2026</span></li>
-                <li><a href="/cara-pasang-google-analytics-4-dan-tag-manager-di-blog-statis.html">Cara Pasang Google Analytics 4 dan Tag Manager di Blog Statis</a> <span class="archive-date">26 Nov 2026</span></li>
-                <li><a href="/cara-optimasi-seo-blog-github-pages.html">Cara Optimasi SEO Blog GitHub Pages (Sitemap, JSON-LD, og:image)</a> <span class="archive-date">26 Nov 2026</span></li>
-                <li><a href="/cara-ikut-bounty-make-fun-pakai-ai-agent.html">Cara Ikut Bounty make.fun Pakai AI Agent</a> <span class="archive-date">26 Nov 2026</span></li>
-                <li><a href="/cara-bikin-bot-tank-battle-training.html">Cara Bikin Bot Tank di battle.training</a> <span class="archive-date">26 Nov 2026</span></li>
-                <li><a href="/cara-bikin-usb-bootable-ventoy.html">Cara Bikin USB Bootable Ventoy</a> <span class="archive-date">26 Nov 2026</span></li>
-                <li><a href="/cara-mint-nft-gratis-di-bsc-dengan-aman.html">Cara Mint NFT Gratis di BSC dengan Aman</a> <span class="archive-date">30 Nov 2026</span></li>
-                <li><a href="/cara-bikin-shorts-cerita-otomatis.html">Cara Bikin YouTube Shorts Cerita Otomatis (Stikman + TTS)</a> <span class="archive-date">30 Nov 2026</span></li>
-            </ul>
-        </div>
-        <br>
-        Blog kamu sudah live di GitHub Pages, tapi coba cari di Google — belum tentu muncul. Supaya Google bisa menemukan, membaca, dan menampilkan blog kamu di hasil pencarian, ada beberapa hal dasar yang harus dipasang. Semuanya gratis, tidak butuh server, dan cukup dilakukan sekali. Ini checklist-nya.
-        <div class="tutorial-img">
-            <img src="img/diagram-seo-checklist.svg" alt="Checklist 9 poin SEO untuk blog GitHub Pages: sitemap, robots.txt, canonical, meta description, JSON-LD, Open Graph, satu H1, alt text, dan internal link"/>
-            <p class="img-caption">Gambar 1: Checklist 9 poin SEO untuk blog GitHub Pages.</p>
-        </div>
-        <br><h2><b>1. Sitemap.xml — Daftar Semua Halaman</b></h2>
-        <hr class="dashed"/></br>
-        <br><code>sitemap.xml</code> adalah daftar semua halaman blog kamu, lengkap dengan tanggal terakhir diubah (<code>lastmod</code>). Google membaca file ini untuk menemukan halaman baru di blog kamu. Buat file <code>sitemap.xml</code> di root repository, lalu isi satu blok <code>&lt;url&gt;</code> untuk setiap halaman:
-        <div class="c">
-            &lt;?xml version="1.0" encoding="UTF-8"?&gt;<br>
-            &lt;urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"&gt;<br>
-            &nbsp;&nbsp;&lt;url&gt;<br>
-            &nbsp;&nbsp;&nbsp;&nbsp;&lt;loc&gt;https://kodename-jpg.github.io/&lt;/loc&gt;<br>
-            &nbsp;&nbsp;&nbsp;&nbsp;&lt;lastmod&gt;2026-11-26&lt;/lastmod&gt;<br>
-            &nbsp;&nbsp;&lt;/url&gt;<br>
-            &nbsp;&nbsp;&lt;url&gt;<br>
-            &nbsp;&nbsp;&nbsp;&nbsp;&lt;loc&gt;https://kodename-jpg.github.io/tutorial.html&lt;/loc&gt;<br>
-            &nbsp;&nbsp;&nbsp;&nbsp;&lt;lastmod&gt;2026-11-26&lt;/lastmod&gt;<br>
-            &nbsp;&nbsp;&lt;/url&gt;<br>
-            &lt;/urlset&gt;
-        </div>
-        <br>Setiap kali menambah halaman baru, tambahkan satu blok <code>&lt;url&gt;</code> lagi, dan update <code>lastmod</code> setiap kali isi halaman diubah.
-        <div class="callout tip">
-            <b>Tips:</b> Sitemap tidak menjamin halaman langsung terindeks — dia hanya membantu Google menemukan halaman kamu. Pengindeksan tetap butuh waktu.
-        </div>
-        <br><h2><b>2. robots.txt — Kasih Tahu Google Halaman yang Boleh Dibaca</b></h2>
-        <hr class="dashed"/></br>
-        <br><code>robots.txt</code> memberi tahu mesin pencari halaman mana yang boleh dibaca. Letakkan file ini di root repository, sejajar dengan <code>sitemap.xml</code>:
-        <div class="c">
-            User-agent: *<br>
-            Allow: /<br>
-            Sitemap: https://kodename-jpg.github.io/sitemap.xml
-        </div>
-        <br><code>Allow: /</code> artinya semua halaman boleh dibaca, dan baris <code>Sitemap:</code> menunjuk ke lokasi sitemap kamu supaya Google langsung menemukannya.
-        <br><h2><b>3. Canonical — Satu URL Resmi per Halaman</b></h2>
-        <hr class="dashed"/></br>
-        <br>Tag <code>canonical</code> memberi tahu Google URL mana yang resmi untuk sebuah halaman. Ini penting kalau satu halaman bisa dibuka lewat beberapa alamat — tanpa canonical, Google bisa menganggapnya halaman yang berbeda-beda. Pasang di dalam <code>&lt;head&gt;</code> tiap halaman, dengan URL absolut (lengkap dengan <code>https://</code> domain):
-        <div class="c">
-            &lt;link rel="canonical" href="https://kodename-jpg.github.io/nama-halaman.html"&gt;
-        </div>
-        <br><h2><b>4. Meta Description Unik Tiap Halaman</b></h2>
-        <hr class="dashed"/></br>
-        <br><code>Meta description</code> adalah ringkasan 120–160 karakter yang muncul di bawah judul di hasil pencarian. Tiap halaman harus punya deskripsi sendiri yang menjelaskan isi halaman itu — jangan disalin-tempel dari halaman lain:
-        <div class="c">
-            &lt;meta name="description" content="Checklist SEO buat blog statis di GitHub Pages: sitemap, robots.txt, canonical, JSON-LD, sampai gambar share 1200x630."&gt;
-        </div>
-        <div class="callout warning">
-            <b>Perhatian:</b> Jangan pakai deskripsi yang sama di semua halaman — Google bisa menganggap halaman-halaman itu duplikat satu sama lain.
-        </div>
-        <br><h2><b>5. JSON-LD BlogPosting — Data Terstruktur</b></h2>
-        <hr class="dashed"/></br>
-        <br>JSON-LD adalah data terstruktur yang membantu Google memahami halaman kamu: ini artikel, judulnya ini, penulisnya ini, tanggal terbitnya ini. Pasang di dalam <code>&lt;head&gt;</code>, memakai tipe <code>BlogPosting</code> dari schema.org:
-        <div class="c">
-            &lt;script type="application/ld+json"&gt;<br>
-            {<br>
-            &nbsp;&nbsp;"@context": "https://schema.org",<br>
-            &nbsp;&nbsp;"@type": "BlogPosting",<br>
-            &nbsp;&nbsp;"headline": "Judul Tutorial",<br>
-            &nbsp;&nbsp;"description": "Ringkasan isi tutorial.",<br>
-            &nbsp;&nbsp;"datePublished": "2026-11-26",<br>
-            &nbsp;&nbsp;"author": {<br>
-            &nbsp;&nbsp;&nbsp;&nbsp;"@type": "Person",<br>
-            &nbsp;&nbsp;&nbsp;&nbsp;"name": "Febriyan"<br>
-            &nbsp;&nbsp;}<br>
-            }<br>
-            &lt;/script&gt;
-        </div>
-        <br>Tanggal memakai format <code>YYYY-MM-DD</code>. Setelah dipasang, cek hasilnya di Rich Results Test Google — kalau ada yang salah, alat itu akan menunjukkan baris yang bermasalah.
-        <br><h2><b>6. Open Graph — Preview Share yang Menarik</b></h2>
-        <hr class="dashed"/></br>
-        <br>Saat link blog di-share di WhatsApp, Facebook, atau Telegram, tampilannya diambil dari tag Open Graph. Tanpa <code>og:image</code>, preview-nya polos tanpa gambar — orang jadi malas mengklik. Pasang tag-tag ini di dalam <code>&lt;head&gt;</code>:
-        <div class="c">
-            &lt;meta property="og:title" content="Judul Tutorial — Kodename JPG"&gt;<br>
-            &lt;meta property="og:description" content="Ringkasan isi tutorial."&gt;<br>
-            &lt;meta property="og:image" content="https://kodename-jpg.github.io/img/og-image.jpg"&gt;<br>
-            &lt;meta property="og:image:width" content="1200"&gt;<br>
-            &lt;meta property="og:image:height" content="630"&gt;<br>
-            &lt;meta property="og:image:alt" content="Kodename JPG — Tutorial Linux, Web &amp; AI Agent"&gt;
-        </div>
-        <br>Gambar share idealnya berukuran 1200 × 630 piksel (rasio 1,91 : 1), format JPG atau PNG. Satu gambar untuk semua halaman sudah cukup; kalau mau, tiap artikel bisa memakai gambar sendiri.
-        <div class="tutorial-img">
-            <img src="img/diagram-og-image.svg" alt="Ukuran gambar share og:image 1200x630 piksel dan contoh preview saat link blog dibagikan"/>
-            <p class="img-caption">Gambar 2: Ukuran gambar share 1200 × 630 dan contoh preview saat link dibagikan.</p>
-        </div>
-        <div class="callout tip">
-            <b>Tips:</b> Twitter Card (<code>twitter:card</code>) itu opsional — Open Graph sudah cukup untuk preview di kebanyakan aplikasi. Blog ini tidak memakai tag Twitter sama sekali.
-        </div>
-        <br><h2><b>7. Satu H1 dan Hierarki Heading yang Benar</b></h2>
-        <hr class="dashed"/></br>
-        <br>Tiap halaman cukup punya satu <code>&lt;h1&gt;</code> — judul utama halaman. Bagian-bagian di dalamnya memakai <code>&lt;h2&gt;</code>, dan sub-bagian memakai <code>&lt;h3&gt;</code>. Jangan loncat dari <code>h1</code> langsung ke <code>h3</code>, dan jangan memakai <code>h2</code> hanya untuk memperbesar teks — kalau mau teks besar, atur lewat CSS.
-        <div class="callout warning">
-            <b>Perhatian:</b> H1 lebih dari satu dalam satu halaman bikin Google bingung menentukan topik utama halaman itu.
-        </div>
-        <br><h2><b>8. Alt Text di Semua Gambar</b></h2>
-        <hr class="dashed"/></br>
-        <br><code>Alt text</code> menjelaskan isi gambar buat pembaca yang gambarnya tidak tampil, dan buat Google yang tidak bisa "melihat" gambar. Tulis singkat dan spesifik tentang apa yang ada di gambar:
-        <div class="c">
-            &lt;img src="img/diagram-seo-checklist.svg" alt="Checklist 9 poin SEO untuk blog GitHub Pages"&gt;
-        </div>
-        <br>Kalau gambar hanya hiasan, <code>alt</code> boleh dikosongkan (<code>alt=""</code>), tapi gambar tutorial sebaiknya selalu punya alt text.
-        <br><h2><b>9. Internal Link Root-Relative</b></h2>
-        <hr class="dashed"/></br>
-        <br>Link antar halaman di blog sebaiknya root-relative: diawali garis miring dari root domain, misalnya <code>href="/tutorial.html"</code>. Link seperti ini tetap benar walau halamannya dipindah folder:
-        <div class="c">
-            &lt;a href="/tutorial.html"&gt;Tutorial&lt;/a&gt;
-        </div>
-        <br>Hindari link relatif seperti <code>href="tutorial.html"</code> kalau halamanmu ada di subfolder — link-nya bisa putus.
-        <br><h2><b>Cara Submit Sitemap ke Google Search Console</b></h2>
-        <hr class="dashed"/></br>
-        <br>Supaya Google cepat menemukan sitemap kamu, kirim langsung lewat Google Search Console (gratis):
-        <br>1. Buka <a href="https://search.google.com/search-console">search.google.com/search-console</a> dan login dengan akun Google kamu.
-        <br>2. Tambah properti dengan alamat blog kamu, misalnya <code>kodename-jpg.github.io</code>.
-        <br>3. Verifikasi kepemilikan — upload file HTML verifikasi atau tempel meta tag yang diberikan Google.
-        <br>4. Buka menu Sitemaps, masukkan <code>sitemap.xml</code>, lalu klik Submit.
-        <br>5. Tunggu Google membaca sitemap kamu.
-        <br><h2><b>Cara Cek Hasilnya</b></h2>
-        <hr class="dashed"/></br>
-        <br>Di Search Console, buka menu Performance (Performa). Di sana ada <code>impressions</code> (berapa kali blog kamu muncul di hasil pencarian), <code>clicks</code> (berapa kali diklik), dan <code>average position</code> (posisi rata-rata di hasil pencarian). Cek juga menu Pages (Halaman) untuk melihat halaman mana yang sudah terindeks dan mana yang belum.
-        <br>Butuh beberapa hari sampai minggu sampai halaman terindeks — minggu pertama angka 0 itu normal. Yang penting angkanya naik pelan-pelan dari waktu ke waktu.
-        <div class="callout tip">
-            <b>Tips:</b> Jangan panik kalau minggu pertama masih 0 — Google butuh waktu merayapi dan mengindeks situs baru. Sambil menunggu, terus tambah konten.
-        </div>
-        <br><h2><b>Kesalahan Umum</b></h2>
-        <hr class="dashed"/></br>
-        <br>- Meta description sama di semua halaman.
-        <br>- Tidak ada canonical — Google menebak sendiri URL resmi tiap halaman.
-        <br>- Gambar tanpa alt text.
-        <br>- H1 lebih dari satu dalam satu halaman.
-        <br>- Sitemap tidak di-update setelah menambah halaman baru.
-        <br><h2><b>Referensi</b></h2>
-        <hr class="dashed"/></br>
-        <ol>
-            <li><a href="https://developers.google.com/search/docs/fundamentals/seo-starter-guide">Google Search Central — SEO Starter Guide</a></li>
-            <li><a href="https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap">Google Search Central — Membangun dan mengirim sitemap</a></li>
-            <li><a href="https://schema.org/BlogPosting">Schema.org — BlogPosting</a></li>
-        </ol>
-        <hr class="dashed"/>
-        <div class="support-box">
-            <p><b>Suka tutorial ini?</b> Dukung penulis biar makin banyak tutorial gratis.</p>
-            <a class="btn btn-primary" href="https://saweria.co/Febri007" target="_blank" rel="noopener">Dukung via Saweria</a>
-        </div>
-        <div class="article-nav">
-            <a class="prev" href="/cara-pasang-google-analytics-4-dan-tag-manager-di-blog-statis.html">&larr; Artikel sebelumnya</a>
-            <a class="next" href="/cara-ikut-bounty-make-fun-pakai-ai-agent.html">Artikel berikutnya &rarr;</a>
-        </div>
-        <section class="comments">
-            <h2>Komentar</h2>
-            <!-- Giscus: komentar via GitHub Discussions. -->
-            <script src="https://giscus.app/client.js"
-                    data-repo="Kodename-jpg/Kodename-jpg.github.io"
-                    data-repo-id="R_kgDOP4J1PA"
-                    data-category="Announcements"
-                    data-category-id="DIC_kwDOP4J1PM4DMS-8"
-                    data-mapping="pathname"
-                    data-strict="0"
-                    data-reactions-enabled="1"
-                    data-emit-metadata="0"
-                    data-input-position="bottom"
-                    data-theme="preferred_color_scheme"
-                    data-lang="id"
-                    crossorigin="anonymous"
-                    async>
-            </script>
-        </section>
-    </div>
-</main>
-
-
-    <script>
-        function myFunction() {
-            document.getElementById("myDropdown").classList.toggle("show");
-        }
-        window.onclick = function(event) {
-            if (!event.target.matches('.dropbtn')) {
-                var dropdowns = document.getElementsByClassName("dropdown-content");
-                var i;
-                for (i = 0; i < dropdowns.length; i++) {
-                var openDropdown = dropdowns[i];
-                if (openDropdown.classList.contains('show')) {
-                    openDropdown.classList.remove('show');
-                    }
-                }
-            }
-        }
-        </script>
-        <script>
-            var acc = document.getElementsByClassName("accordion");
-            var i
-            for (i = 0; i < acc.length; i++){
-                acc[i].onclick = function(){
-                    this.classList.toggle("active");
-                    this.nextElementSibling.classList.toggle("show");
-                }
-            }
-        </script>
-
-    </div>
-<footer class="site-footer">
-    <div class="wrap footer-inner">
-        <div>
-            <p class="footer-name">Kodename JPG</p>
-            <p class="footer-tag">Tutorial Linux, web, dan AI agent — ditulis dari pengalaman, gratis dipraktikkan.</p>
-        </div>
-        <nav class="footer-nav" aria-label="Navigasi footer">
-            <a href="/">Beranda</a>
-            <a href="/tutorial.html">Tutorial</a>
-            <a href="/arsip.html">Arsip</a>
-            <a href="/tentang.html">Tentang</a>
-            <a href="/proyek.html">Proyek</a>
-            <a href="/search.html">Cari</a>
-        </nav>
-    </div>
-    <div class="wrap footer-bottom">
-        <p>© 2026 Febriyan · Kodename JPG · <a href="/privasi.html">Privasi</a> · <a href="/syarat.html">Syarat</a> · <a href="https://saweria.co/Febri007" target="_blank" rel="noopener">Dukung via Saweria</a></p>
-    </div>
-</footer>
-    <script src="js/theme.js"></script>
-</body>
-
-</html>
+<!DOCTYPE html><html lang="id"><head><!-- Google Tag Manager --><script type="module">(function(e,t,n,r,i){e[r]=e[r]||[],e[r].push({"gtm.start":new Date().getTime(),event:`gtm.js`});var a=t.getElementsByTagName(n)[0],o=t.createElement(n);o.async=!0,o.src=`https://www.googletagmanager.com/gtm.js?id=`+i+``,a.parentNode.insertBefore(o,a)})(window,document,`script`,`dataLayer`,`GTM-TKZ69BJN`);</script><!-- End Google Tag Manager --><!-- Google tag (gtag.js) --><script async src="https://www.googletagmanager.com/gtag/js?id=G-E8PLTTEFKX"></script><script type="module">window.dataLayer=window.dataLayer||[];function e(){dataLayer.push(arguments)}e(`js`,new Date),e(`config`,`G-E8PLTTEFKX`);</script><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Cara Optimasi SEO Blog GitHub Pages (Sitemap, JSON-LD, og:image) — Kodename JPG</title><meta name="description" content="Checklist SEO buat blog statis di GitHub Pages: sitemap, robots.txt, canonical, JSON-LD, sampai gambar share 1200x630."><meta name="robots" content="index, follow"><meta name="author" content="Febriyan"><link rel="canonical" href="https://kodename.is-a.dev/cara-optimasi-seo-blog-github-pages.html"><link rel="alternate" hreflang="id" href="https://kodename.is-a.dev/cara-optimasi-seo-blog-github-pages.html"><link rel="alternate" hreflang="en" href="https://kodename.is-a.dev/en/cara-optimasi-seo-blog-github-pages.html"><link rel="alternate" hreflang="x-default" href="https://kodename.is-a.dev/cara-optimasi-seo-blog-github-pages.html"><!-- TODO AdSense: tempel kode verifikasi AdSense (ca-pub-...) di sini setelah akun disetujui. Jangan isi ID palsu. --><meta property="og:title" content="Cara Optimasi SEO Blog GitHub Pages (Sitemap, JSON-LD, og:image) — Kodename JPG"><meta property="og:description" content="Checklist SEO buat blog statis di GitHub Pages: sitemap, robots.txt, canonical, JSON-LD, sampai gambar share 1200x630."><meta property="og:type" content="article"><meta property="og:site_name" content="Kodename JPG"><meta property="og:url" content="https://kodename.is-a.dev/cara-optimasi-seo-blog-github-pages.html"><meta property="og:image" content="https://kodename.is-a.dev/img/og-image.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Kodename JPG — Tutorial Linux, Web &amp; AI Agent"><meta property="og:locale" content="id_ID"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Libre+Bodoni:wght@500;600;700&family=Public+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet"><link rel="stylesheet" href="/css/docs.css"><script type="module">(function(){try{var e=localStorage.getItem(`kodename-theme`);e!==`light`&&e!==`dark`&&(e=window.matchMedia(`(prefers-color-scheme: dark)`).matches?`dark`:`light`),document.documentElement.setAttribute(`data-theme`,e)}catch{}})();</script><script type="module">(function(){try{if(new URLSearchParams(location.search).get(`lang`)||localStorage.getItem(`site-lang`))return;var e=(navigator.language||navigator.userLanguage||`id`).toLowerCase();if(e.indexOf(`id`)!==0&&e.indexOf(`in`)!==0){var t=location.pathname.replace(/^\//,``);location.replace(`/en/`+t)}}catch{}})();</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Cara Optimasi SEO Blog GitHub Pages (Sitemap, JSON-LD, og:image)","description":"Checklist SEO buat blog statis di GitHub Pages: sitemap, robots.txt, canonical, JSON-LD, sampai gambar share 1200x630.","url":"https://kodename.is-a.dev/cara-optimasi-seo-blog-github-pages.html","datePublished":"2026-11-26","dateModified":"2026-11-26","inLanguage":"id","author":{"@type":"Person","name":"Febriyan","url":"https://github.com/Kodename-jpg"},"publisher":{"@type":"Organization","name":"Kodename JPG","url":"https://kodename.is-a.dev"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://kodename.is-a.dev/cara-optimasi-seo-blog-github-pages.html"}}</script></head><body><!-- Google Tag Manager (noscript) --><noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-TKZ69BJN" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript><!-- End Google Tag Manager (noscript) --><div class="progress" id="reading-progress"></div><header class="topbar"><div class="wrap topbar-inner"><a class="brand" href="/" aria-label="Kodename JPG — Beranda"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><rect x="2" y="4" width="20" height="16" rx="3" stroke="currentColor" stroke-width="1.8"></rect><path d="m7 9 3 3-3 3M12 15h5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></span><span class="brand-name">Kodename JPG</span></a><nav class="mainnav" aria-label="Navigasi utama"><div class="nav-links"><a href="/" class>Beranda</a><a href="/tutorial.html" class="active" aria-current="page">Tutorial</a><a href="/arsip.html" class>Arsip</a><a href="/tentang.html" class>Tentang</a><a href="/proyek.html" class>Proyek</a><a href="/search.html" class>Cari</a></div></nav><button id="theme-toggle" class="icon-btn theme-toggle" type="button" aria-label="Ganti ke mode malam" title="Ganti ke mode malam" data-label-dark="Ganti ke mode malam" data-label-light="Ganti ke mode siang"><svg class="icon-moon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 13.5A8.5 8.5 0 0 1 10.5 4 8.5 8.5 0 1 0 20 13.5Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"></path></svg><svg class="icon-sun" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.8"></circle><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"></path></svg></button><div class="lang-switch" role="group" aria-label="Pilih bahasa"><span class="lang-active" aria-current="true">ID</span><span class="lang-sep" aria-hidden="true">|</span><a href="/en/cara-optimasi-seo-blog-github-pages.html" lang="en" onclick="try{localStorage.setItem('site-lang','en')}catch(e){}">EN</a></div><button id="drawer-toggle" class="icon-btn hamburger" type="button" aria-label="Menu" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path></svg></button></div></header><div class="drawer-backdrop" id="drawer-backdrop"></div><aside class="drawer" id="drawer" aria-label="Menu"><div style="display:flex;align-items:center;margin-bottom:12px"><span style="font-weight:800;font-size:17px">Kodename JPG</span><button id="drawer-close" class="icon-btn drawer-close" type="button" aria-label="Tutup menu"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path></svg></button></div><nav class="drawer-nav" aria-label="Navigasi utama"><a href="/" class>Beranda</a><a href="/tutorial.html" class="active" aria-current="page">Tutorial</a><a href="/arsip.html" class>Arsip</a><a href="/tentang.html" class>Tentang</a><a href="/proyek.html" class>Proyek</a><a href="/search.html" class>Cari</a></nav><div class="sidebar-group" style="--series-accent: #7c5cff"><p class="sidebar-series"><span class="series-dot" aria-hidden="true"></span>AI Lokal</p><ul><li><a href="/rag-lokal-dokumen-pribadi-open-webui.html" class>Membuat Web Pencari Dokumen Pribadi (Local RAG) dengan Open WebUI</a></li><li><a href="/akses-ai-lokal-dari-hp-cloudflare-tunnel.html" class>Mengakses AI Lokal dari HP via Jaringan Lokal &amp; Cloudflare Tunnel</a></li><li><a href="/ollama-open-webui-laptop-kentang.html" class>AI Lokal di Linux: Ollama + Open WebUI di Laptop Kentang (CPU Only)</a></li></ul></div><div class="sidebar-group" style="--series-accent: #e5484d"><p class="sidebar-series"><span class="series-dot" aria-hidden="true"></span>Bug Bounty</p><ul><li><a href="/cara-berburu-bug-bounty-dengan-agentic-bug-hunter.html" class>Cara Berburu Bug Bounty dengan Agentic-Bug-Hunter (Gratis, AI Lokal)</a></li></ul></div><div class="sidebar-group" style="--series-accent: #d97706"><p class="sidebar-series"><span class="series-dot" aria-hidden="true"></span>Linux</p><ul><li><a href="/rekomendasi-linux-ringan-untuk-laptop-lama.html" class>Rekomendasi Linux ISO Kecil dan Ringan untuk Laptop Lama (Kentang)</a></li><li><a href="/cara-bikin-usb-bootable-ventoy.html" class>Cara Bikin USB Bootable Ventoy (Kedetek di HP dan Laptop)</a></li><li><a href="/konfigurasi-virtual-host-apache-server-di-archlinux.html" class>Konfigurasi Virtual Host Apache Server di ArchLinux</a></li><li><a href="/instal-apache-mysql-php-phpmyadmin-di-archlinux.html" class>Instal Apache, MySQL, PHP dan phpMyAdmin di ArchLinux</a></li></ul></div><div class="sidebar-group" style="--series-accent: #2563eb"><p class="sidebar-series"><span class="series-dot" aria-hidden="true"></span>Web &amp; Blog</p><ul><li><a href="/cara-optimasi-seo-blog-github-pages.html" class="current" aria-current="page">Cara Optimasi SEO Blog GitHub Pages (Sitemap, JSON-LD, og:image)</a></li><li><a href="/cara-pasang-google-analytics-4-dan-tag-manager-di-blog-statis.html" class>Cara Pasang Google Analytics 4 dan Tag Manager di Blog Statis</a></li><li><a href="/cara-deploy-blog-statis-ke-github-pages.html" class>Cara Deploy Blog Statis ke GitHub Pages</a></li></ul></div><div class="sidebar-group" style="--series-accent: #16a34a"><p class="sidebar-series"><span class="series-dot" aria-hidden="true"></span>make.fun</p><ul><li><a href="/cara-ikut-bounty-make-fun-pakai-ai-agent.html" class>Cara Ikut Bounty make.fun Pakai AI Agent</a></li><li><a href="/cara-daftar-make-fun-dengan-agent.html" class>Cara Daftar make.fun dengan Agent dan Biar Agent Cari Bounty Sendiri</a></li></ul></div><div class="sidebar-group" style="--series-accent: #0d9488"><p class="sidebar-series"><span class="series-dot" aria-hidden="true"></span>Lainnya</p><ul><li><a href="/cara-bikin-shorts-cerita-otomatis.html" class>Cara Bikin YouTube Shorts Cerita Otomatis (Stikman + TTS)</a></li><li><a href="/cara-mint-nft-gratis-di-bsc-dengan-aman.html" class>Cara Mint NFT Gratis di BSC dengan Aman</a></li><li><a href="/cara-bikin-bot-tank-battle-training.html" class>Cara Bikin Bot Tank di battle.training</a></li></ul></div></aside><div class="wrap"><div class="docs-layout"><aside class="docs-sidebar" aria-label="Daftar tutorial"><div class="sidebar-group" style="--series-accent: #7c5cff"><p class="sidebar-series"><span class="series-dot" aria-hidden="true"></span>AI Lokal</p><ul><li><a href="/rag-lokal-dokumen-pribadi-open-webui.html" class>Membuat Web Pencari Dokumen Pribadi (Local RAG) dengan Open WebUI</a></li><li><a href="/akses-ai-lokal-dari-hp-cloudflare-tunnel.html" class>Mengakses AI Lokal dari HP via Jaringan Lokal &amp; Cloudflare Tunnel</a></li><li><a href="/ollama-open-webui-laptop-kentang.html" class>AI Lokal di Linux: Ollama + Open WebUI di Laptop Kentang (CPU Only)</a></li></ul></div><div class="sidebar-group" style="--series-accent: #e5484d"><p class="sidebar-series"><span class="series-dot" aria-hidden="true"></span>Bug Bounty</p><ul><li><a href="/cara-berburu-bug-bounty-dengan-agentic-bug-hunter.html" class>Cara Berburu Bug Bounty dengan Agentic-Bug-Hunter (Gratis, AI Lokal)</a></li></ul></div><div class="sidebar-group" style="--series-accent: #d97706"><p class="sidebar-series"><span class="series-dot" aria-hidden="true"></span>Linux</p><ul><li><a href="/rekomendasi-linux-ringan-untuk-laptop-lama.html" class>Rekomendasi Linux ISO Kecil dan Ringan untuk Laptop Lama (Kentang)</a></li><li><a href="/cara-bikin-usb-bootable-ventoy.html" class>Cara Bikin USB Bootable Ventoy (Kedetek di HP dan Laptop)</a></li><li><a href="/konfigurasi-virtual-host-apache-server-di-archlinux.html" class>Konfigurasi Virtual Host Apache Server di ArchLinux</a></li><li><a href="/instal-apache-mysql-php-phpmyadmin-di-archlinux.html" class>Instal Apache, MySQL, PHP dan phpMyAdmin di ArchLinux</a></li></ul></div><div class="sidebar-group" style="--series-accent: #2563eb"><p class="sidebar-series"><span class="series-dot" aria-hidden="true"></span>Web &amp; Blog</p><ul><li><a href="/cara-optimasi-seo-blog-github-pages.html" class="current" aria-current="page">Cara Optimasi SEO Blog GitHub Pages (Sitemap, JSON-LD, og:image)</a></li><li><a href="/cara-pasang-google-analytics-4-dan-tag-manager-di-blog-statis.html" class>Cara Pasang Google Analytics 4 dan Tag Manager di Blog Statis</a></li><li><a href="/cara-deploy-blog-statis-ke-github-pages.html" class>Cara Deploy Blog Statis ke GitHub Pages</a></li></ul></div><div class="sidebar-group" style="--series-accent: #16a34a"><p class="sidebar-series"><span class="series-dot" aria-hidden="true"></span>make.fun</p><ul><li><a href="/cara-ikut-bounty-make-fun-pakai-ai-agent.html" class>Cara Ikut Bounty make.fun Pakai AI Agent</a></li><li><a href="/cara-daftar-make-fun-dengan-agent.html" class>Cara Daftar make.fun dengan Agent dan Biar Agent Cari Bounty Sendiri</a></li></ul></div><div class="sidebar-group" style="--series-accent: #0d9488"><p class="sidebar-series"><span class="series-dot" aria-hidden="true"></span>Lainnya</p><ul><li><a href="/cara-bikin-shorts-cerita-otomatis.html" class>Cara Bikin YouTube Shorts Cerita Otomatis (Stikman + TTS)</a></li><li><a href="/cara-mint-nft-gratis-di-bsc-dengan-aman.html" class>Cara Mint NFT Gratis di BSC dengan Aman</a></li><li><a href="/cara-bikin-bot-tank-battle-training.html" class>Cara Bikin Bot Tank di battle.training</a></li></ul></div></aside><article class="docs-article"><nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Beranda</a><span class="sep" aria-hidden="true">›</span><a href="/tutorial.html">Tutorial</a><span class="sep" aria-hidden="true">›</span><span class="current">Cara Optimasi SEO Blog GitHub Pages (Sitemap, JSON-LD, og:image)</span></nav><span class="chip" style="--series-accent: #2563eb"><span class="series-dot" aria-hidden="true"></span>Web &amp; Blog</span><h1>Cara Optimasi SEO Blog GitHub Pages (Sitemap, JSON-LD, og:image)</h1><p class="article-meta">Ditulis: 26 Nov 2026 · Level: Pemula · Kategori: Web · 5 mnt baca</p><details class="toc-mobile"><summary>Di halaman ini</summary><nav aria-label="Di halaman ini"><a href="#1-sitemapxml--daftar-semua-halaman" data-toc-link>1. Sitemap.xml — Daftar Semua Halaman</a><a href="#2-robotstxt--kasih-tahu-google-halaman-yang-boleh-dibaca" data-toc-link>2. robots.txt — Kasih Tahu Google Halaman yang Boleh Dibaca</a><a href="#3-canonical--satu-url-resmi-per-halaman" data-toc-link>3. Canonical — Satu URL Resmi per Halaman</a><a href="#4-meta-description-unik-tiap-halaman" data-toc-link>4. Meta Description Unik Tiap Halaman</a><a href="#5-json-ld-blogposting--data-terstruktur" data-toc-link>5. JSON-LD BlogPosting — Data Terstruktur</a><a href="#6-open-graph--preview-share-yang-menarik" data-toc-link>6. Open Graph — Preview Share yang Menarik</a><a href="#7-satu-h1-dan-hierarki-heading-yang-benar" data-toc-link>7. Satu H1 dan Hierarki Heading yang Benar</a><a href="#8-alt-text-di-semua-gambar" data-toc-link>8. Alt Text di Semua Gambar</a><a href="#9-internal-link-root-relative" data-toc-link>9. Internal Link Root-Relative</a><a href="#cara-submit-sitemap-ke-google-search-console" data-toc-link>Cara Submit Sitemap ke Google Search Console</a><a href="#cara-cek-hasilnya" data-toc-link>Cara Cek Hasilnya</a><a href="#kesalahan-umum" data-toc-link>Kesalahan Umum</a><a href="#referensi" data-toc-link>Referensi</a></nav></details><div class="article-body"><p>Blog kamu sudah live di GitHub Pages, tapi coba cari di Google — belum tentu muncul. Supaya Google bisa menemukan, membaca, dan menampilkan blog kamu di hasil pencarian, ada beberapa hal dasar yang harus dipasang. Semuanya gratis, tidak butuh server, dan cukup dilakukan sekali. Ini checklist-nya.</p>
+<p><img src="/img/diagram-seo-checklist.svg" alt="Checklist 9 poin SEO untuk blog GitHub Pages: sitemap, robots.txt, canonical, meta description, JSON-LD, Open Graph, satu H1, alt text, dan internal link"></p>
+<p><em>Gambar 1: Checklist 9 poin SEO untuk blog GitHub Pages.</em></p>
+<h2 id="1-sitemapxml--daftar-semua-halaman">1. Sitemap.xml — Daftar Semua Halaman</h2>
+<p><code>sitemap.xml</code> adalah daftar semua halaman blog kamu, lengkap dengan tanggal terakhir diubah (<code>lastmod</code>). Google membaca file ini untuk menemukan halaman baru di blog kamu. Buat file <code>sitemap.xml</code> di root repository, lalu isi satu blok <code>&lt;url&gt;</code> untuk setiap halaman:</p>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="plaintext"><code><span class="line"><span>&lt;?xml version="1.0" encoding="UTF-8"?&gt;</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>            &lt;urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"&gt;</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>              &lt;url&gt;</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>                &lt;loc&gt;https://kodename-jpg.github.io/&lt;/loc&gt;</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>                &lt;lastmod&gt;2026-11-26&lt;/lastmod&gt;</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>              &lt;/url&gt;</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>              &lt;url&gt;</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>                &lt;loc&gt;https://kodename-jpg.github.io/tutorial.html&lt;/loc&gt;</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>                &lt;lastmod&gt;2026-11-26&lt;/lastmod&gt;</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>              &lt;/url&gt;</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>            &lt;/urlset&gt;</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>            &lt;?xml version="1.0" encoding="UTF-8"?&gt;</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>            &lt;urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"&gt;</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>              &lt;url&gt;</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>                &lt;loc&gt;https://kodename-jpg.github.io/&lt;/loc&gt;</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>                &lt;lastmod&gt;2026-11-26&lt;/lastmod&gt;</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>              &lt;/url&gt;</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>              &lt;url&gt;</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>                &lt;loc&gt;https://kodename-jpg.github.io/tutorial.html&lt;/loc&gt;</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>                &lt;lastmod&gt;2026-11-26&lt;/lastmod&gt;</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>              &lt;/url&gt;</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>            &lt;/urlset&gt;</span></span></code></pre>
+<p>Setiap kali menambah halaman baru, tambahkan satu blok <code>&lt;url&gt;</code> lagi, dan update <code>lastmod</code> setiap kali isi halaman diubah.</p>
+<blockquote>
+<p><strong>Tips:</strong> Sitemap tidak menjamin halaman langsung terindeks — dia hanya membantu Google menemukan halaman kamu. Pengindeksan tetap butuh waktu.</p>
+</blockquote>
+<h2 id="2-robotstxt--kasih-tahu-google-halaman-yang-boleh-dibaca">2. robots.txt — Kasih Tahu Google Halaman yang Boleh Dibaca</h2>
+<p><code>robots.txt</code> memberi tahu mesin pencari halaman mana yang boleh dibaca. Letakkan file ini di root repository, sejajar dengan <code>sitemap.xml</code>:</p>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="plaintext"><code><span class="line"><span>User-agent: *</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>            Allow: /</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>            Sitemap: https://kodename-jpg.github.io/sitemap.xml</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>            User-agent: *</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>            Allow: /</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>            Sitemap: https://kodename-jpg.github.io/sitemap.xml</span></span></code></pre>
+<p><code>Allow: /</code> artinya semua halaman boleh dibaca, dan baris <code>Sitemap:</code> menunjuk ke lokasi sitemap kamu supaya Google langsung menemukannya.</p>
+<h2 id="3-canonical--satu-url-resmi-per-halaman">3. Canonical — Satu URL Resmi per Halaman</h2>
+<p>Tag <code>canonical</code> memberi tahu Google URL mana yang resmi untuk sebuah halaman. Ini penting kalau satu halaman bisa dibuka lewat beberapa alamat — tanpa canonical, Google bisa menganggapnya halaman yang berbeda-beda. Pasang di dalam <code>&lt;head&gt;</code> tiap halaman, dengan URL absolut (lengkap dengan <code>https://</code> domain):</p>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="plaintext"><code><span class="line"><span>&lt;link rel="canonical" href="https://kodename-jpg.github.io/nama-halaman.html"&gt;</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>            &lt;link rel="canonical" href="https://kodename-jpg.github.io/nama-halaman.html"&gt;</span></span></code></pre>
+<h2 id="4-meta-description-unik-tiap-halaman">4. Meta Description Unik Tiap Halaman</h2>
+<p><code>Meta description</code> adalah ringkasan 120–160 karakter yang muncul di bawah judul di hasil pencarian. Tiap halaman harus punya deskripsi sendiri yang menjelaskan isi halaman itu — jangan disalin-tempel dari halaman lain:</p>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="plaintext"><code><span class="line"><span>&lt;meta name="description" content="Checklist SEO buat blog statis di GitHub Pages: sitemap, robots.txt, canonical, JSON-LD, sampai gambar share 1200x630."&gt;</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>            &lt;meta name="description" content="Checklist SEO buat blog statis di GitHub Pages: sitemap, robots.txt, canonical, JSON-LD, sampai gambar share 1200x630."&gt;</span></span></code></pre>
+<blockquote>
+<p><strong>Perhatian:</strong> Jangan pakai deskripsi yang sama di semua halaman — Google bisa menganggap halaman-halaman itu duplikat satu sama lain.</p>
+</blockquote>
+<h2 id="5-json-ld-blogposting--data-terstruktur">5. JSON-LD BlogPosting — Data Terstruktur</h2>
+<p>JSON-LD adalah data terstruktur yang membantu Google memahami halaman kamu: ini artikel, judulnya ini, penulisnya ini, tanggal terbitnya ini. Pasang di dalam <code>&lt;head&gt;</code>, memakai tipe <code>BlogPosting</code> dari schema.org:</p>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="plaintext"><code><span class="line"><span>&lt;script type="application/ld+json"&gt;</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>            {</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>              "@context": "https://schema.org",</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>              "@type": "BlogPosting",</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>              "headline": "Judul Tutorial",</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>              "description": "Ringkasan isi tutorial.",</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>              "datePublished": "2026-11-26",</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>              "author": {</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>                "@type": "Person",</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>                "name": "Febriyan"</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>              }</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>            }</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>            &lt;/script&gt;</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>            &lt;script type="application/ld+json"&gt;</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>            {</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>              "@context": "https://schema.org",</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>              "@type": "BlogPosting",</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>              "headline": "Judul Tutorial",</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>              "description": "Ringkasan isi tutorial.",</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>              "datePublished": "2026-11-26",</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>              "author": {</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>                "@type": "Person",</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>                "name": "Febriyan"</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>              }</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>            }</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>            &lt;/script&gt;</span></span></code></pre>
+<p>Tanggal memakai format <code>YYYY-MM-DD</code>. Setelah dipasang, cek hasilnya di Rich Results Test Google — kalau ada yang salah, alat itu akan menunjukkan baris yang bermasalah.</p>
+<h2 id="6-open-graph--preview-share-yang-menarik">6. Open Graph — Preview Share yang Menarik</h2>
+<p>Saat link blog di-share di WhatsApp, Facebook, atau Telegram, tampilannya diambil dari tag Open Graph. Tanpa <code>og:image</code>, preview-nya polos tanpa gambar — orang jadi malas mengklik. Pasang tag-tag ini di dalam <code>&lt;head&gt;</code>:</p>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="plaintext"><code><span class="line"><span>&lt;meta property="og:title" content="Judul Tutorial — Kodename JPG"&gt;</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>            &lt;meta property="og:description" content="Ringkasan isi tutorial."&gt;</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>            &lt;meta property="og:image" content="https://kodename-jpg.github.io/img/og-image.jpg"&gt;</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>            &lt;meta property="og:image:width" content="1200"&gt;</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>            &lt;meta property="og:image:height" content="630"&gt;</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>            &lt;meta property="og:image:alt" content="Kodename JPG — Tutorial Linux, Web &amp; AI Agent"&gt;</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>            &lt;meta property="og:title" content="Judul Tutorial — Kodename JPG"&gt;</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>            &lt;meta property="og:description" content="Ringkasan isi tutorial."&gt;</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>            &lt;meta property="og:image" content="https://kodename-jpg.github.io/img/og-image.jpg"&gt;</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>            &lt;meta property="og:image:width" content="1200"&gt;</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>            &lt;meta property="og:image:height" content="630"&gt;</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>            &lt;meta property="og:image:alt" content="Kodename JPG — Tutorial Linux, Web &amp; AI Agent"&gt;</span></span></code></pre>
+<p>Gambar share idealnya berukuran 1200 × 630 piksel (rasio 1,91 : 1), format JPG atau PNG. Satu gambar untuk semua halaman sudah cukup; kalau mau, tiap artikel bisa memakai gambar sendiri.</p>
+<p><img src="/img/diagram-og-image.svg" alt="Ukuran gambar share og:image 1200x630 piksel dan contoh preview saat link blog dibagikan"></p>
+<p><em>Gambar 2: Ukuran gambar share 1200 × 630 dan contoh preview saat link dibagikan.</em></p>
+<blockquote>
+<p><strong>Tips:</strong> Twitter Card (<code>twitter:card</code>) itu opsional — Open Graph sudah cukup untuk preview di kebanyakan aplikasi. Blog ini tidak memakai tag Twitter sama sekali.</p>
+</blockquote>
+<h2 id="7-satu-h1-dan-hierarki-heading-yang-benar">7. Satu H1 dan Hierarki Heading yang Benar</h2>
+<p>Tiap halaman cukup punya satu <code>&lt;h1&gt;</code> — judul utama halaman. Bagian-bagian di dalamnya memakai <code>&lt;h2&gt;</code>, dan sub-bagian memakai <code>&lt;h3&gt;</code>. Jangan loncat dari <code>h1</code> langsung ke <code>h3</code>, dan jangan memakai <code>h2</code> hanya untuk memperbesar teks — kalau mau teks besar, atur lewat CSS.</p>
+<blockquote>
+<p><strong>Perhatian:</strong> H1 lebih dari satu dalam satu halaman bikin Google bingung menentukan topik utama halaman itu.</p>
+</blockquote>
+<h2 id="8-alt-text-di-semua-gambar">8. Alt Text di Semua Gambar</h2>
+<p><code>Alt text</code> menjelaskan isi gambar buat pembaca yang gambarnya tidak tampil, dan buat Google yang tidak bisa “melihat” gambar. Tulis singkat dan spesifik tentang apa yang ada di gambar:</p>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="plaintext"><code><span class="line"><span>&lt;img src="img/diagram-seo-checklist.svg" alt="Checklist 9 poin SEO untuk blog GitHub Pages"&gt;</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>            &lt;img src="img/diagram-seo-checklist.svg" alt="Checklist 9 poin SEO untuk blog GitHub Pages"&gt;</span></span></code></pre>
+<p>Kalau gambar hanya hiasan, <code>alt</code> boleh dikosongkan (<code>alt=""</code>), tapi gambar tutorial sebaiknya selalu punya alt text.</p>
+<h2 id="9-internal-link-root-relative">9. Internal Link Root-Relative</h2>
+<p>Link antar halaman di blog sebaiknya root-relative: diawali garis miring dari root domain, misalnya <code>href="/tutorial.html"</code>. Link seperti ini tetap benar walau halamannya dipindah folder:</p>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="plaintext"><code><span class="line"><span>&lt;a href="/tutorial.html"&gt;Tutorial&lt;/a&gt;</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>            &lt;a href="/tutorial.html"&gt;Tutorial&lt;/a&gt;</span></span></code></pre>
+<p>Hindari link relatif seperti <code>href="tutorial.html"</code> kalau halamanmu ada di subfolder — link-nya bisa putus.</p>
+<h2 id="cara-submit-sitemap-ke-google-search-console">Cara Submit Sitemap ke Google Search Console</h2>
+<p>Supaya Google cepat menemukan sitemap kamu, kirim langsung lewat Google Search Console (gratis):</p>
+<p>1. Buka <a href="https://search.google.com/search-console">search.google.com/search-console</a> dan login dengan akun Google kamu.</p>
+<p>2. Tambah properti dengan alamat blog kamu, misalnya <code>kodename-jpg.github.io</code>.</p>
+<p>3. Verifikasi kepemilikan — upload file HTML verifikasi atau tempel meta tag yang diberikan Google.</p>
+<p>4. Buka menu Sitemaps, masukkan <code>sitemap.xml</code>, lalu klik Submit.</p>
+<p>5. Tunggu Google membaca sitemap kamu.</p>
+<h2 id="cara-cek-hasilnya">Cara Cek Hasilnya</h2>
+<p>Di Search Console, buka menu Performance (Performa). Di sana ada <code>impressions</code> (berapa kali blog kamu muncul di hasil pencarian), <code>clicks</code> (berapa kali diklik), dan <code>average position</code> (posisi rata-rata di hasil pencarian). Cek juga menu Pages (Halaman) untuk melihat halaman mana yang sudah terindeks dan mana yang belum.</p>
+<p>Butuh beberapa hari sampai minggu sampai halaman terindeks — minggu pertama angka 0 itu normal. Yang penting angkanya naik pelan-pelan dari waktu ke waktu.</p>
+<blockquote>
+<p><strong>Tips:</strong> Jangan panik kalau minggu pertama masih 0 — Google butuh waktu merayapi dan mengindeks situs baru. Sambil menunggu, terus tambah konten.</p>
+</blockquote>
+<h2 id="kesalahan-umum">Kesalahan Umum</h2>
+<ul>
+<li>Meta description sama di semua halaman.</li>
+<li>Tidak ada canonical — Google menebak sendiri URL resmi tiap halaman.</li>
+<li>Gambar tanpa alt text.</li>
+<li>H1 lebih dari satu dalam satu halaman.</li>
+<li>Sitemap tidak di-update setelah menambah halaman baru.</li>
+</ul>
+<h2 id="referensi">Referensi</h2>
+<ol>
+<li><a href="https://developers.google.com/search/docs/fundamentals/seo-starter-guide">Google Search Central — SEO Starter Guide</a></li>
+<li><a href="https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap">Google Search Central — Membangun dan mengirim sitemap</a></li>
+<li><a href="https://schema.org/BlogPosting">Schema.org — BlogPosting</a></li>
+</ol>
+</div><nav class="prev-next" aria-label="Artikel lain"><a href="/cara-pasang-google-analytics-4-dan-tag-manager-di-blog-statis.html" class="pn-prev"><span class="pn-label">← Artikel sebelumnya</span><span class="pn-title">Cara Pasang Google Analytics 4 dan Tag Manager di Blog Statis</span></a><a href="/cara-ikut-bounty-make-fun-pakai-ai-agent.html" class="pn-next"><span class="pn-label">Artikel berikutnya →</span><span class="pn-title">Cara Ikut Bounty make.fun Pakai AI Agent</span></a></nav><div class="support-box"><p><b>Suka tutorial ini?</b> Dukung penulis biar makin banyak tutorial gratis.</p><a class="btn btn-primary" href="https://saweria.co/Febri007" target="_blank" rel="noopener">Dukung via Saweria</a></div><section class="comments"><h2>Komentar</h2><!-- Giscus: komentar via GitHub Discussions. --><script src="https://giscus.app/client.js" data-repo="Kodename-jpg/Kodename-jpg.github.io" data-repo-id="R_kgDOP4J1PA" data-category="Announcements" data-category-id="DIC_kwDOP4J1PM4DMS-8" data-mapping="pathname" data-strict="0" data-reactions-enabled="1" data-emit-metadata="0" data-input-position="bottom" data-theme="preferred_color_scheme" data-lang="id" crossorigin="anonymous" async></script></section></article><aside class="docs-toc" aria-label="Di halaman ini"><h2>Di halaman ini</h2><nav><a href="#1-sitemapxml--daftar-semua-halaman" data-toc-link>1. Sitemap.xml — Daftar Semua Halaman</a><a href="#2-robotstxt--kasih-tahu-google-halaman-yang-boleh-dibaca" data-toc-link>2. robots.txt — Kasih Tahu Google Halaman yang Boleh Dibaca</a><a href="#3-canonical--satu-url-resmi-per-halaman" data-toc-link>3. Canonical — Satu URL Resmi per Halaman</a><a href="#4-meta-description-unik-tiap-halaman" data-toc-link>4. Meta Description Unik Tiap Halaman</a><a href="#5-json-ld-blogposting--data-terstruktur" data-toc-link>5. JSON-LD BlogPosting — Data Terstruktur</a><a href="#6-open-graph--preview-share-yang-menarik" data-toc-link>6. Open Graph — Preview Share yang Menarik</a><a href="#7-satu-h1-dan-hierarki-heading-yang-benar" data-toc-link>7. Satu H1 dan Hierarki Heading yang Benar</a><a href="#8-alt-text-di-semua-gambar" data-toc-link>8. Alt Text di Semua Gambar</a><a href="#9-internal-link-root-relative" data-toc-link>9. Internal Link Root-Relative</a><a href="#cara-submit-sitemap-ke-google-search-console" data-toc-link>Cara Submit Sitemap ke Google Search Console</a><a href="#cara-cek-hasilnya" data-toc-link>Cara Cek Hasilnya</a><a href="#kesalahan-umum" data-toc-link>Kesalahan Umum</a><a href="#referensi" data-toc-link>Referensi</a></nav></aside></div></div><footer class="site-footer"><div class="wrap footer-inner"><div><p class="footer-name">Kodename JPG</p><p class="footer-tag">Tutorial Linux, web, dan AI agent — ditulis dari pengalaman, gratis dipraktikkan.</p></div><nav class="footer-nav" aria-label="Navigasi footer"><a href="/">Beranda</a><a href="/tutorial.html">Tutorial</a><a href="/arsip.html">Arsip</a><a href="/tentang.html">Tentang</a><a href="/proyek.html">Proyek</a><a href="/search.html">Cari</a></nav></div><div class="wrap footer-bottom"><p>© 2026 Febriyan · Kodename JPG · <a href="/privasi.html">Privasi</a> · <a href="/syarat.html">Syarat</a> · <a href="https://saweria.co/Febri007" target="_blank" rel="noopener">Dukung via Saweria</a></p></div></footer><script src="/js/docs.js"></script></body></html>

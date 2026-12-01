@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://kodename-jpg.github.io/sitemap.xml
+Sitemap: https://kodename.is-a.dev/sitemap-index.xml
