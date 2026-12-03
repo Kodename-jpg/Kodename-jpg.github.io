@@ -1,0 +1,213 @@
+<!DOCTYPE html><html lang="id"><head><!-- Google Tag Manager --><script type="module">(function(e,t,n,r,i){e[r]=e[r]||[],e[r].push({"gtm.start":new Date().getTime(),event:`gtm.js`});var a=t.getElementsByTagName(n)[0],o=t.createElement(n);o.async=!0,o.src=`https://www.googletagmanager.com/gtm.js?id=`+i+``,a.parentNode.insertBefore(o,a)})(window,document,`script`,`dataLayer`,`GTM-TKZ69BJN`);</script><!-- End Google Tag Manager --><!-- Google tag (gtag.js) --><script async src="https://www.googletagmanager.com/gtag/js?id=G-E8PLTTEFKX"></script><script type="module">window.dataLayer=window.dataLayer||[];function e(){dataLayer.push(arguments)}e(`js`,new Date),e(`config`,`G-E8PLTTEFKX`);</script><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Perintah Dasar Terminal Linux — Kodename JPG</title><meta name="description" content="Perintah dasar terminal Linux: file, folder, dan permission."><meta name="robots" content="index, follow"><meta name="author" content="Febriyan"><link rel="canonical" href="https://kodename.is-a.dev/perintah-dasar-terminal-linux.html"><link rel="alternate" hreflang="id" href="https://kodename.is-a.dev/perintah-dasar-terminal-linux.html"><link rel="alternate" hreflang="en" href="https://kodename.is-a.dev/en/perintah-dasar-terminal-linux.html"><link rel="alternate" hreflang="x-default" href="https://kodename.is-a.dev/perintah-dasar-terminal-linux.html"><!-- TODO AdSense: tempel kode verifikasi AdSense (ca-pub-...) di sini setelah akun disetujui. Jangan isi ID palsu. --><meta property="og:title" content="Perintah Dasar Terminal Linux — Kodename JPG"><meta property="og:description" content="Perintah dasar terminal Linux: file, folder, dan permission."><meta property="og:type" content="article"><meta property="og:site_name" content="Kodename JPG"><meta property="og:url" content="https://kodename.is-a.dev/perintah-dasar-terminal-linux.html"><meta property="og:image" content="https://kodename.is-a.dev/img/og-image.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Kodename JPG — Tutorial Linux, Web &amp; AI Agent"><meta property="og:locale" content="id_ID"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Libre+Bodoni:wght@500;600;700&family=Public+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet"><link rel="stylesheet" href="/css/docs.css"><script type="module">(function(){try{var e=localStorage.getItem(`kodename-theme`);e!==`light`&&e!==`dark`&&(e=window.matchMedia(`(prefers-color-scheme: dark)`).matches?`dark`:`light`),document.documentElement.setAttribute(`data-theme`,e)}catch{}})();</script><script type="module">(function(){try{if(new URLSearchParams(location.search).get(`lang`)||localStorage.getItem(`site-lang`))return;var e=(navigator.language||navigator.userLanguage||`id`).toLowerCase();if(e.indexOf(`id`)!==0&&e.indexOf(`in`)!==0){var t=location.pathname.replace(/^\//,``);location.replace(`/en/`+t)}}catch{}})();</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Perintah Dasar Terminal Linux","description":"Perintah dasar terminal Linux: file, folder, dan permission.","url":"https://kodename.is-a.dev/perintah-dasar-terminal-linux.html","datePublished":"2026-12-03","dateModified":"2026-12-03","inLanguage":"id","author":{"@type":"Person","name":"Febriyan","url":"https://github.com/Kodename-jpg"},"publisher":{"@type":"Organization","name":"Kodename JPG","url":"https://kodename.is-a.dev"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://kodename.is-a.dev/perintah-dasar-terminal-linux.html"}}</script></head><body><!-- Google Tag Manager (noscript) --><noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-TKZ69BJN" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript><!-- End Google Tag Manager (noscript) --><div class="progress" id="reading-progress"></div><header class="topbar"><div class="wrap topbar-inner"><a class="brand" href="/" aria-label="Kodename JPG — Beranda"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><rect x="2" y="4" width="20" height="16" rx="3" stroke="currentColor" stroke-width="1.8"></rect><path d="m7 9 3 3-3 3M12 15h5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></span><span class="brand-name">Kodename JPG</span></a><nav class="mainnav" aria-label="Navigasi utama"><div class="nav-links"><a href="/" class>Beranda</a><a href="/tutorial.html" class="active" aria-current="page">Tutorial</a><a href="/arsip.html" class>Arsip</a><a href="/tentang.html" class>Tentang</a><a href="/proyek.html" class>Proyek</a><a href="/search.html" class>Cari</a></div></nav><button id="theme-toggle" class="icon-btn theme-toggle" type="button" aria-label="Ganti ke mode malam" title="Ganti ke mode malam" data-label-dark="Ganti ke mode malam" data-label-light="Ganti ke mode siang"><svg class="icon-moon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 13.5A8.5 8.5 0 0 1 10.5 4 8.5 8.5 0 1 0 20 13.5Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"></path></svg><svg class="icon-sun" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.8"></circle><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"></path></svg></button><div class="lang-switch" role="group" aria-label="Pilih bahasa"><span class="lang-active" aria-current="true">ID</span><span class="lang-sep" aria-hidden="true">|</span><a href="/en/perintah-dasar-terminal-linux.html" lang="en" onclick="try{localStorage.setItem('site-lang','en')}catch(e){}">EN</a></div><button id="drawer-toggle" class="icon-btn hamburger" type="button" aria-label="Menu" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path></svg></button></div></header><div class="drawer-backdrop" id="drawer-backdrop"></div><aside class="drawer" id="drawer" aria-label="Menu"><div style="display:flex;align-items:center;margin-bottom:12px"><span style="font-weight:800;font-size:17px">Kodename JPG</span><button id="drawer-close" class="icon-btn drawer-close" type="button" aria-label="Tutup menu"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path></svg></button></div><nav class="drawer-nav" aria-label="Navigasi utama"><a href="/" class>Beranda</a><a href="/tutorial.html" class="active" aria-current="page">Tutorial</a><a href="/arsip.html" class>Arsip</a><a href="/tentang.html" class>Tentang</a><a href="/proyek.html" class>Proyek</a><a href="/search.html" class>Cari</a></nav><div class="sidebar-group" style="--series-accent: #7c5cff"><p class="sidebar-series"><span class="series-dot" aria-hidden="true"></span>AI Lokal</p><ul><li><a href="/rag-lokal-dokumen-pribadi-open-webui.html" class>Membuat Web Pencari Dokumen Pribadi (Local RAG) dengan Open WebUI</a></li><li><a href="/akses-ai-lokal-dari-hp-cloudflare-tunnel.html" class>Mengakses AI Lokal dari HP via Jaringan Lokal &amp; Cloudflare Tunnel</a></li><li><a href="/ollama-open-webui-laptop-kentang.html" class>AI Lokal di Linux: Ollama + Open WebUI di Laptop Kentang (CPU Only)</a></li></ul></div><div class="sidebar-group" style="--series-accent: #e5484d"><p class="sidebar-series"><span class="series-dot" aria-hidden="true"></span>Bug Bounty</p><ul><li><a href="/cara-berburu-bug-bounty-dengan-agentic-bug-hunter.html" class>Cara Berburu Bug Bounty dengan Agentic-Bug-Hunter (Gratis, AI Lokal)</a></li></ul></div><div class="sidebar-group" style="--series-accent: #d97706"><p class="sidebar-series"><span class="series-dot" aria-hidden="true"></span>Linux</p><ul><li><a href="/perintah-dasar-terminal-linux.html" class="current" aria-current="page">Perintah Dasar Terminal Linux</a></li><li><a href="/cara-install-arch-linux-dari-nol.html" class>Cara Install Arch Linux dari Nol</a></li><li><a href="/pasang-https-gratis-dengan-certbot-di-archlinux.html" class>Pasang HTTPS Gratis dengan Certbot di ArchLinux</a></li><li><a href="/rekomendasi-linux-ringan-untuk-laptop-lama.html" class>Rekomendasi Linux ISO Kecil dan Ringan untuk Laptop Lama (Kentang)</a></li><li><a href="/cara-bikin-usb-bootable-ventoy.html" class>Cara Bikin USB Bootable Ventoy (Kedetek di HP dan Laptop)</a></li><li><a href="/konfigurasi-virtual-host-apache-server-di-archlinux.html" class>Konfigurasi Virtual Host Apache Server di ArchLinux</a></li><li><a href="/instal-apache-mysql-php-phpmyadmin-di-archlinux.html" class>Instal Apache, MySQL, PHP dan phpMyAdmin di ArchLinux</a></li></ul></div><div class="sidebar-group" style="--series-accent: #2563eb"><p class="sidebar-series"><span class="series-dot" aria-hidden="true"></span>Web &amp; Blog</p><ul><li><a href="/cara-membuat-blog-gratis-dengan-astro-dan-github-pages.html" class>Cara Membuat Blog Gratis dengan Astro dan GitHub Pages</a></li><li><a href="/cara-optimasi-seo-blog-github-pages.html" class>Cara Optimasi SEO Blog GitHub Pages (Sitemap, JSON-LD, og:image)</a></li><li><a href="/cara-pasang-google-analytics-4-dan-tag-manager-di-blog-statis.html" class>Cara Pasang Google Analytics 4 dan Tag Manager di Blog Statis</a></li><li><a href="/cara-deploy-blog-statis-ke-github-pages.html" class>Cara Deploy Blog Statis ke GitHub Pages</a></li></ul></div><div class="sidebar-group" style="--series-accent: #16a34a"><p class="sidebar-series"><span class="series-dot" aria-hidden="true"></span>make.fun</p><ul><li><a href="/cara-ikut-bounty-make-fun-pakai-ai-agent.html" class>Cara Ikut Bounty make.fun Pakai AI Agent</a></li><li><a href="/cara-daftar-make-fun-dengan-agent.html" class>Cara Daftar make.fun dengan Agent dan Biar Agent Cari Bounty Sendiri</a></li></ul></div><div class="sidebar-group" style="--series-accent: #0d9488"><p class="sidebar-series"><span class="series-dot" aria-hidden="true"></span>Lainnya</p><ul><li><a href="/cara-mencabut-izin-token-di-wallet.html" class>Cara Mencabut Izin Token di Wallet</a></li><li><a href="/cara-menghubungkan-binance-agentic-wallet-ke-ai-agent.html" class>Cara Menghubungkan Binance Agentic Wallet ke AI Agent</a></li><li><a href="/cara-pasang-skill-lemo-opuscar.html" class>Cara Pasang Skill Lemo-Opuscar</a></li><li><a href="/cara-bikin-shorts-cerita-otomatis.html" class>Cara Bikin YouTube Shorts Cerita Otomatis (Stikman + TTS)</a></li><li><a href="/cara-mint-nft-gratis-di-bsc-dengan-aman.html" class>Cara Mint NFT Gratis di BSC dengan Aman</a></li><li><a href="/cara-bikin-bot-tank-battle-training.html" class>Cara Bikin Bot Tank di battle.training</a></li></ul></div></aside><div class="wrap"><div class="docs-layout"><aside class="docs-sidebar" aria-label="Daftar tutorial"><div class="sidebar-group" style="--series-accent: #7c5cff"><p class="sidebar-series"><span class="series-dot" aria-hidden="true"></span>AI Lokal</p><ul><li><a href="/rag-lokal-dokumen-pribadi-open-webui.html" class>Membuat Web Pencari Dokumen Pribadi (Local RAG) dengan Open WebUI</a></li><li><a href="/akses-ai-lokal-dari-hp-cloudflare-tunnel.html" class>Mengakses AI Lokal dari HP via Jaringan Lokal &amp; Cloudflare Tunnel</a></li><li><a href="/ollama-open-webui-laptop-kentang.html" class>AI Lokal di Linux: Ollama + Open WebUI di Laptop Kentang (CPU Only)</a></li></ul></div><div class="sidebar-group" style="--series-accent: #e5484d"><p class="sidebar-series"><span class="series-dot" aria-hidden="true"></span>Bug Bounty</p><ul><li><a href="/cara-berburu-bug-bounty-dengan-agentic-bug-hunter.html" class>Cara Berburu Bug Bounty dengan Agentic-Bug-Hunter (Gratis, AI Lokal)</a></li></ul></div><div class="sidebar-group" style="--series-accent: #d97706"><p class="sidebar-series"><span class="series-dot" aria-hidden="true"></span>Linux</p><ul><li><a href="/perintah-dasar-terminal-linux.html" class="current" aria-current="page">Perintah Dasar Terminal Linux</a></li><li><a href="/cara-install-arch-linux-dari-nol.html" class>Cara Install Arch Linux dari Nol</a></li><li><a href="/pasang-https-gratis-dengan-certbot-di-archlinux.html" class>Pasang HTTPS Gratis dengan Certbot di ArchLinux</a></li><li><a href="/rekomendasi-linux-ringan-untuk-laptop-lama.html" class>Rekomendasi Linux ISO Kecil dan Ringan untuk Laptop Lama (Kentang)</a></li><li><a href="/cara-bikin-usb-bootable-ventoy.html" class>Cara Bikin USB Bootable Ventoy (Kedetek di HP dan Laptop)</a></li><li><a href="/konfigurasi-virtual-host-apache-server-di-archlinux.html" class>Konfigurasi Virtual Host Apache Server di ArchLinux</a></li><li><a href="/instal-apache-mysql-php-phpmyadmin-di-archlinux.html" class>Instal Apache, MySQL, PHP dan phpMyAdmin di ArchLinux</a></li></ul></div><div class="sidebar-group" style="--series-accent: #2563eb"><p class="sidebar-series"><span class="series-dot" aria-hidden="true"></span>Web &amp; Blog</p><ul><li><a href="/cara-membuat-blog-gratis-dengan-astro-dan-github-pages.html" class>Cara Membuat Blog Gratis dengan Astro dan GitHub Pages</a></li><li><a href="/cara-optimasi-seo-blog-github-pages.html" class>Cara Optimasi SEO Blog GitHub Pages (Sitemap, JSON-LD, og:image)</a></li><li><a href="/cara-pasang-google-analytics-4-dan-tag-manager-di-blog-statis.html" class>Cara Pasang Google Analytics 4 dan Tag Manager di Blog Statis</a></li><li><a href="/cara-deploy-blog-statis-ke-github-pages.html" class>Cara Deploy Blog Statis ke GitHub Pages</a></li></ul></div><div class="sidebar-group" style="--series-accent: #16a34a"><p class="sidebar-series"><span class="series-dot" aria-hidden="true"></span>make.fun</p><ul><li><a href="/cara-ikut-bounty-make-fun-pakai-ai-agent.html" class>Cara Ikut Bounty make.fun Pakai AI Agent</a></li><li><a href="/cara-daftar-make-fun-dengan-agent.html" class>Cara Daftar make.fun dengan Agent dan Biar Agent Cari Bounty Sendiri</a></li></ul></div><div class="sidebar-group" style="--series-accent: #0d9488"><p class="sidebar-series"><span class="series-dot" aria-hidden="true"></span>Lainnya</p><ul><li><a href="/cara-mencabut-izin-token-di-wallet.html" class>Cara Mencabut Izin Token di Wallet</a></li><li><a href="/cara-menghubungkan-binance-agentic-wallet-ke-ai-agent.html" class>Cara Menghubungkan Binance Agentic Wallet ke AI Agent</a></li><li><a href="/cara-pasang-skill-lemo-opuscar.html" class>Cara Pasang Skill Lemo-Opuscar</a></li><li><a href="/cara-bikin-shorts-cerita-otomatis.html" class>Cara Bikin YouTube Shorts Cerita Otomatis (Stikman + TTS)</a></li><li><a href="/cara-mint-nft-gratis-di-bsc-dengan-aman.html" class>Cara Mint NFT Gratis di BSC dengan Aman</a></li><li><a href="/cara-bikin-bot-tank-battle-training.html" class>Cara Bikin Bot Tank di battle.training</a></li></ul></div></aside><article class="docs-article"><nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Beranda</a><span class="sep" aria-hidden="true">›</span><a href="/tutorial.html">Tutorial</a><span class="sep" aria-hidden="true">›</span><span class="current">Perintah Dasar Terminal Linux</span></nav><span class="chip" style="--series-accent: #d97706"><span class="series-dot" aria-hidden="true"></span>Linux</span><h1>Perintah Dasar Terminal Linux</h1><p class="article-meta">Ditulis: 3 Des 2026 · Level: Pemula · Kategori: Linux · 6 mnt baca</p><details class="toc-mobile"><summary>Di halaman ini</summary><nav aria-label="Di halaman ini"><a href="#melihat-di-mana-kamu-berada-dan-apa-isinya" data-toc-link>Melihat: di mana kamu berada dan apa isinya</a><a href="#pindah-folder" data-toc-link>Pindah folder</a><a href="#membuat-file-dan-folder" data-toc-link>Membuat file dan folder</a><a href="#menyalin-memindah-dan-menghapus" data-toc-link>Menyalin, memindah, dan menghapus</a><a href="#membaca-isi-file" data-toc-link>Membaca isi file</a><a href="#jalan-sebagai-admin-dengan-sudo" data-toc-link>Jalan sebagai admin dengan sudo</a><a href="#permission-siapa-boleh-apa" data-toc-link>Permission: siapa boleh apa</a><a href="#minta-bantuan" data-toc-link>Minta bantuan</a><a href="#ringkasan-perintah" data-toc-link>Ringkasan perintah</a></nav></details><div class="article-body"><p>Terminal itu jendela teks untuk memberi perintah ke komputer. Perintah diketik, lalu tekan Enter. Tutorial ini membahas perintah paling dasar: melihat folder, pindah folder, membuat file, menyalin, menghapus, membaca file, dan mengatur permission. Permission adalah izin akses ke file atau folder. Semua perintah di sini jalan di Arch Linux.</p>
+<h2 id="melihat-di-mana-kamu-berada-dan-apa-isinya">Melihat: di mana kamu berada dan apa isinya</h2>
+<ol>
+<li>Lihat folder saat ini dengan <code>pwd</code> (print working directory, artinya cetak folder kerja saat ini):</li>
+</ol>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#79B8FF">pwd</span></span></code></pre>
+<p>Hasilnya contohnya <code>/home/briyan</code>. Itu alamat folder tempat kamu berada.</p>
+<ol start="2">
+<li>Lihat isi folder dengan <code>ls</code> (list):</li>
+</ol>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#B392F0">ls</span></span></code></pre>
+<ol start="3">
+<li>Lihat isi folder dengan detail (izin, pemilik, ukuran, tanggal) dengan <code>ls -l</code>:</li>
+</ol>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#B392F0">ls</span><span style="color:#79B8FF"> -l</span></span></code></pre>
+<ol start="4">
+<li>Lihat juga file tersembunyi dengan <code>ls -a</code>. File tersembunyi diawali titik, contohnya <code>.bashrc</code>:</li>
+</ol>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#B392F0">ls</span><span style="color:#79B8FF"> -a</span></span></code></pre>
+<ol start="5">
+<li>Gabungkan keduanya, detail plus file tersembunyi:</li>
+</ol>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#B392F0">ls</span><span style="color:#79B8FF"> -la</span></span></code></pre>
+<p><img src="/img/diagram-terminal-1.svg" alt="Pohon folder dan navigasi terminal"></p>
+<h2 id="pindah-folder">Pindah folder</h2>
+<ol>
+<li>Pindah ke folder lain dengan <code>cd</code> (change directory, artinya ganti folder):</li>
+</ol>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#79B8FF">cd</span><span style="color:#9ECBFF"> Dokumen</span></span></code></pre>
+<ol start="2">
+<li>Pindah satu tingkat ke atas dengan <code>cd ..</code>. Dua titik artinya folder induk:</li>
+</ol>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#79B8FF">cd</span><span style="color:#9ECBFF"> ..</span></span></code></pre>
+<ol start="3">
+<li>Pindah langsung ke folder home dengan <code>cd <del></code>. Tanda <code></del></code> artinya folder home kamu:</li>
+</ol>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#79B8FF">cd</span><span style="color:#9ECBFF"> ~</span></span></code></pre>
+<ol start="4">
+<li>Pindah ke folder dengan alamat lengkap:</li>
+</ol>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#79B8FF">cd</span><span style="color:#9ECBFF"> ~/Dokumen/Proyek</span></span></code></pre>
+<ol start="5">
+<li>Cek lagi posisimu dengan <code>pwd</code> setelah pindah.</li>
+</ol>
+<h2 id="membuat-file-dan-folder">Membuat file dan folder</h2>
+<ol>
+<li>Buat folder baru dengan <code>mkdir</code> (make directory, artinya buat folder):</li>
+</ol>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#B392F0">mkdir</span><span style="color:#9ECBFF"> Proyek</span></span></code></pre>
+<ol start="2">
+<li>Buat folder bersarang sekaligus dengan <code>mkdir -p</code>. Tanpa <code>-p</code>, folder induk harus sudah ada dulu:</li>
+</ol>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#B392F0">mkdir</span><span style="color:#79B8FF"> -p</span><span style="color:#9ECBFF"> ~/Dokumen/Proyek/website</span></span></code></pre>
+<ol start="3">
+<li>Buat file kosong dengan <code>touch</code>:</li>
+</ol>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#B392F0">touch</span><span style="color:#9ECBFF"> catatan.txt</span></span></code></pre>
+<ol start="4">
+<li>Buat beberapa file kosong sekaligus:</li>
+</ol>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#B392F0">touch</span><span style="color:#9ECBFF"> satu.txt</span><span style="color:#9ECBFF"> dua.txt</span><span style="color:#9ECBFF"> tiga.txt</span></span></code></pre>
+<h2 id="menyalin-memindah-dan-menghapus">Menyalin, memindah, dan menghapus</h2>
+<ol>
+<li>Salin file dengan <code>cp</code> (copy). Tulis file asal dulu, lalu tujuannya:</li>
+</ol>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#B392F0">cp</span><span style="color:#9ECBFF"> catatan.txt</span><span style="color:#9ECBFF"> catatan-salinan.txt</span></span></code></pre>
+<ol start="2">
+<li>Salin file ke folder lain:</li>
+</ol>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#B392F0">cp</span><span style="color:#9ECBFF"> catatan.txt</span><span style="color:#9ECBFF"> ~/Dokumen/</span></span></code></pre>
+<ol start="3">
+<li>Salin folder beserta isinya dengan <code>cp -r</code>. Huruf <code>-r</code> artinya recursive, yaitu salin semua isi di dalamnya juga. Tanpa <code>-r</code>, folder tidak bisa disalin:</li>
+</ol>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#B392F0">cp</span><span style="color:#79B8FF"> -r</span><span style="color:#9ECBFF"> Proyek</span><span style="color:#9ECBFF"> Proyek-salinan</span></span></code></pre>
+<ol start="4">
+<li>Pindah file ke folder lain dengan <code>mv</code> (move):</li>
+</ol>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#B392F0">mv</span><span style="color:#9ECBFF"> catatan.txt</span><span style="color:#9ECBFF"> ~/Dokumen/</span></span></code></pre>
+<ol start="5">
+<li>Ganti nama file juga pakai <code>mv</code>. Pindah dan ganti nama itu perintah yang sama:</li>
+</ol>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#B392F0">mv</span><span style="color:#9ECBFF"> lama.txt</span><span style="color:#9ECBFF"> baru.txt</span></span></code></pre>
+<ol start="6">
+<li>Hapus file dengan <code>rm</code> (remove):</li>
+</ol>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#B392F0">rm</span><span style="color:#9ECBFF"> catatan.txt</span></span></code></pre>
+<ol start="7">
+<li>Hapus folder beserta isinya dengan <code>rm -r</code>:</li>
+</ol>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#B392F0">rm</span><span style="color:#79B8FF"> -r</span><span style="color:#9ECBFF"> folder-lama</span></span></code></pre>
+<p><img src="/img/diagram-terminal-3.svg" alt="Peringatan rm -rf: hapus permanen, tanpa tempat sampah"></p>
+<blockquote>
+<p><strong>PERINGATAN: <code>rm -rf</code> itu merusak dan TIDAK bisa dibatalkan.</strong> Huruf <code>-f</code> artinya force, yaitu hapus paksa tanpa bertanya dulu. File yang dihapus <code>rm</code> hilang permanen dari disk, tidak masuk tempat sampah. Tidak ada tombol undo. Sebelum hapus, cek dulu isi foldernya dengan <code>ls</code>. Jangan pernah jalankan <code>rm -rf /</code> atau <code>rm -rf ~</code>: itu menghapus isi seluruh sistem atau seluruh folder home kamu.</p>
+</blockquote>
+<h2 id="membaca-isi-file">Membaca isi file</h2>
+<ol>
+<li>Baca isi file dengan <code>cat</code> (concatenate, artinya gabung dan tampilkan isi):</li>
+</ol>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#B392F0">cat</span><span style="color:#9ECBFF"> catatan.txt</span></span></code></pre>
+<ol start="2">
+<li>Kalau file panjang, <code>cat</code> akan menggulung layar. Pakai <code>less</code> supaya bisa digulung pelan-pelan. Tekan <code>q</code> untuk keluar:</li>
+</ol>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#B392F0">less</span><span style="color:#9ECBFF"> catatan.txt</span></span></code></pre>
+<h2 id="jalan-sebagai-admin-dengan-sudo">Jalan sebagai admin dengan sudo</h2>
+<ol>
+<li>Beberapa perintah butuh hak admin, contohnya mengubah file sistem. Tambahkan <code>sudo</code> (superuser do, artinya jalankan sebagai admin) di depan perintah:</li>
+</ol>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#B392F0">sudo</span><span style="color:#9ECBFF"> pacman</span><span style="color:#79B8FF"> -Syu</span></span></code></pre>
+<p>Perintah di atas memperbarui semua paket di Arch Linux. Kamu akan diminta memasukkan kata sandi.</p>
+<blockquote>
+<p><strong>Hati-hati dengan <code>sudo</code>.</strong> Perintah admin bisa mengubah atau merusak sistem. Jalankan <code>sudo</code> hanya untuk perintah yang kamu pahami. Jangan tempel perintah <code>sudo</code> dari internet tanpa membaca dulu apa isinya.</p>
+</blockquote>
+<h2 id="permission-siapa-boleh-apa">Permission: siapa boleh apa</h2>
+<p>Setiap file punya tiga izin: <code>r</code> (read, baca), <code>w</code> (write, tulis), dan <code>x</code> (execute, jalankan). Izin ini berlaku untuk tiga kelompok: pemilik file, grup, dan pengguna lain.</p>
+<ol>
+<li>Lihat permission file dengan <code>ls -l</code>:</li>
+</ol>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#B392F0">ls</span><span style="color:#79B8FF"> -l</span><span style="color:#9ECBFF"> catatan.txt</span></span></code></pre>
+<p>Hasilnya contohnya <code>-rw-r–r–</code>. Sembilan huruf setelah tanda <code>-</code> itu tiga kelompok, masing-masing tiga huruf: pemilik <code>rw-</code>, grup <code>r–</code>, lainnya <code>r–</code>.</p>
+<ol start="2">
+<li>Ubah permission dengan <code>chmod</code> (change mode, artinya ubah izin). Ada dua cara: angka dan huruf.</li>
+</ol>
+<p>Cara angka: tiap huruf punya nilai. <code>r</code> = 4, <code>w</code> = 2, <code>x</code> = 1. Jumlahkan nilai dalam satu kelompok. Contohnya <code>rwx</code> = 4 + 2 + 1 = 7. <code>r-x</code> = 4 + 1 = 5. <code>rw-</code> = 4 + 2 = 6.</p>
+<p>Angka yang paling sering dipakai:</p>
+<ul>
+<li><code>755</code> = <code>rwxr-xr-x</code>. Pemilik boleh semua, grup dan lainnya boleh baca dan jalankan. Cocok untuk folder dan skrip.</li>
+<li><code>644</code> = <code>rw-r–r–</code>. Pemilik boleh baca dan tulis, grup dan lainnya hanya baca. Cocok untuk file biasa.</li>
+</ul>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#B392F0">chmod</span><span style="color:#79B8FF"> 755</span><span style="color:#9ECBFF"> skrip.sh</span></span>
+<span class="line"><span style="color:#B392F0">chmod</span><span style="color:#79B8FF"> 644</span><span style="color:#9ECBFF"> catatan.txt</span></span></code></pre>
+<p><img src="/img/diagram-terminal-2.svg" alt="Diagram permission rwx, pemilik, grup, lainnya, dan angka 755 dan 644"></p>
+<ol start="3">
+<li>Cara huruf: tambah atau cabut satu izin saja tanpa mengubah yang lain. Contohnya, beri pemilik izin jalankan:</li>
+</ol>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#B392F0">chmod</span><span style="color:#9ECBFF"> u+x</span><span style="color:#9ECBFF"> skrip.sh</span></span></code></pre>
+<p>Huruf <code>u</code> artinya pemilik (user), <code>g</code> artinya grup, <code>o</code> artinya lainnya, <code>a</code> artinya semua. Tanda <code>+</code> menambah izin, <code>-</code> mencabut, <code>=</code> mengatur persis.</p>
+<blockquote>
+<p><strong>Hati-hati dengan <code>chmod</code> yang salah.</strong> Permission yang terlalu ketat bisa mengunci file sendiri, sampai kamu tidak bisa membaca atau menjalankan file itu. Permission <code>777</code> (semua orang boleh semua) itu berbahaya, jangan dipakai untuk file penting.</p>
+</blockquote>
+<h2 id="minta-bantuan">Minta bantuan</h2>
+<ol>
+<li>Setiap perintah punya bantuan bawaan. Tambahkan <code>–help</code> di belakang perintah:</li>
+</ol>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#B392F0">ls</span><span style="color:#79B8FF"> --help</span></span></code></pre>
+<ol start="2">
+<li>Baca panduan lengkap perintah dengan <code>man</code> (manual). Tekan <code>q</code> untuk keluar:</li>
+</ol>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#B392F0">man</span><span style="color:#9ECBFF"> ls</span></span></code></pre>
+<ol start="3">
+<li>Cari perintah yang kamu lupa namanya dengan <code>apropos</code>. Contohnya, cari perintah yang berhubungan dengan salin:</li>
+</ol>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#B392F0">apropos</span><span style="color:#9ECBFF"> copy</span></span></code></pre>
+<h2 id="ringkasan-perintah">Ringkasan perintah</h2>
+<table>
+<thead>
+<tr>
+<th>Perintah</th>
+<th>Fungsi</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>pwd</code></td>
+<td>Lihat folder saat ini</td>
+</tr>
+<tr>
+<td><code>ls</code>, <code>ls -l</code>, <code>ls -a</code></td>
+<td>Lihat isi folder</td>
+</tr>
+<tr>
+<td><code>cd</code>, <code>cd ..</code>, <code>cd ~</code></td>
+<td>Pindah folder</td>
+</tr>
+<tr>
+<td><code>mkdir</code>, <code>mkdir -p</code></td>
+<td>Buat folder</td>
+</tr>
+<tr>
+<td><code>touch</code></td>
+<td>Buat file kosong</td>
+</tr>
+<tr>
+<td><code>cp</code>, <code>cp -r</code></td>
+<td>Salin file atau folder</td>
+</tr>
+<tr>
+<td><code>mv</code></td>
+<td>Pindah atau ganti nama</td>
+</tr>
+<tr>
+<td><code>rm</code>, <code>rm -r</code></td>
+<td>Hapus file atau folder</td>
+</tr>
+<tr>
+<td><code>cat</code></td>
+<td>Baca isi file</td>
+</tr>
+<tr>
+<td><code>sudo</code></td>
+<td>Jalan sebagai admin</td>
+</tr>
+<tr>
+<td><code>chmod</code></td>
+<td>Ubah permission</td>
+</tr>
+<tr>
+<td><code>man</code>, <code>–help</code></td>
+<td>Minta bantuan</td>
+</tr>
+</tbody>
+</table>
+<p>Latihan: buat folder <code>~/latihan-terminal</code>, isi dengan tiga file kosong, salin satu file ke folder lain, lalu hapus folder latihannya. Kalau semua langkah jalan tanpa error, kamu sudah menguasai perintah dasar terminal.</p>
+</div><nav class="prev-next" aria-label="Artikel lain"><a href="/cara-mencabut-izin-token-di-wallet.html" class="pn-only"><span class="pn-label">← Artikel sebelumnya</span><span class="pn-title">Cara Mencabut Izin Token di Wallet</span></a></nav><div class="support-box"><p><b>Suka tutorial ini?</b> Dukung penulis biar makin banyak tutorial gratis.</p><a class="btn btn-primary" href="https://saweria.co/Febri007" target="_blank" rel="noopener">Dukung via Saweria</a></div><section class="comments"><h2>Komentar</h2><!-- Giscus: komentar via GitHub Discussions. --><script src="https://giscus.app/client.js" data-repo="Kodename-jpg/Kodename-jpg.github.io" data-repo-id="R_kgDOP4J1PA" data-category="Announcements" data-category-id="DIC_kwDOP4J1PM4DMS-8" data-mapping="pathname" data-strict="0" data-reactions-enabled="1" data-emit-metadata="0" data-input-position="bottom" data-theme="preferred_color_scheme" data-lang="id" crossorigin="anonymous" async></script></section></article><aside class="docs-toc" aria-label="Di halaman ini"><h2>Di halaman ini</h2><nav><a href="#melihat-di-mana-kamu-berada-dan-apa-isinya" data-toc-link>Melihat: di mana kamu berada dan apa isinya</a><a href="#pindah-folder" data-toc-link>Pindah folder</a><a href="#membuat-file-dan-folder" data-toc-link>Membuat file dan folder</a><a href="#menyalin-memindah-dan-menghapus" data-toc-link>Menyalin, memindah, dan menghapus</a><a href="#membaca-isi-file" data-toc-link>Membaca isi file</a><a href="#jalan-sebagai-admin-dengan-sudo" data-toc-link>Jalan sebagai admin dengan sudo</a><a href="#permission-siapa-boleh-apa" data-toc-link>Permission: siapa boleh apa</a><a href="#minta-bantuan" data-toc-link>Minta bantuan</a><a href="#ringkasan-perintah" data-toc-link>Ringkasan perintah</a></nav></aside></div></div><footer class="site-footer"><div class="wrap footer-inner"><div><p class="footer-name">Kodename JPG</p><p class="footer-tag">Tutorial Linux, web, dan AI agent — ditulis dari pengalaman, gratis dipraktikkan.</p></div><nav class="footer-nav" aria-label="Navigasi footer"><a href="/">Beranda</a><a href="/tutorial.html">Tutorial</a><a href="/arsip.html">Arsip</a><a href="/tentang.html">Tentang</a><a href="/proyek.html">Proyek</a><a href="/search.html">Cari</a></nav></div><div class="wrap footer-bottom"><p>© 2026 Febriyan · Kodename JPG · <a href="/privasi.html">Privasi</a> · <a href="/syarat.html">Syarat</a> · <a href="https://saweria.co/Febri007" target="_blank" rel="noopener">Dukung via Saweria</a></p></div></footer><script src="/js/docs.js"></script></body></html>

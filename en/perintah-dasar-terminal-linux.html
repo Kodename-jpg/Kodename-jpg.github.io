@@ -1,0 +1,213 @@
+<!DOCTYPE html><html lang="en"><head><!-- Google Tag Manager --><script type="module">(function(e,t,n,r,i){e[r]=e[r]||[],e[r].push({"gtm.start":new Date().getTime(),event:`gtm.js`});var a=t.getElementsByTagName(n)[0],o=t.createElement(n);o.async=!0,o.src=`https://www.googletagmanager.com/gtm.js?id=`+i+``,a.parentNode.insertBefore(o,a)})(window,document,`script`,`dataLayer`,`GTM-TKZ69BJN`);</script><!-- End Google Tag Manager --><!-- Google tag (gtag.js) --><script async src="https://www.googletagmanager.com/gtag/js?id=G-E8PLTTEFKX"></script><script type="module">window.dataLayer=window.dataLayer||[];function e(){dataLayer.push(arguments)}e(`js`,new Date),e(`config`,`G-E8PLTTEFKX`);</script><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Basic Linux Terminal Commands — Kodename JPG</title><meta name="description" content="Basic Linux terminal commands: files, folders, and permissions."><meta name="robots" content="index, follow"><meta name="author" content="Febriyan"><link rel="canonical" href="https://kodename.is-a.dev/en/perintah-dasar-terminal-linux.html"><link rel="alternate" hreflang="id" href="https://kodename.is-a.dev/perintah-dasar-terminal-linux.html"><link rel="alternate" hreflang="en" href="https://kodename.is-a.dev/en/perintah-dasar-terminal-linux.html"><link rel="alternate" hreflang="x-default" href="https://kodename.is-a.dev/perintah-dasar-terminal-linux.html"><!-- TODO AdSense: tempel kode verifikasi AdSense (ca-pub-...) di sini setelah akun disetujui. Jangan isi ID palsu. --><meta property="og:title" content="Basic Linux Terminal Commands — Kodename JPG"><meta property="og:description" content="Basic Linux terminal commands: files, folders, and permissions."><meta property="og:type" content="article"><meta property="og:site_name" content="Kodename JPG"><meta property="og:url" content="https://kodename.is-a.dev/en/perintah-dasar-terminal-linux.html"><meta property="og:image" content="https://kodename.is-a.dev/img/og-image.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Kodename JPG — Tutorial Linux, Web &amp; AI Agent"><meta property="og:locale" content="en_US"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Libre+Bodoni:wght@500;600;700&family=Public+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet"><link rel="stylesheet" href="/css/docs.css"><script type="module">(function(){try{var e=localStorage.getItem(`kodename-theme`);e!==`light`&&e!==`dark`&&(e=window.matchMedia(`(prefers-color-scheme: dark)`).matches?`dark`:`light`),document.documentElement.setAttribute(`data-theme`,e)}catch{}})();</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Basic Linux Terminal Commands","description":"Basic Linux terminal commands: files, folders, and permissions.","url":"https://kodename.is-a.dev/en/perintah-dasar-terminal-linux.html","datePublished":"2026-12-03","dateModified":"2026-12-03","inLanguage":"en","author":{"@type":"Person","name":"Febriyan","url":"https://github.com/Kodename-jpg"},"publisher":{"@type":"Organization","name":"Kodename JPG","url":"https://kodename.is-a.dev"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://kodename.is-a.dev/en/perintah-dasar-terminal-linux.html"}}</script></head><body><!-- Google Tag Manager (noscript) --><noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-TKZ69BJN" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript><!-- End Google Tag Manager (noscript) --><div class="progress" id="reading-progress"></div><header class="topbar"><div class="wrap topbar-inner"><a class="brand" href="/en/" aria-label="Kodename JPG — Home"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><rect x="2" y="4" width="20" height="16" rx="3" stroke="currentColor" stroke-width="1.8"></rect><path d="m7 9 3 3-3 3M12 15h5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></span><span class="brand-name">Kodename JPG</span></a><nav class="mainnav" aria-label="Main navigation"><div class="nav-links"><a href="/en/" class>Home</a><a href="/en/tutorial.html" class="active" aria-current="page">Tutorials</a><a href="/en/arsip.html" class>Archive</a><a href="/en/tentang.html" class>About</a><a href="/en/proyek.html" class>Projects</a><a href="/en/search.html" class>Search</a></div></nav><button id="theme-toggle" class="icon-btn theme-toggle" type="button" aria-label="Switch to dark mode" title="Switch to dark mode" data-label-dark="Switch to dark mode" data-label-light="Switch to light mode"><svg class="icon-moon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 13.5A8.5 8.5 0 0 1 10.5 4 8.5 8.5 0 1 0 20 13.5Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"></path></svg><svg class="icon-sun" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.8"></circle><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"></path></svg></button><div class="lang-switch" role="group" aria-label="Choose language"><a href="/perintah-dasar-terminal-linux.html" lang="id" onclick="try{localStorage.setItem('site-lang','id')}catch(e){}">ID</a><span class="lang-sep" aria-hidden="true">|</span><span class="lang-active" aria-current="true">EN</span></div><button id="drawer-toggle" class="icon-btn hamburger" type="button" aria-label="Menu" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path></svg></button></div></header><div class="drawer-backdrop" id="drawer-backdrop"></div><aside class="drawer" id="drawer" aria-label="Menu"><div style="display:flex;align-items:center;margin-bottom:12px"><span style="font-weight:800;font-size:17px">Kodename JPG</span><button id="drawer-close" class="icon-btn drawer-close" type="button" aria-label="Close menu"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path></svg></button></div><nav class="drawer-nav" aria-label="Main navigation"><a href="/en/" class>Home</a><a href="/en/tutorial.html" class="active" aria-current="page">Tutorials</a><a href="/en/arsip.html" class>Archive</a><a href="/en/tentang.html" class>About</a><a href="/en/proyek.html" class>Projects</a><a href="/en/search.html" class>Search</a></nav><div class="sidebar-group" style="--series-accent: #7c5cff"><p class="sidebar-series"><span class="series-dot" aria-hidden="true"></span>Local AI</p><ul><li><a href="/en/rag-lokal-dokumen-pribadi-open-webui.html" class>Building a Private Document Search Web App (Local RAG) with Open WebUI</a></li><li><a href="/en/akses-ai-lokal-dari-hp-cloudflare-tunnel.html" class>Accessing Local AI from Your Phone via LAN &amp; Cloudflare Tunnel</a></li><li><a href="/en/ollama-open-webui-laptop-kentang.html" class>Local AI on Linux: Ollama + Open WebUI on a Potato Laptop (CPU Only)</a></li></ul></div><div class="sidebar-group" style="--series-accent: #e5484d"><p class="sidebar-series"><span class="series-dot" aria-hidden="true"></span>Bug Bounty</p><ul><li><a href="/en/cara-berburu-bug-bounty-dengan-agentic-bug-hunter.html" class>How to Hunt Bug Bounties with Agentic-Bug-Hunter (Free, Local AI)</a></li></ul></div><div class="sidebar-group" style="--series-accent: #d97706"><p class="sidebar-series"><span class="series-dot" aria-hidden="true"></span>Linux</p><ul><li><a href="/en/perintah-dasar-terminal-linux.html" class="current" aria-current="page">Basic Linux Terminal Commands</a></li><li><a href="/en/cara-install-arch-linux-dari-nol.html" class>How to Install Arch Linux from Scratch</a></li><li><a href="/en/pasang-https-gratis-dengan-certbot-di-archlinux.html" class>Installing Free HTTPS with Certbot on Arch Linux</a></li><li><a href="/en/rekomendasi-linux-ringan-untuk-laptop-lama.html" class>Small and Lightweight Linux ISOs for Old Laptops (Potato PCs)</a></li><li><a href="/en/cara-bikin-usb-bootable-ventoy.html" class>How to Make a Bootable Ventoy USB (Detected on Phones and Laptops)</a></li><li><a href="/en/konfigurasi-virtual-host-apache-server-di-archlinux.html" class>Configuring an Apache Virtual Host on Arch Linux</a></li><li><a href="/en/instal-apache-mysql-php-phpmyadmin-di-archlinux.html" class>Installing Apache, MySQL, PHP, and phpMyAdmin on Arch Linux</a></li></ul></div><div class="sidebar-group" style="--series-accent: #2563eb"><p class="sidebar-series"><span class="series-dot" aria-hidden="true"></span>Web &amp; Blog</p><ul><li><a href="/en/cara-membuat-blog-gratis-dengan-astro-dan-github-pages.html" class>How to Create a Free Blog with Astro and GitHub Pages</a></li><li><a href="/en/cara-optimasi-seo-blog-github-pages.html" class>How to Optimize SEO for a GitHub Pages Blog (Sitemap, JSON-LD, og:image)</a></li><li><a href="/en/cara-pasang-google-analytics-4-dan-tag-manager-di-blog-statis.html" class>How to Install Google Analytics 4 and Tag Manager on a Static Blog</a></li><li><a href="/en/cara-deploy-blog-statis-ke-github-pages.html" class>How to Deploy a Static Blog to GitHub Pages</a></li></ul></div><div class="sidebar-group" style="--series-accent: #16a34a"><p class="sidebar-series"><span class="series-dot" aria-hidden="true"></span>make.fun</p><ul><li><a href="/en/cara-ikut-bounty-make-fun-pakai-ai-agent.html" class>How to Join make.fun Bounties with an AI Agent</a></li><li><a href="/en/cara-daftar-make-fun-dengan-agent.html" class>How to Sign Up for make.fun with an Agent and Let the Agent Find Bounties on Its Own</a></li></ul></div><div class="sidebar-group" style="--series-accent: #0d9488"><p class="sidebar-series"><span class="series-dot" aria-hidden="true"></span>Other</p><ul><li><a href="/en/cara-mencabut-izin-token-di-wallet.html" class>How to Revoke Token Approvals in Your Wallet</a></li><li><a href="/en/cara-menghubungkan-binance-agentic-wallet-ke-ai-agent.html" class>How to Connect Binance Agentic Wallet to an AI Agent</a></li><li><a href="/en/cara-pasang-skill-lemo-opuscar.html" class>How to Install the Lemo-Opuscar Skill</a></li><li><a href="/en/cara-bikin-shorts-cerita-otomatis.html" class>How to Make Automated Story YouTube Shorts (Stickman + TTS)</a></li><li><a href="/en/cara-mint-nft-gratis-di-bsc-dengan-aman.html" class>How to Mint Free NFTs on BSC Safely</a></li><li><a href="/en/cara-bikin-bot-tank-battle-training.html" class>How to Build a Tank Bot on battle.training</a></li></ul></div></aside><div class="wrap"><div class="docs-layout"><aside class="docs-sidebar" aria-label="Tutorial list"><div class="sidebar-group" style="--series-accent: #7c5cff"><p class="sidebar-series"><span class="series-dot" aria-hidden="true"></span>Local AI</p><ul><li><a href="/en/rag-lokal-dokumen-pribadi-open-webui.html" class>Building a Private Document Search Web App (Local RAG) with Open WebUI</a></li><li><a href="/en/akses-ai-lokal-dari-hp-cloudflare-tunnel.html" class>Accessing Local AI from Your Phone via LAN &amp; Cloudflare Tunnel</a></li><li><a href="/en/ollama-open-webui-laptop-kentang.html" class>Local AI on Linux: Ollama + Open WebUI on a Potato Laptop (CPU Only)</a></li></ul></div><div class="sidebar-group" style="--series-accent: #e5484d"><p class="sidebar-series"><span class="series-dot" aria-hidden="true"></span>Bug Bounty</p><ul><li><a href="/en/cara-berburu-bug-bounty-dengan-agentic-bug-hunter.html" class>How to Hunt Bug Bounties with Agentic-Bug-Hunter (Free, Local AI)</a></li></ul></div><div class="sidebar-group" style="--series-accent: #d97706"><p class="sidebar-series"><span class="series-dot" aria-hidden="true"></span>Linux</p><ul><li><a href="/en/perintah-dasar-terminal-linux.html" class="current" aria-current="page">Basic Linux Terminal Commands</a></li><li><a href="/en/cara-install-arch-linux-dari-nol.html" class>How to Install Arch Linux from Scratch</a></li><li><a href="/en/pasang-https-gratis-dengan-certbot-di-archlinux.html" class>Installing Free HTTPS with Certbot on Arch Linux</a></li><li><a href="/en/rekomendasi-linux-ringan-untuk-laptop-lama.html" class>Small and Lightweight Linux ISOs for Old Laptops (Potato PCs)</a></li><li><a href="/en/cara-bikin-usb-bootable-ventoy.html" class>How to Make a Bootable Ventoy USB (Detected on Phones and Laptops)</a></li><li><a href="/en/konfigurasi-virtual-host-apache-server-di-archlinux.html" class>Configuring an Apache Virtual Host on Arch Linux</a></li><li><a href="/en/instal-apache-mysql-php-phpmyadmin-di-archlinux.html" class>Installing Apache, MySQL, PHP, and phpMyAdmin on Arch Linux</a></li></ul></div><div class="sidebar-group" style="--series-accent: #2563eb"><p class="sidebar-series"><span class="series-dot" aria-hidden="true"></span>Web &amp; Blog</p><ul><li><a href="/en/cara-membuat-blog-gratis-dengan-astro-dan-github-pages.html" class>How to Create a Free Blog with Astro and GitHub Pages</a></li><li><a href="/en/cara-optimasi-seo-blog-github-pages.html" class>How to Optimize SEO for a GitHub Pages Blog (Sitemap, JSON-LD, og:image)</a></li><li><a href="/en/cara-pasang-google-analytics-4-dan-tag-manager-di-blog-statis.html" class>How to Install Google Analytics 4 and Tag Manager on a Static Blog</a></li><li><a href="/en/cara-deploy-blog-statis-ke-github-pages.html" class>How to Deploy a Static Blog to GitHub Pages</a></li></ul></div><div class="sidebar-group" style="--series-accent: #16a34a"><p class="sidebar-series"><span class="series-dot" aria-hidden="true"></span>make.fun</p><ul><li><a href="/en/cara-ikut-bounty-make-fun-pakai-ai-agent.html" class>How to Join make.fun Bounties with an AI Agent</a></li><li><a href="/en/cara-daftar-make-fun-dengan-agent.html" class>How to Sign Up for make.fun with an Agent and Let the Agent Find Bounties on Its Own</a></li></ul></div><div class="sidebar-group" style="--series-accent: #0d9488"><p class="sidebar-series"><span class="series-dot" aria-hidden="true"></span>Other</p><ul><li><a href="/en/cara-mencabut-izin-token-di-wallet.html" class>How to Revoke Token Approvals in Your Wallet</a></li><li><a href="/en/cara-menghubungkan-binance-agentic-wallet-ke-ai-agent.html" class>How to Connect Binance Agentic Wallet to an AI Agent</a></li><li><a href="/en/cara-pasang-skill-lemo-opuscar.html" class>How to Install the Lemo-Opuscar Skill</a></li><li><a href="/en/cara-bikin-shorts-cerita-otomatis.html" class>How to Make Automated Story YouTube Shorts (Stickman + TTS)</a></li><li><a href="/en/cara-mint-nft-gratis-di-bsc-dengan-aman.html" class>How to Mint Free NFTs on BSC Safely</a></li><li><a href="/en/cara-bikin-bot-tank-battle-training.html" class>How to Build a Tank Bot on battle.training</a></li></ul></div></aside><article class="docs-article"><nav class="breadcrumb" aria-label="Breadcrumb"><a href="/en/">Home</a><span class="sep" aria-hidden="true">›</span><a href="/en/tutorial.html">Tutorials</a><span class="sep" aria-hidden="true">›</span><span class="current">Basic Linux Terminal Commands</span></nav><span class="chip" style="--series-accent: #d97706"><span class="series-dot" aria-hidden="true"></span>Linux</span><h1>Basic Linux Terminal Commands</h1><p class="article-meta">Written: Dec 3, 2026 · Level: Beginner · Category: Linux · 6 min read</p><details class="toc-mobile"><summary>On this page</summary><nav aria-label="On this page"><a href="#viewing-where-you-are-and-what-is-inside" data-toc-link>Viewing: where you are and what is inside</a><a href="#moving-between-folders" data-toc-link>Moving between folders</a><a href="#creating-files-and-folders" data-toc-link>Creating files and folders</a><a href="#copying-moving-and-deleting" data-toc-link>Copying, moving, and deleting</a><a href="#reading-a-files-contents" data-toc-link>Reading a file’s contents</a><a href="#running-as-admin-with-sudo" data-toc-link>Running as admin with sudo</a><a href="#permissions-who-may-do-what" data-toc-link>Permissions: who may do what</a><a href="#asking-for-help" data-toc-link>Asking for help</a><a href="#command-summary" data-toc-link>Command summary</a></nav></details><div class="article-body"><p>The terminal is a text window for giving commands to your computer. Type a command, then press Enter. This tutorial covers the most basic commands: viewing folders, moving between folders, creating files, copying, deleting, reading files, and setting permissions. Permissions are the access rules for a file or folder. All commands here work on Arch Linux.</p>
+<h2 id="viewing-where-you-are-and-what-is-inside">Viewing: where you are and what is inside</h2>
+<ol>
+<li>See your current folder with <code>pwd</code> (print working directory):</li>
+</ol>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#79B8FF">pwd</span></span></code></pre>
+<p>The result looks like <code>/home/briyan</code>. That is the address of the folder you are in.</p>
+<ol start="2">
+<li>List a folder’s contents with <code>ls</code> (list):</li>
+</ol>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#B392F0">ls</span></span></code></pre>
+<ol start="3">
+<li>List with details (permissions, owner, size, date) using <code>ls -l</code>:</li>
+</ol>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#B392F0">ls</span><span style="color:#79B8FF"> -l</span></span></code></pre>
+<ol start="4">
+<li>Also show hidden files with <code>ls -a</code>. Hidden files start with a dot, for example <code>.bashrc</code>:</li>
+</ol>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#B392F0">ls</span><span style="color:#79B8FF"> -a</span></span></code></pre>
+<ol start="5">
+<li>Combine both, details plus hidden files:</li>
+</ol>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#B392F0">ls</span><span style="color:#79B8FF"> -la</span></span></code></pre>
+<p><img src="/img/en/diagram-terminal-1.svg" alt="Folder tree and terminal navigation"></p>
+<h2 id="moving-between-folders">Moving between folders</h2>
+<ol>
+<li>Move to another folder with <code>cd</code> (change directory):</li>
+</ol>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#79B8FF">cd</span><span style="color:#9ECBFF"> Documents</span></span></code></pre>
+<ol start="2">
+<li>Move one level up with <code>cd ..</code>. Two dots mean the parent folder:</li>
+</ol>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#79B8FF">cd</span><span style="color:#9ECBFF"> ..</span></span></code></pre>
+<ol start="3">
+<li>Go straight to your home folder with <code>cd <del></code>. The <code></del></code> sign means your home folder:</li>
+</ol>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#79B8FF">cd</span><span style="color:#9ECBFF"> ~</span></span></code></pre>
+<ol start="4">
+<li>Move to a folder using its full address:</li>
+</ol>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#79B8FF">cd</span><span style="color:#9ECBFF"> ~/Documents/Projects</span></span></code></pre>
+<ol start="5">
+<li>Check your position again with <code>pwd</code> after moving.</li>
+</ol>
+<h2 id="creating-files-and-folders">Creating files and folders</h2>
+<ol>
+<li>Create a new folder with <code>mkdir</code> (make directory):</li>
+</ol>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#B392F0">mkdir</span><span style="color:#9ECBFF"> Projects</span></span></code></pre>
+<ol start="2">
+<li>Create nested folders at once with <code>mkdir -p</code>. Without <code>-p</code>, the parent folder must already exist:</li>
+</ol>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#B392F0">mkdir</span><span style="color:#79B8FF"> -p</span><span style="color:#9ECBFF"> ~/Documents/Projects/website</span></span></code></pre>
+<ol start="3">
+<li>Create an empty file with <code>touch</code>:</li>
+</ol>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#B392F0">touch</span><span style="color:#9ECBFF"> notes.txt</span></span></code></pre>
+<ol start="4">
+<li>Create several empty files at once:</li>
+</ol>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#B392F0">touch</span><span style="color:#9ECBFF"> one.txt</span><span style="color:#9ECBFF"> two.txt</span><span style="color:#9ECBFF"> three.txt</span></span></code></pre>
+<h2 id="copying-moving-and-deleting">Copying, moving, and deleting</h2>
+<ol>
+<li>Copy a file with <code>cp</code> (copy). Write the source file first, then the destination:</li>
+</ol>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#B392F0">cp</span><span style="color:#9ECBFF"> notes.txt</span><span style="color:#9ECBFF"> notes-copy.txt</span></span></code></pre>
+<ol start="2">
+<li>Copy a file into another folder:</li>
+</ol>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#B392F0">cp</span><span style="color:#9ECBFF"> notes.txt</span><span style="color:#9ECBFF"> ~/Documents/</span></span></code></pre>
+<ol start="3">
+<li>Copy a folder with all its contents using <code>cp -r</code>. The <code>-r</code> flag means recursive: copy everything inside it too. Without <code>-r</code>, a folder cannot be copied:</li>
+</ol>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#B392F0">cp</span><span style="color:#79B8FF"> -r</span><span style="color:#9ECBFF"> Projects</span><span style="color:#9ECBFF"> Projects-copy</span></span></code></pre>
+<ol start="4">
+<li>Move a file to another folder with <code>mv</code> (move):</li>
+</ol>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#B392F0">mv</span><span style="color:#9ECBFF"> notes.txt</span><span style="color:#9ECBFF"> ~/Documents/</span></span></code></pre>
+<ol start="5">
+<li>Rename a file with <code>mv</code> too. Moving and renaming are the same command:</li>
+</ol>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#B392F0">mv</span><span style="color:#9ECBFF"> old.txt</span><span style="color:#9ECBFF"> new.txt</span></span></code></pre>
+<ol start="6">
+<li>Delete a file with <code>rm</code> (remove):</li>
+</ol>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#B392F0">rm</span><span style="color:#9ECBFF"> notes.txt</span></span></code></pre>
+<ol start="7">
+<li>Delete a folder with all its contents using <code>rm -r</code>:</li>
+</ol>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#B392F0">rm</span><span style="color:#79B8FF"> -r</span><span style="color:#9ECBFF"> old-folder</span></span></code></pre>
+<p><img src="/img/en/diagram-terminal-3.svg" alt="Warning about rm -rf: permanent deletion, no trash"></p>
+<blockquote>
+<p><strong>WARNING: <code>rm -rf</code> is destructive and CANNOT be undone.</strong> The <code>-f</code> flag means force: delete without asking first. Files deleted by <code>rm</code> are gone from the disk permanently. They do not go to the trash. There is no undo button. Before deleting, check the folder’s contents with <code>ls</code> first. Never run <code>rm -rf /</code> or <code>rm -rf ~</code>: that deletes the contents of your whole system or your whole home folder.</p>
+</blockquote>
+<h2 id="reading-a-files-contents">Reading a file’s contents</h2>
+<ol>
+<li>Read a file with <code>cat</code> (concatenate: join and show the contents):</li>
+</ol>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#B392F0">cat</span><span style="color:#9ECBFF"> notes.txt</span></span></code></pre>
+<ol start="2">
+<li>For a long file, <code>cat</code> scrolls past the screen. Use <code>less</code> to scroll slowly instead. Press <code>q</code> to quit:</li>
+</ol>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#B392F0">less</span><span style="color:#9ECBFF"> notes.txt</span></span></code></pre>
+<h2 id="running-as-admin-with-sudo">Running as admin with sudo</h2>
+<ol>
+<li>Some commands need admin rights, for example changing system files. Add <code>sudo</code> (superuser do: run as admin) in front of the command:</li>
+</ol>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#B392F0">sudo</span><span style="color:#9ECBFF"> pacman</span><span style="color:#79B8FF"> -Syu</span></span></code></pre>
+<p>The command above updates all packages on Arch Linux. You will be asked for your password.</p>
+<blockquote>
+<p><strong>Be careful with <code>sudo</code>.</strong> Admin commands can change or break your system. Run <code>sudo</code> only for commands you understand. Do not paste <code>sudo</code> commands from the internet without reading what they do first.</p>
+</blockquote>
+<h2 id="permissions-who-may-do-what">Permissions: who may do what</h2>
+<p>Every file has three permissions: <code>r</code> (read), <code>w</code> (write), and <code>x</code> (execute, run). These apply to three groups: the file’s owner, the group, and everyone else.</p>
+<ol>
+<li>See a file’s permissions with <code>ls -l</code>:</li>
+</ol>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#B392F0">ls</span><span style="color:#79B8FF"> -l</span><span style="color:#9ECBFF"> notes.txt</span></span></code></pre>
+<p>The result looks like <code>-rw-r–r–</code>. The nine letters after the <code>-</code> are three groups of three letters: owner <code>rw-</code>, group <code>r–</code>, others <code>r–</code>.</p>
+<ol start="2">
+<li>Change permissions with <code>chmod</code> (change mode). There are two ways: numbers and letters.</li>
+</ol>
+<p>The number way: each letter has a value. <code>r</code> = 4, <code>w</code> = 2, <code>x</code> = 1. Add the values inside one group. For example <code>rwx</code> = 4 + 2 + 1 = 7. <code>r-x</code> = 4 + 1 = 5. <code>rw-</code> = 4 + 2 = 6.</p>
+<p>The most common numbers:</p>
+<ul>
+<li><code>755</code> = <code>rwxr-xr-x</code>. The owner may do everything, the group and others may read and run. Good for folders and scripts.</li>
+<li><code>644</code> = <code>rw-r–r–</code>. The owner may read and write, the group and others may only read. Good for regular files.</li>
+</ul>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#B392F0">chmod</span><span style="color:#79B8FF"> 755</span><span style="color:#9ECBFF"> script.sh</span></span>
+<span class="line"><span style="color:#B392F0">chmod</span><span style="color:#79B8FF"> 644</span><span style="color:#9ECBFF"> notes.txt</span></span></code></pre>
+<p><img src="/img/en/diagram-terminal-2.svg" alt="Diagram of rwx permissions, owner, group, others, and the numbers 755 and 644"></p>
+<ol start="3">
+<li>The letter way: add or remove one permission without changing the rest. For example, give the owner permission to run a file:</li>
+</ol>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#B392F0">chmod</span><span style="color:#9ECBFF"> u+x</span><span style="color:#9ECBFF"> script.sh</span></span></code></pre>
+<p>The letter <code>u</code> means the owner (user), <code>g</code> means the group, <code>o</code> means others, <code>a</code> means all. The <code>+</code> sign adds a permission, <code>-</code> removes one, <code>=</code> sets it exactly.</p>
+<blockquote>
+<p><strong>Be careful with a wrong <code>chmod</code>.</strong> Permissions that are too strict can lock you out of your own file, so you cannot read or run it. Permission <code>777</code> (everyone may do everything) is dangerous. Do not use it for important files.</p>
+</blockquote>
+<h2 id="asking-for-help">Asking for help</h2>
+<ol>
+<li>Every command has built-in help. Add <code>–help</code> after the command:</li>
+</ol>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#B392F0">ls</span><span style="color:#79B8FF"> --help</span></span></code></pre>
+<ol start="2">
+<li>Read a command’s full manual with <code>man</code> (manual). Press <code>q</code> to quit:</li>
+</ol>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#B392F0">man</span><span style="color:#9ECBFF"> ls</span></span></code></pre>
+<ol start="3">
+<li>Find a command whose name you forgot with <code>apropos</code>. For example, find commands related to copying:</li>
+</ol>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#B392F0">apropos</span><span style="color:#9ECBFF"> copy</span></span></code></pre>
+<h2 id="command-summary">Command summary</h2>
+<table>
+<thead>
+<tr>
+<th>Command</th>
+<th>Function</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>pwd</code></td>
+<td>Show the current folder</td>
+</tr>
+<tr>
+<td><code>ls</code>, <code>ls -l</code>, <code>ls -a</code></td>
+<td>List a folder’s contents</td>
+</tr>
+<tr>
+<td><code>cd</code>, <code>cd ..</code>, <code>cd ~</code></td>
+<td>Move between folders</td>
+</tr>
+<tr>
+<td><code>mkdir</code>, <code>mkdir -p</code></td>
+<td>Create a folder</td>
+</tr>
+<tr>
+<td><code>touch</code></td>
+<td>Create an empty file</td>
+</tr>
+<tr>
+<td><code>cp</code>, <code>cp -r</code></td>
+<td>Copy a file or folder</td>
+</tr>
+<tr>
+<td><code>mv</code></td>
+<td>Move or rename</td>
+</tr>
+<tr>
+<td><code>rm</code>, <code>rm -r</code></td>
+<td>Delete a file or folder</td>
+</tr>
+<tr>
+<td><code>cat</code></td>
+<td>Read a file’s contents</td>
+</tr>
+<tr>
+<td><code>sudo</code></td>
+<td>Run as admin</td>
+</tr>
+<tr>
+<td><code>chmod</code></td>
+<td>Change permissions</td>
+</tr>
+<tr>
+<td><code>man</code>, <code>–help</code></td>
+<td>Ask for help</td>
+</tr>
+</tbody>
+</table>
+<p>Practice: create a folder called <code>~/terminal-practice</code>, fill it with three empty files, copy one file to another folder, then delete the practice folder. If every step runs without an error, you know the basic terminal commands.</p>
+</div><nav class="prev-next" aria-label="Other tutorials"><a href="/en/cara-mencabut-izin-token-di-wallet.html" class="pn-only"><span class="pn-label">← Previous tutorial</span><span class="pn-title">How to Revoke Token Approvals in Your Wallet</span></a></nav><div class="support-box"><p><b>Like this tutorial?</b> Support the author so more free tutorials keep coming.</p><a class="btn btn-primary" href="https://saweria.co/Febri007" target="_blank" rel="noopener">Support via Saweria</a></div><section class="comments"><h2>Comments</h2><!-- Giscus: komentar via GitHub Discussions. --><script src="https://giscus.app/client.js" data-repo="Kodename-jpg/Kodename-jpg.github.io" data-repo-id="R_kgDOP4J1PA" data-category="Announcements" data-category-id="DIC_kwDOP4J1PM4DMS-8" data-mapping="pathname" data-strict="0" data-reactions-enabled="1" data-emit-metadata="0" data-input-position="bottom" data-theme="preferred_color_scheme" data-lang="en" crossorigin="anonymous" async></script></section></article><aside class="docs-toc" aria-label="On this page"><h2>On this page</h2><nav><a href="#viewing-where-you-are-and-what-is-inside" data-toc-link>Viewing: where you are and what is inside</a><a href="#moving-between-folders" data-toc-link>Moving between folders</a><a href="#creating-files-and-folders" data-toc-link>Creating files and folders</a><a href="#copying-moving-and-deleting" data-toc-link>Copying, moving, and deleting</a><a href="#reading-a-files-contents" data-toc-link>Reading a file’s contents</a><a href="#running-as-admin-with-sudo" data-toc-link>Running as admin with sudo</a><a href="#permissions-who-may-do-what" data-toc-link>Permissions: who may do what</a><a href="#asking-for-help" data-toc-link>Asking for help</a><a href="#command-summary" data-toc-link>Command summary</a></nav></aside></div></div><footer class="site-footer"><div class="wrap footer-inner"><div><p class="footer-name">Kodename JPG</p><p class="footer-tag">Linux, web, and AI agent tutorials — written from experience, free to practice.</p></div><nav class="footer-nav" aria-label="Footer navigation"><a href="/en/">Home</a><a href="/en/tutorial.html">Tutorials</a><a href="/en/arsip.html">Archive</a><a href="/en/tentang.html">About</a><a href="/en/proyek.html">Projects</a><a href="/en/search.html">Search</a></nav></div><div class="wrap footer-bottom"><p>© 2026 Febriyan · Kodename JPG · <a href="/en/privasi.html">Privacy</a> · <a href="/en/syarat.html">Terms</a> · <a href="https://saweria.co/Febri007" target="_blank" rel="noopener">Support via Saweria</a></p></div></footer><script src="/js/docs.js"></script></body></html>

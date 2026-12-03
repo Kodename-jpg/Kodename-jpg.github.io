@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="352" viewBox="0 0 420 352" font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="420" height="352" rx="8" fill="#ffffff"/>
+<text x="210" y="28" text-anchor="middle" font-size="17" font-weight="bold" fill="#2c2c2c">Revoke di revoke.cash</text>
+<rect x="20" y="44" width="380" height="54" rx="8" fill="#f4f4f4" stroke="#55557f" stroke-width="1.5"/>
+<circle cx="48" cy="71" r="14" fill="#55557f"/>
+<text x="48" y="76" text-anchor="middle" font-size="14" font-weight="bold" fill="#ffffff">1</text>
+<text x="72" y="67" font-size="15" font-weight="bold" fill="#2c2c2c">Hubungkan wallet</text>
+<text x="72" y="85" font-size="12" fill="#666666">buka revoke.cash, klik Connect Wallet</text>
+<polygon points="210,114 202,102 218,102" fill="#55557f"/>
+<rect x="20" y="120" width="380" height="54" rx="8" fill="#f4f4f4" stroke="#55557f" stroke-width="1.5"/>
+<circle cx="48" cy="147" r="14" fill="#55557f"/>
+<text x="48" y="152" text-anchor="middle" font-size="14" font-weight="bold" fill="#ffffff">2</text>
+<text x="72" y="143" font-size="15" font-weight="bold" fill="#2c2c2c">Pilih jaringan BSC</text>
+<text x="72" y="161" font-size="12" fill="#666666">pilih BNB Smart Chain di menu jaringan</text>
+<polygon points="210,190 202,178 218,178" fill="#55557f"/>
+<rect x="20" y="196" width="380" height="54" rx="8" fill="#f4f4f4" stroke="#55557f" stroke-width="1.5"/>
+<circle cx="48" cy="223" r="14" fill="#55557f"/>
+<text x="48" y="228" text-anchor="middle" font-size="14" font-weight="bold" fill="#ffffff">3</text>
+<text x="72" y="219" font-size="15" font-weight="bold" fill="#2c2c2c">Klik Revoke</text>
+<text x="72" y="237" font-size="12" fill="#666666">di approval yang mau dicabut</text>
+<polygon points="210,266 202,254 218,254" fill="#55557f"/>
+<rect x="20" y="272" width="380" height="54" rx="8" fill="#f4f4f4" stroke="#55557f" stroke-width="1.5"/>
+<circle cx="48" cy="299" r="14" fill="#55557f"/>
+<text x="48" y="304" text-anchor="middle" font-size="14" font-weight="bold" fill="#ffffff">4</text>
+<text x="72" y="295" font-size="15" font-weight="bold" fill="#2c2c2c">Konfirmasi di wallet</text>
+<text x="72" y="313" font-size="12" fill="#666666">setujui transaksi, bayar gas kecil dalam BNB</text>
+</svg>

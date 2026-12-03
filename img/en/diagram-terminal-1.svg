@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="360" viewBox="0 0 420 360" font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="420" height="360" rx="8" fill="#ffffff"/>
+<text x="210" y="28" text-anchor="middle" font-size="17" font-weight="bold" fill="#2c2c2c">Folder tree and navigation</text>
+<rect x="150" y="44" width="120" height="38" rx="8" fill="#55557f"/>
+<text x="210" y="68" text-anchor="middle" font-size="15" font-weight="bold" fill="#ffffff">/home/briyan</text>
+<line x1="210" y1="82" x2="90" y2="104" stroke="#55557f" stroke-width="2"/>
+<line x1="210" y1="82" x2="210" y2="104" stroke="#55557f" stroke-width="2"/>
+<line x1="210" y1="82" x2="330" y2="104" stroke="#55557f" stroke-width="2"/>
+<rect x="30" y="104" width="120" height="36" rx="8" fill="#f4f4f4" stroke="#55557f" stroke-width="1.5"/>
+<text x="90" y="127" text-anchor="middle" font-size="14" fill="#2c2c2c">Documents</text>
+<rect x="150" y="104" width="120" height="36" rx="8" fill="#f4f4f4" stroke="#55557f" stroke-width="1.5"/>
+<text x="210" y="127" text-anchor="middle" font-size="14" fill="#2c2c2c">Pictures</text>
+<rect x="270" y="104" width="120" height="36" rx="8" fill="#f4f4f4" stroke="#55557f" stroke-width="1.5"/>
+<text x="330" y="127" text-anchor="middle" font-size="14" fill="#2c2c2c">Projects</text>
+<line x1="90" y1="140" x2="90" y2="162" stroke="#55557f" stroke-width="2"/>
+<line x1="330" y1="140" x2="330" y2="162" stroke="#55557f" stroke-width="2"/>
+<rect x="30" y="162" width="120" height="36" rx="8" fill="#f4f4f4" stroke="#55557f" stroke-width="1.5"/>
+<text x="90" y="185" text-anchor="middle" font-size="14" fill="#2c2c2c">letter.txt</text>
+<rect x="270" y="162" width="120" height="36" rx="8" fill="#f4f4f4" stroke="#55557f" stroke-width="1.5"/>
+<text x="330" y="185" text-anchor="middle" font-size="14" fill="#2c2c2c">website</text>
+<rect x="20" y="218" width="380" height="118" rx="8" fill="#1e1e2e"/>
+<text x="36" y="244" font-size="13" font-family="monospace" fill="#7ee787">$ pwd</text>
+<text x="36" y="264" font-size="13" font-family="monospace" fill="#ffffff">/home/briyan</text>
+<text x="36" y="288" font-size="13" font-family="monospace" fill="#7ee787">$ ls</text>
+<text x="36" y="308" font-size="13" font-family="monospace" fill="#ffffff">Documents  Pictures  Projects</text>
+<text x="36" y="330" font-size="13" font-family="monospace" fill="#7ee787">$ cd Projects/website</text>
+</svg>
