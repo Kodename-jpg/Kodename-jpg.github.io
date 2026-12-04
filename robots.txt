@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://kodename.is-a.dev/sitemap-index.xml
+Sitemap: https://kodename.my.id/sitemap-index.xml
