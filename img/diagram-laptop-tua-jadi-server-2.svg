@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="300" viewBox="0 0 420 300" font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="420" height="300" rx="8" fill="#ffffff"/>
+<text x="210" y="28" text-anchor="middle" font-size="17" font-weight="bold" fill="#2c2c2c">What can run on an old laptop</text>
+<rect x="20" y="48" width="180" height="64" rx="8" fill="#55557f"/>
+<text x="110" y="73" text-anchor="middle" font-size="14" font-weight="bold" fill="#ffffff">File server</text>
+<text x="110" y="93" text-anchor="middle" font-size="12" fill="#d9d9e8">Samba</text>
+<rect x="220" y="48" width="180" height="64" rx="8" fill="#1e1e2e"/>
+<text x="310" y="73" text-anchor="middle" font-size="14" font-weight="bold" fill="#ffffff">Web server</text>
+<text x="310" y="93" text-anchor="middle" font-size="12" fill="#d9d9e8">Apache / Nginx</text>
+<rect x="20" y="128" width="180" height="64" rx="8" fill="#1e1e2e"/>
+<text x="110" y="153" text-anchor="middle" font-size="14" font-weight="bold" fill="#ffffff">Media server</text>
+<text x="110" y="173" text-anchor="middle" font-size="12" fill="#d9d9e8">Jellyfin</text>
+<rect x="220" y="128" width="180" height="64" rx="8" fill="#55557f"/>
+<text x="310" y="153" text-anchor="middle" font-size="14" font-weight="bold" fill="#ffffff">Pi-hole</text>
+<text x="310" y="173" text-anchor="middle" font-size="12" fill="#d9d9e8">Block ads at home</text>
+<rect x="20" y="208" width="180" height="64" rx="8" fill="#55557f"/>
+<text x="110" y="233" text-anchor="middle" font-size="14" font-weight="bold" fill="#ffffff">Home Assistant</text>
+<text x="110" y="253" text-anchor="middle" font-size="12" fill="#d9d9e8">Smart home</text>
+<rect x="220" y="208" width="180" height="64" rx="8" fill="#1e1e2e"/>
+<text x="310" y="233" text-anchor="middle" font-size="14" font-weight="bold" fill="#ffffff">Docker + Linux</text>
+<text x="310" y="253" text-anchor="middle" font-size="12" fill="#d9d9e8">Learn and practice</text>
+<text x="210" y="292" text-anchor="middle" font-size="13" fill="#55557f">Start with one service</text>
+</svg>
