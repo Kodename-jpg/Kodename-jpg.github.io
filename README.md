@@ -2,11 +2,11 @@
 
 Blog tutorial Linux, web, dan AI agent — ditulis dari pengalaman, gratis dipraktikkan.
 
-🌐 Live: https://kodename.is-a.dev
+🌐 Live: https://kodename.my.id
 
 ## Isi blog
 
-18 tutorial bilingual (Indonesia + Inggris) dalam 6 seri:
+23 tutorial bilingual (Indonesia + Inggris) dalam 6 seri:
 
 - **AI Lokal** — AI jalan di laptop sendiri: Ollama, Open WebUI, dan RAG untuk dokumen pribadi.
 - **Bug Bounty** — berburu bug bounty dengan AI agent, dari riset sampai laporan.
