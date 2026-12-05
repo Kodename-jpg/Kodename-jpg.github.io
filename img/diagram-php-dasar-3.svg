@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="340" viewBox="0 0 420 340" font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="420" height="340" rx="8" fill="#ffffff"/>
+<polygon points="210,20 320,96 210,172 100,96" fill="#f4f4f4" stroke="#55557f" stroke-width="2"/>
+<text x="210" y="101" text-anchor="middle" font-size="15" font-weight="bold" fill="#2c2c2c">$umur &gt;= 18</text>
+<text x="120" y="150" text-anchor="middle" font-size="13" fill="#55557f">true</text>
+<text x="300" y="150" text-anchor="middle" font-size="13" fill="#55557f">false</text>
+<line x1="140" y1="140" x2="105" y2="186" stroke="#55557f" stroke-width="2"/>
+<line x1="280" y1="140" x2="315" y2="186" stroke="#55557f" stroke-width="2"/>
+<rect x="30" y="186" width="150" height="48" rx="8" fill="#55557f"/>
+<text x="105" y="215" text-anchor="middle" font-size="14" font-weight="bold" fill="#ffffff">echo "18+";</text>
+<rect x="240" y="186" width="150" height="48" rx="8" fill="#55557f"/>
+<text x="315" y="215" text-anchor="middle" font-size="14" font-weight="bold" fill="#ffffff">echo "&lt;18";</text>
+<line x1="105" y1="234" x2="150" y2="268" stroke="#55557f" stroke-width="2"/>
+<line x1="315" y1="234" x2="270" y2="268" stroke="#55557f" stroke-width="2"/>
+<rect x="135" y="268" width="150" height="48" rx="8" fill="#f4f4f4" stroke="#55557f" stroke-width="1.5"/>
+<text x="210" y="297" text-anchor="middle" font-size="14" fill="#2c2c2c">echo "OK";</text>
+</svg>

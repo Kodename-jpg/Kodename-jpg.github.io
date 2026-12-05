@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="300" viewBox="0 0 560 300" font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="560" height="300" rx="8" fill="#ffffff"/>
+<text x="280" y="28" text-anchor="middle" font-size="17" font-weight="bold" fill="#2c2c2c">CRUD &#8594; SQL</text>
+<rect x="40" y="50" width="110" height="60" rx="8" fill="#55557f"/>
+<text x="95" y="76" text-anchor="middle" font-size="15" font-weight="bold" fill="#ffffff">Create</text>
+<text x="95" y="98" text-anchor="middle" font-size="13" fill="#ffffff">+ INSERT</text>
+<rect x="170" y="50" width="110" height="60" rx="8" fill="#55557f"/>
+<text x="225" y="76" text-anchor="middle" font-size="15" font-weight="bold" fill="#ffffff">Read</text>
+<text x="225" y="98" text-anchor="middle" font-size="13" fill="#ffffff">SELECT</text>
+<rect x="300" y="50" width="110" height="60" rx="8" fill="#55557f"/>
+<text x="355" y="76" text-anchor="middle" font-size="15" font-weight="bold" fill="#ffffff">Update</text>
+<text x="355" y="98" text-anchor="middle" font-size="13" fill="#ffffff">UPDATE</text>
+<rect x="430" y="50" width="110" height="60" rx="8" fill="#55557f"/>
+<text x="485" y="76" text-anchor="middle" font-size="15" font-weight="bold" fill="#ffffff">Delete</text>
+<text x="485" y="98" text-anchor="middle" font-size="13" fill="#ffffff">DELETE</text>
+<line x1="150" y1="80" x2="170" y2="80" stroke="#55557f" stroke-width="2"/>
+<line x1="280" y1="80" x2="300" y2="80" stroke="#55557f" stroke-width="2"/>
+<line x1="410" y1="80" x2="430" y2="80" stroke="#55557f" stroke-width="2"/>
+<rect x="40" y="150" width="500" height="120" rx="8" fill="#f4f4f4" stroke="#55557f" stroke-width="1.5"/>
+<text x="60" y="180" font-size="13" font-family="monospace" fill="#2c2c2c">INSERT INTO buku VALUES (...);</text>
+<text x="60" y="204" font-size="13" font-family="monospace" fill="#2c2c2c">SELECT * FROM buku;</text>
+<text x="60" y="228" font-size="13" font-family="monospace" fill="#2c2c2c">UPDATE buku SET tahun = 1998 WHERE id = 3;</text>
+<text x="60" y="252" font-size="13" font-family="monospace" fill="#2c2c2c">DELETE FROM buku WHERE id = 2;</text>
+</svg>

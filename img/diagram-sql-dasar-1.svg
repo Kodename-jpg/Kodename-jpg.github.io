@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="260" viewBox="0 0 560 260" font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="560" height="260" rx="8" fill="#ffffff"/>
+<text x="280" y="28" text-anchor="middle" font-size="17" font-weight="bold" fill="#2c2c2c">buku</text>
+<rect x="40" y="44" width="60" height="36" fill="#55557f"/>
+<rect x="100" y="44" width="200" height="36" fill="#55557f"/>
+<rect x="300" y="44" width="140" height="36" fill="#55557f"/>
+<rect x="440" y="44" width="80" height="36" fill="#55557f"/>
+<text x="70" y="67" text-anchor="middle" font-size="14" font-weight="bold" fill="#ffffff">id</text>
+<text x="200" y="67" text-anchor="middle" font-size="14" font-weight="bold" fill="#ffffff">judul</text>
+<text x="370" y="67" text-anchor="middle" font-size="14" font-weight="bold" fill="#ffffff">penulis</text>
+<text x="480" y="67" text-anchor="middle" font-size="14" font-weight="bold" fill="#ffffff">tahun</text>
+<rect x="40" y="80" width="60" height="36" fill="#f4f4f4" stroke="#55557f" stroke-width="1"/>
+<rect x="100" y="80" width="200" height="36" fill="#f4f4f4" stroke="#55557f" stroke-width="1"/>
+<rect x="300" y="80" width="140" height="36" fill="#f4f4f4" stroke="#55557f" stroke-width="1"/>
+<rect x="440" y="80" width="80" height="36" fill="#f4f4f4" stroke="#55557f" stroke-width="1"/>
+<text x="70" y="103" text-anchor="middle" font-size="14" fill="#2c2c2c">1</text>
+<text x="200" y="103" text-anchor="middle" font-size="14" fill="#2c2c2c">Laskar Pelangi</text>
+<text x="370" y="103" text-anchor="middle" font-size="14" fill="#2c2c2c">Andrea Hirata</text>
+<text x="480" y="103" text-anchor="middle" font-size="14" fill="#2c2c2c">2005</text>
+<rect x="40" y="116" width="60" height="36" fill="#ffffff" stroke="#55557f" stroke-width="1"/>
+<rect x="100" y="116" width="200" height="36" fill="#ffffff" stroke="#55557f" stroke-width="1"/>
+<rect x="300" y="116" width="140" height="36" fill="#ffffff" stroke="#55557f" stroke-width="1"/>
+<rect x="440" y="116" width="80" height="36" fill="#ffffff" stroke="#55557f" stroke-width="1"/>
+<text x="70" y="139" text-anchor="middle" font-size="14" fill="#2c2c2c">2</text>
+<text x="200" y="139" text-anchor="middle" font-size="14" fill="#2c2c2c">Bumi Manusia</text>
+<text x="370" y="139" text-anchor="middle" font-size="14" fill="#2c2c2c">Pramoedya A. T.</text>
+<text x="480" y="139" text-anchor="middle" font-size="14" fill="#2c2c2c">1980</text>
+<rect x="40" y="152" width="60" height="36" fill="#f4f4f4" stroke="#55557f" stroke-width="1"/>
+<rect x="100" y="152" width="200" height="36" fill="#f4f4f4" stroke="#55557f" stroke-width="1"/>
+<rect x="300" y="152" width="140" height="36" fill="#f4f4f4" stroke="#55557f" stroke-width="1"/>
+<rect x="440" y="152" width="80" height="36" fill="#f4f4f4" stroke="#55557f" stroke-width="1"/>
+<text x="70" y="175" text-anchor="middle" font-size="14" fill="#2c2c2c">3</text>
+<text x="200" y="175" text-anchor="middle" font-size="14" fill="#2c2c2c">Dune</text>
+<text x="370" y="175" text-anchor="middle" font-size="14" fill="#2c2c2c">Frank Herbert</text>
+<text x="480" y="175" text-anchor="middle" font-size="14" fill="#2c2c2c">1965</text>
+</svg>
