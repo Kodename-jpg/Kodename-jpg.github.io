@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="200" viewBox="0 0 560 200" font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="560" height="200" rx="8" fill="#ffffff"/>
+<text x="280" y="28" text-anchor="middle" font-size="17" font-weight="bold" fill="#2c2c2c">Dari kode sumber ke program jadi</text>
+<rect x="20" y="70" width="110" height="56" rx="8" fill="#55557f"/>
+<text x="75" y="94" text-anchor="middle" font-size="14" font-weight="bold" fill="#ffffff">halo.cpp</text>
+<text x="75" y="113" text-anchor="middle" font-size="12" fill="#ffffff">kode sumber</text>
+<text x="150" y="104" text-anchor="middle" font-size="20" fill="#55557f">&#8594;</text>
+<rect x="170" y="70" width="110" height="56" rx="8" fill="#55557f"/>
+<text x="225" y="94" text-anchor="middle" font-size="14" font-weight="bold" fill="#ffffff">g++</text>
+<text x="225" y="113" text-anchor="middle" font-size="12" fill="#ffffff">compiler</text>
+<text x="300" y="104" text-anchor="middle" font-size="20" fill="#55557f">&#8594;</text>
+<rect x="320" y="70" width="110" height="56" rx="8" fill="#f4f4f4" stroke="#55557f" stroke-width="1.5"/>
+<text x="375" y="94" text-anchor="middle" font-size="14" font-weight="bold" fill="#2c2c2c">halo</text>
+<text x="375" y="113" text-anchor="middle" font-size="12" fill="#2c2c2c">program jadi</text>
+<text x="450" y="104" text-anchor="middle" font-size="20" fill="#55557f">&#8594;</text>
+<rect x="470" y="70" width="70" height="56" rx="8" fill="#f4f4f4" stroke="#55557f" stroke-width="1.5"/>
+<text x="505" y="94" text-anchor="middle" font-size="14" font-weight="bold" fill="#2c2c2c">Jalan!</text>
+<text x="505" y="113" text-anchor="middle" font-size="12" fill="#2c2c2c">./halo</text>
+<rect x="20" y="150" width="520" height="34" rx="8" fill="#f4f4f4"/>
+<text x="280" y="172" text-anchor="middle" font-size="13" fill="#2c2c2c">Compiler mengubah kode sumber menjadi program yang bisa dijalankan.</text>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="340" viewBox="0 0 420 340" font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="420" height="340" rx="8" fill="#ffffff"/>
+<text x="210" y="28" text-anchor="middle" font-size="17" font-weight="bold" fill="#2c2c2c">Variabel seperti kotak berlabel</text>
+<rect x="30" y="52" width="140" height="56" rx="8" fill="#55557f"/>
+<text x="100" y="86" text-anchor="middle" font-size="15" font-weight="bold" fill="#ffffff">nama</text>
+<line x1="170" y1="80" x2="205" y2="80" stroke="#55557f" stroke-width="2"/>
+<polygon points="205,74 217,80 205,86" fill="#55557f"/>
+<rect x="217" y="52" width="173" height="56" rx="8" fill="#f4f4f4" stroke="#55557f" stroke-width="1.5"/>
+<text x="303" y="78" text-anchor="middle" font-size="15" fill="#2c2c2c">"Briyan"</text>
+<text x="303" y="98" text-anchor="middle" font-size="12" fill="#777777">string = teks</text>
+<rect x="30" y="142" width="140" height="56" rx="8" fill="#55557f"/>
+<text x="100" y="176" text-anchor="middle" font-size="15" font-weight="bold" fill="#ffffff">umur</text>
+<line x1="170" y1="170" x2="205" y2="170" stroke="#55557f" stroke-width="2"/>
+<polygon points="205,164 217,170 205,176" fill="#55557f"/>
+<rect x="217" y="142" width="173" height="56" rx="8" fill="#f4f4f4" stroke="#55557f" stroke-width="1.5"/>
+<text x="303" y="168" text-anchor="middle" font-size="15" fill="#2c2c2c">25</text>
+<text x="303" y="188" text-anchor="middle" font-size="12" fill="#777777">number = angka</text>
+<rect x="30" y="232" width="140" height="56" rx="8" fill="#55557f"/>
+<text x="100" y="266" text-anchor="middle" font-size="15" font-weight="bold" fill="#ffffff">sudahMakan</text>
+<line x1="170" y1="260" x2="205" y2="260" stroke="#55557f" stroke-width="2"/>
+<polygon points="205,254 217,260 205,266" fill="#55557f"/>
+<rect x="217" y="232" width="173" height="56" rx="8" fill="#f4f4f4" stroke="#55557f" stroke-width="1.5"/>
+<text x="303" y="258" text-anchor="middle" font-size="15" fill="#2c2c2c">true</text>
+<text x="303" y="278" text-anchor="middle" font-size="12" fill="#777777">boolean = benar / salah</text>
+<text x="210" y="322" text-anchor="middle" font-size="13" fill="#55557f">Nama kotak = nama variabel. Isi kotak = nilainya.</text>
+</svg>

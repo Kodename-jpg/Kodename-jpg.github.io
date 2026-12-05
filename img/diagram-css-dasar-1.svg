@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="300" viewBox="0 0 420 300" font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="420" height="300" rx="8" fill="#ffffff"/>
+<text x="210" y="28" text-anchor="middle" font-size="17" font-weight="bold" fill="#2c2c2c">Anatomi aturan CSS</text>
+<rect x="30" y="52" width="360" height="90" rx="8" fill="#f4f4f4" stroke="#55557f" stroke-width="1.5"/>
+<text x="210" y="82" text-anchor="middle" font-size="16" font-family="monospace" fill="#2c2c2c">h1 { color: blue; }</text>
+<text x="210" y="112" text-anchor="middle" font-size="13" fill="#55557f">satu aturan CSS lengkap</text>
+<rect x="30" y="162" width="110" height="52" rx="8" fill="#55557f"/>
+<text x="85" y="183" text-anchor="middle" font-size="14" font-weight="bold" fill="#ffffff">h1</text>
+<text x="85" y="203" text-anchor="middle" font-size="12" fill="#ffffff">selector</text>
+<rect x="155" y="162" width="235" height="52" rx="8" fill="#f4f4f4" stroke="#55557f" stroke-width="1.5"/>
+<text x="272" y="183" text-anchor="middle" font-size="14" font-weight="bold" fill="#2c2c2c">color: blue;</text>
+<text x="272" y="203" text-anchor="middle" font-size="12" fill="#55557f">deklarasi</text>
+<text x="210" y="242" text-anchor="middle" font-size="13" fill="#2c2c2c">Selector = bagian yang dipilih.</text>
+<text x="210" y="264" text-anchor="middle" font-size="13" fill="#2c2c2c">Deklarasi = properti + nilai.</text>
+<text x="210" y="286" text-anchor="middle" font-size="13" fill="#2c2c2c">Contoh: color (properti), blue (nilai).</text>
+</svg>
