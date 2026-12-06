@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="340" viewBox="0 0 420 340" font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="420" height="340" rx="8" fill="#ffffff"/>
+<text x="210" y="28" text-anchor="middle" font-size="17" font-weight="bold" fill="#2c2c2c">nama: tipe = nilai</text>
+<rect x="30" y="52" width="140" height="56" rx="8" fill="#55557f"/>
+<text x="100" y="86" text-anchor="middle" font-size="15" font-weight="bold" fill="#ffffff">nama</text>
+<line x1="170" y1="80" x2="205" y2="80" stroke="#55557f" stroke-width="2"/>
+<polygon points="205,74 217,80 205,86" fill="#55557f"/>
+<rect x="217" y="52" width="173" height="56" rx="8" fill="#f4f4f4" stroke="#55557f" stroke-width="1.5"/>
+<text x="303" y="78" text-anchor="middle" font-size="15" fill="#2c2c2c">"Briyan"</text>
+<text x="303" y="98" text-anchor="middle" font-size="12" fill="#777777">string = teks</text>
+<rect x="30" y="132" width="140" height="56" rx="8" fill="#55557f"/>
+<text x="100" y="166" text-anchor="middle" font-size="15" font-weight="bold" fill="#ffffff">umur</text>
+<line x1="170" y1="160" x2="205" y2="160" stroke="#55557f" stroke-width="2"/>
+<polygon points="205,154 217,160 205,166" fill="#55557f"/>
+<rect x="217" y="132" width="173" height="56" rx="8" fill="#f4f4f4" stroke="#55557f" stroke-width="1.5"/>
+<text x="303" y="158" text-anchor="middle" font-size="15" fill="#2c2c2c">25</text>
+<text x="303" y="178" text-anchor="middle" font-size="12" fill="#777777">number = angka</text>
+<rect x="30" y="212" width="140" height="56" rx="8" fill="#55557f"/>
+<text x="100" y="246" text-anchor="middle" font-size="15" font-weight="bold" fill="#ffffff">lulus</text>
+<line x1="170" y1="240" x2="205" y2="240" stroke="#55557f" stroke-width="2"/>
+<polygon points="205,234 217,240 205,246" fill="#55557f"/>
+<rect x="217" y="212" width="173" height="56" rx="8" fill="#f4f4f4" stroke="#55557f" stroke-width="1.5"/>
+<text x="303" y="238" text-anchor="middle" font-size="15" fill="#2c2c2c">true</text>
+<text x="303" y="258" text-anchor="middle" font-size="12" fill="#777777">boolean = benar / salah</text>
+<text x="210" y="300" text-anchor="middle" font-size="13" fill="#55557f">string &#183; number &#183; boolean &#183; string[] &#183; number[]</text>
+<text x="210" y="322" text-anchor="middle" font-size="13" fill="#55557f">Tipe salah &#8594; tsc menolak compile</text>
+</svg>

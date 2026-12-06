@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="300" viewBox="0 0 420 300" font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="420" height="300" rx="8" fill="#ffffff"/>
+<text x="210" y="28" text-anchor="middle" font-size="17" font-weight="bold" fill="#2c2c2c">Ubah file &#8594; add &#8594; commit &#8594; push</text>
+<rect x="60" y="52" width="300" height="40" rx="8" fill="#55557f"/>
+<text x="210" y="77" text-anchor="middle" font-size="15" font-weight="bold" fill="#ffffff">1. Working directory (file diubah)</text>
+<line x1="210" y1="92" x2="210" y2="108" stroke="#55557f" stroke-width="2"/>
+<polygon points="204,108 210,120 216,108" fill="#55557f"/>
+<text x="330" y="112" text-anchor="middle" font-size="12" fill="#55557f">git add</text>
+<rect x="60" y="120" width="300" height="40" rx="8" fill="#55557f"/>
+<text x="210" y="145" text-anchor="middle" font-size="15" font-weight="bold" fill="#ffffff">2. Staging area (siap disimpan)</text>
+<line x1="210" y1="160" x2="210" y2="176" stroke="#55557f" stroke-width="2"/>
+<polygon points="204,176 210,188 216,176" fill="#55557f"/>
+<text x="330" y="180" text-anchor="middle" font-size="12" fill="#55557f">git commit</text>
+<rect x="60" y="188" width="300" height="40" rx="8" fill="#1e1e2e"/>
+<text x="210" y="213" text-anchor="middle" font-size="15" font-weight="bold" fill="#ffffff">3. Repository lokal (tersimpan)</text>
+<line x1="210" y1="228" x2="210" y2="244" stroke="#55557f" stroke-width="2"/>
+<polygon points="204,244 210,256 216,244" fill="#55557f"/>
+<text x="330" y="248" text-anchor="middle" font-size="12" fill="#55557f">git push</text>
+<rect x="60" y="256" width="300" height="34" rx="8" fill="#f4f4f4" stroke="#55557f" stroke-width="1.5"/>
+<text x="210" y="278" text-anchor="middle" font-size="14" fill="#2c2c2c">4. GitHub (remote)</text>
+</svg>
