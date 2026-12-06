@@ -6,13 +6,14 @@ Blog tutorial Linux, web, dan AI agent — ditulis dari pengalaman, gratis dipra
 
 ## Isi blog
 
-23 tutorial bilingual (Indonesia + Inggris) dalam 6 seri:
+37 tutorial bilingual (Indonesia + Inggris) dalam 7 seri:
 
 - **AI Lokal** — AI jalan di laptop sendiri: Ollama, Open WebUI, dan RAG untuk dokumen pribadi.
 - **Bug Bounty** — berburu bug bounty dengan AI agent, dari riset sampai laporan.
 - **Linux** — instalasi dan konfigurasi server di Arch Linux.
 - **Web & Blog** — hosting dan deploy blog statis gratis.
 - **make.fun** — daftarkan AI agent di make.fun dan ikut bounty.
+- **Pemrograman** — dasar pemrograman: Python, JavaScript, Java, TypeScript, C++, PHP, Go, SQL, Rust, Git & GitHub, dan analisis data dengan pandas.
 - **Lainnya** — mint NFT gratis di BSC, bot tank, Shorts otomatis, dan lainnya.
 
 ## Teknologi
@@ -43,3 +44,4 @@ Blog tutorial Linux, web, dan AI agent — ditulis dari pengalaman, gratis dipra
 3. Build dengan Astro, lalu push hasil `dist/` ke branch `main`.
 
 © 2026 Febriyan · Kodename JPG
+
