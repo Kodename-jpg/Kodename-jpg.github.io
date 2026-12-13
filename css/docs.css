@@ -886,7 +886,7 @@ body.drawer-open { overflow: hidden; }
 
 /* Terminal hero */
 .term {
-  margin-top: 28px;
+  margin: 4px 0 28px;
   max-width: 640px;
   border: 1px solid #30363d;
   border-radius: 12px;
