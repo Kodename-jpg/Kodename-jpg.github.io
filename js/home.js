@@ -37,21 +37,19 @@
     requestAnimationFrame(step);
   });
 
-  /* ---------- Filter kartu (cari + seri + level) ---------- */
+  /* ---------- Filter kartu (seri + level) ---------- */
   var grid = document.getElementById('home-card-grid');
-  var searchInput = document.getElementById('home-search');
   var counter = document.getElementById('filter-count');
   var emptyMsg = document.getElementById('filter-empty');
   var cards = grid ? Array.prototype.slice.call(grid.querySelectorAll('.card[data-search]')) : [];
-  var state = { q: '', series: 'all', level: 'all' };
+  var state = { series: 'all', level: 'all' };
 
   function applyFilter() {
     var visible = 0;
     cards.forEach(function (card) {
       var okSeries = state.series === 'all' || card.getAttribute('data-series') === state.series;
       var okLevel = state.level === 'all' || card.getAttribute('data-level') === state.level;
-      var okSearch = !state.q || (card.getAttribute('data-search') || '').indexOf(state.q) !== -1;
-      var show = okSeries && okLevel && okSearch;
+      var show = okSeries && okLevel;
       card.hidden = !show;
       if (show) visible++;
     });
@@ -65,13 +63,6 @@
       void grid.offsetWidth;
       cards.forEach(function (card) { if (!card.hidden) card.classList.add('card-in'); });
     }
-  }
-
-  if (searchInput) {
-    searchInput.addEventListener('input', function () {
-      state.q = searchInput.value.trim().toLowerCase();
-      applyFilter();
-    });
   }
 
   function wireChips(attr, key) {
@@ -92,8 +83,7 @@
   var resetBtn = document.getElementById('filter-reset');
   if (resetBtn) {
     resetBtn.addEventListener('click', function () {
-      state = { q: '', series: 'all', level: 'all' };
-      if (searchInput) searchInput.value = '';
+      state = { series: 'all', level: 'all' };
       document.querySelectorAll('[data-filter-series]').forEach(function (c) {
         c.setAttribute('aria-pressed', c.getAttribute('data-filter-series') === 'all' ? 'true' : 'false');
       });
@@ -106,17 +96,10 @@
 
   if (cards.length) applyFilter();
 
-  /* ---------- Tombol acak ---------- */
+  /* ---------- Acak (dipakai terminal) ---------- */
   function randomTutorial() {
     if (!TUTORIALS.length) return null;
     return TUTORIALS[Math.floor(Math.random() * TUTORIALS.length)];
-  }
-  var randomBtn = document.getElementById('home-random');
-  if (randomBtn) {
-    randomBtn.addEventListener('click', function () {
-      var t = randomTutorial();
-      if (t) window.location.href = t.url;
-    });
   }
 
   /* ---------- Spotlight kartu ---------- */
