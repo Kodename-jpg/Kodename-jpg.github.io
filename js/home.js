@@ -74,16 +74,13 @@
     });
   }
   wireSelect('filter-series', 'series');
-  wireSelect('filter-level', 'level');
 
   var resetBtn = document.getElementById('filter-reset');
   if (resetBtn) {
     resetBtn.addEventListener('click', function () {
       state = { series: 'all', level: 'all' };
       var sSel = document.getElementById('filter-series');
-      var lSel = document.getElementById('filter-level');
       if (sSel) sSel.value = 'all';
-      if (lSel) lSel.value = 'all';
       applyFilter();
     });
   }
