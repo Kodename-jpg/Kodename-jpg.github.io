@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="300" viewBox="0 0 420 300" font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="420" height="300" rx="8" fill="#ffffff"/>
+<text x="210" y="28" text-anchor="middle" font-size="17" font-weight="bold" fill="#2c2c2c">fetch &#8594; API &#8594; JSON &#8594; DOM</text>
+<rect x="14" y="56" width="84" height="44" rx="8" fill="#55557f"/>
+<text x="56" y="83" text-anchor="middle" font-size="13" font-weight="bold" fill="#ffffff">fetch()</text>
+<line x1="98" y1="78" x2="110" y2="78" stroke="#55557f" stroke-width="2"/>
+<polygon points="110,72 122,78 110,84" fill="#55557f"/>
+<rect x="122" y="56" width="84" height="44" rx="8" fill="#55557f"/>
+<text x="164" y="76" text-anchor="middle" font-size="13" font-weight="bold" fill="#ffffff">API</text>
+<text x="164" y="93" text-anchor="middle" font-size="10" fill="#ffffff">server</text>
+<line x1="206" y1="78" x2="218" y2="78" stroke="#55557f" stroke-width="2"/>
+<polygon points="218,72 230,78 218,84" fill="#55557f"/>
+<rect x="230" y="56" width="84" height="44" rx="8" fill="#f4f4f4" stroke="#55557f" stroke-width="1.5"/>
+<text x="272" y="76" text-anchor="middle" font-size="13" font-weight="bold" fill="#2c2c2c">JSON</text>
+<text x="272" y="93" text-anchor="middle" font-size="10" fill="#777777">response.json()</text>
+<line x1="314" y1="78" x2="326" y2="78" stroke="#55557f" stroke-width="2"/>
+<polygon points="326,72 338,78 326,84" fill="#55557f"/>
+<rect x="338" y="56" width="70" height="44" rx="8" fill="#55557f"/>
+<text x="373" y="76" text-anchor="middle" font-size="13" font-weight="bold" fill="#ffffff">DOM</text>
+<text x="373" y="93" text-anchor="middle" font-size="10" fill="#ffffff">render</text>
+<text x="164" y="122" text-anchor="middle" font-size="11" fill="#55557f">request</text>
+<text x="272" y="122" text-anchor="middle" font-size="11" fill="#55557f">data</text>
+<rect x="40" y="140" width="340" height="104" rx="6" fill="#1e1e2e"/>
+<text x="56" y="164" font-size="12" font-family="monospace" fill="#7ee787">const response = await fetch(url);</text>
+<text x="56" y="188" font-size="12" font-family="monospace" fill="#7ee787">const data = await response.json();</text>
+<text x="56" y="212" font-size="12" font-family="monospace" fill="#7ee787">el.textContent = data.name;</text>
+<text x="56" y="234" font-size="11" font-family="monospace" fill="#7ee787">// try/catch + response.ok</text>
+<text x="210" y="272" text-anchor="middle" font-size="12" fill="#55557f">await = wait for data, then render to DOM</text>
+</svg>

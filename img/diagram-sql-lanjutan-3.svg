@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="300" viewBox="0 0 420 300" font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="420" height="300" rx="8" fill="#ffffff"/>
+<text x="210" y="26" text-anchor="middle" font-size="16" font-weight="bold" fill="#2c2c2c">GROUP BY: laporan per bulan</text>
+<rect x="16" y="48" width="140" height="28" fill="#55557f"/>
+<text x="86" y="66" text-anchor="middle" font-size="12" font-weight="bold" fill="#ffffff">pesanan + detail</text>
+<rect x="16" y="76" width="140" height="24" fill="#f4f4f4" stroke="#55557f" stroke-width="1"/>
+<text x="86" y="92" text-anchor="middle" font-size="11" fill="#2c2c2c">2026-11-05 ... 130000</text>
+<rect x="16" y="100" width="140" height="24" fill="#ffffff" stroke="#55557f" stroke-width="1"/>
+<text x="86" y="116" text-anchor="middle" font-size="11" fill="#2c2c2c">2026-11-12 ... 60000</text>
+<rect x="16" y="124" width="140" height="24" fill="#f4f4f4" stroke="#55557f" stroke-width="1"/>
+<text x="86" y="140" text-anchor="middle" font-size="11" fill="#2c2c2c">2026-12-03 ... 90000</text>
+<rect x="16" y="148" width="140" height="24" fill="#ffffff" stroke="#55557f" stroke-width="1"/>
+<text x="86" y="164" text-anchor="middle" font-size="11" fill="#2c2c2c">2026-12-10 ... 120000</text>
+<rect x="16" y="172" width="140" height="24" fill="#f4f4f4" stroke="#55557f" stroke-width="1"/>
+<text x="86" y="188" text-anchor="middle" font-size="11" fill="#2c2c2c">2026-12-15 ... 150000</text>
+<rect x="166" y="96" width="88" height="52" rx="8" fill="#55557f"/>
+<text x="210" y="117" text-anchor="middle" font-size="12" font-weight="bold" fill="#ffffff">GROUP BY</text>
+<text x="210" y="135" text-anchor="middle" font-size="10" fill="#ffffff">strftime('%Y-%m')</text>
+<line x1="156" y1="122" x2="166" y2="122" stroke="#55557f" stroke-width="2"/>
+<line x1="254" y1="122" x2="264" y2="122" stroke="#55557f" stroke-width="2"/>
+<rect x="264" y="48" width="140" height="28" fill="#55557f"/>
+<text x="334" y="66" text-anchor="middle" font-size="12" font-weight="bold" fill="#ffffff">laporan per bulan</text>
+<rect x="264" y="76" width="140" height="24" fill="#f4f4f4" stroke="#55557f" stroke-width="1"/>
+<text x="334" y="92" text-anchor="middle" font-size="11" fill="#2c2c2c">bulan | total</text>
+<rect x="264" y="100" width="140" height="24" fill="#ffffff" stroke="#55557f" stroke-width="1"/>
+<text x="334" y="116" text-anchor="middle" font-size="11" fill="#2c2c2c">2026-11 | 190000</text>
+<rect x="264" y="124" width="140" height="24" fill="#f4f4f4" stroke="#55557f" stroke-width="1"/>
+<text x="334" y="140" text-anchor="middle" font-size="11" fill="#2c2c2c">2026-12 | 360000</text>
+<rect x="40" y="218" width="340" height="62" rx="8" fill="#1e1e2e"/>
+<text x="56" y="242" font-size="11" font-family="monospace" fill="#7ee787">SELECT strftime('%Y-%m', tanggal) AS bulan,</text>
+<text x="56" y="262" font-size="11" font-family="monospace" fill="#7ee787">  SUM(jumlah * harga_satuan) AS total ...</text>
+</svg>

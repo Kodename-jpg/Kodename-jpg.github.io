@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="300" viewBox="0 0 420 300" font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="420" height="300" rx="8" fill="#ffffff"/>
+<text x="210" y="28" text-anchor="middle" font-size="17" font-weight="bold" fill="#2c2c2c">cuaca.py &#8594; Open-Meteo API &#8594; JSON</text>
+<rect x="110" y="48" width="200" height="52" rx="8" fill="#55557f"/>
+<text x="210" y="71" text-anchor="middle" font-size="15" font-weight="bold" fill="#ffffff">cuaca.py</text>
+<text x="210" y="90" text-anchor="middle" font-size="12" fill="#d9d9e8">urllib.request.urlopen(URL)</text>
+<line x1="210" y1="100" x2="210" y2="118" stroke="#55557f" stroke-width="2"/>
+<polygon points="204,118 210,130 216,118" fill="#55557f"/>
+<rect x="20" y="130" width="380" height="46" rx="8" fill="#1e1e2e"/>
+<text x="36" y="159" font-size="13" font-family="monospace" fill="#7ee787">GET api.open-meteo.com/v1/forecast?latitude=-6.2</text>
+<line x1="210" y1="176" x2="210" y2="194" stroke="#55557f" stroke-width="2"/>
+<polygon points="204,194 210,206 216,194" fill="#55557f"/>
+<rect x="20" y="206" width="380" height="52" rx="8" fill="#f4f4f4" stroke="#55557f" stroke-width="1.5"/>
+<text x="210" y="229" text-anchor="middle" font-size="13" font-family="monospace" fill="#2c2c2c">{"hourly": {"time": [...],</text>
+<text x="210" y="249" text-anchor="middle" font-size="13" font-family="monospace" fill="#2c2c2c">"temperature_2m": [...]}}</text>
+<text x="210" y="288" text-anchor="middle" font-size="13" fill="#55557f">1 &#8594; 2 &#8594; 3</text>
+</svg>

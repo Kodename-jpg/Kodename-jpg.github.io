@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="300" viewBox="0 0 420 300" font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="420" height="300" rx="8" fill="#ffffff"/>
+<text x="210" y="28" text-anchor="middle" font-size="17" font-weight="bold" fill="#2c2c2c">to-do list &#8596; localStorage</text>
+<rect x="16" y="56" width="140" height="120" rx="8" fill="#55557f"/>
+<text x="86" y="80" text-anchor="middle" font-size="13" font-weight="bold" fill="#ffffff">to-do list</text>
+<rect x="28" y="92" width="116" height="24" rx="4" fill="#ffffff"/>
+<text x="36" y="108" font-size="11" fill="#2c2c2c">&#9746; task A</text>
+<rect x="28" y="122" width="116" height="24" rx="4" fill="#ffffff"/>
+<text x="36" y="138" font-size="11" fill="#2c2c2c">&#9744; task B</text>
+<rect x="28" y="152" width="116" height="18" rx="4" fill="#ffffff"/>
+<text x="86" y="165" text-anchor="middle" font-size="10" fill="#55557f">+ add / delete / toggle</text>
+<line x1="156" y1="92" x2="196" y2="92" stroke="#55557f" stroke-width="2"/>
+<polygon points="196,86 208,92 196,98" fill="#55557f"/>
+<text x="182" y="84" text-anchor="middle" font-size="10" fill="#55557f">save</text>
+<text x="182" y="110" text-anchor="middle" font-size="9" fill="#777777">setItem</text>
+<text x="182" y="122" text-anchor="middle" font-size="9" fill="#777777">JSON.stringify</text>
+<line x1="208" y1="140" x2="168" y2="140" stroke="#55557f" stroke-width="2"/>
+<polygon points="168,134 156,140 168,146" fill="#55557f"/>
+<text x="182" y="132" text-anchor="middle" font-size="10" fill="#55557f">load</text>
+<text x="182" y="158" text-anchor="middle" font-size="9" fill="#777777">getItem</text>
+<text x="182" y="170" text-anchor="middle" font-size="9" fill="#777777">JSON.parse</text>
+<rect x="208" y="56" width="196" height="120" rx="6" fill="#1e1e2e"/>
+<text x="306" y="80" text-anchor="middle" font-size="13" font-weight="bold" fill="#ffffff">localStorage</text>
+<text x="220" y="104" font-size="10" font-family="monospace" fill="#7ee787">"tugas-todo":</text>
+<text x="220" y="122" font-size="10" font-family="monospace" fill="#7ee787">[{"teks":"task A",</text>
+<text x="220" y="140" font-size="10" font-family="monospace" fill="#7ee787">"selesai":true}, ...]</text>
+<text x="220" y="162" font-size="10" font-family="monospace" fill="#7ee787">// text only (JSON)</text>
+<text x="210" y="208" text-anchor="middle" font-size="12" fill="#55557f">every change &#8594; save &#8594; reload page &#8594; load &#8594; render</text>
+<rect x="60" y="224" width="300" height="44" rx="6" fill="#f4f4f4" stroke="#55557f" stroke-width="1.5"/>
+<text x="210" y="243" text-anchor="middle" font-size="11" fill="#2c2c2c">per browser + per domain</text>
+<text x="210" y="260" text-anchor="middle" font-size="11" fill="#777777">no passwords / no secrets</text>
+</svg>
