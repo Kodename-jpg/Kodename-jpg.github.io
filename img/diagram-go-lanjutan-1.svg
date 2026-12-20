@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="300" viewBox="0 0 420 300" font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="420" height="300" rx="8" fill="#ffffff"/>
+<text x="210" y="28" text-anchor="middle" font-size="17" font-weight="bold" fill="#2c2c2c">Goroutine &#8594; channel &#8594; main</text>
+<rect x="150" y="46" width="120" height="44" rx="8" fill="#55557f"/>
+<text x="210" y="74" text-anchor="middle" font-size="14" font-weight="bold" fill="#ffffff">main</text>
+<line x1="170" y1="90" x2="80" y2="112" stroke="#55557f" stroke-width="2"/>
+<line x1="210" y1="90" x2="210" y2="112" stroke="#55557f" stroke-width="2"/>
+<line x1="250" y1="90" x2="340" y2="112" stroke="#55557f" stroke-width="2"/>
+<polygon points="76,106 78,120 88,110" fill="#55557f"/>
+<polygon points="204,112 210,124 216,112" fill="#55557f"/>
+<polygon points="334,110 344,120 346,106" fill="#55557f"/>
+<rect x="20" y="124" width="120" height="44" rx="8" fill="#f4f4f4" stroke="#55557f" stroke-width="1.5"/>
+<text x="80" y="152" text-anchor="middle" font-size="12" font-family="monospace" fill="#2c2c2c">kuadrat(2) &#8594; 4</text>
+<rect x="150" y="124" width="120" height="44" rx="8" fill="#f4f4f4" stroke="#55557f" stroke-width="1.5"/>
+<text x="210" y="152" text-anchor="middle" font-size="12" font-family="monospace" fill="#2c2c2c">kuadrat(3) &#8594; 9</text>
+<rect x="280" y="124" width="120" height="44" rx="8" fill="#f4f4f4" stroke="#55557f" stroke-width="1.5"/>
+<text x="340" y="152" text-anchor="middle" font-size="12" font-family="monospace" fill="#2c2c2c">kuadrat(4) &#8594; 16</text>
+<line x1="80" y1="168" x2="170" y2="190" stroke="#55557f" stroke-width="2"/>
+<line x1="210" y1="168" x2="210" y2="190" stroke="#55557f" stroke-width="2"/>
+<line x1="340" y1="168" x2="250" y2="190" stroke="#55557f" stroke-width="2"/>
+<rect x="140" y="196" width="140" height="44" rx="8" fill="#55557f"/>
+<text x="210" y="224" text-anchor="middle" font-size="13" font-weight="bold" fill="#ffffff">channel hasil</text>
+<line x1="210" y1="240" x2="210" y2="256" stroke="#55557f" stroke-width="2"/>
+<polygon points="204,256 210,268 216,256" fill="#55557f"/>
+<text x="210" y="290" text-anchor="middle" font-size="13" fill="#55557f">main membaca &#8592;hasil tiga kali, urutan bisa beda</text>
+</svg>

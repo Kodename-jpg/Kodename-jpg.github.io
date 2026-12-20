@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="300" viewBox="0 0 420 300" font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="420" height="300" rx="8" fill="#ffffff"/>
+<text x="210" y="28" text-anchor="middle" font-size="17" font-weight="bold" fill="#2c2c2c">Session: bukti sudah masuk</text>
+<rect x="20" y="50" width="120" height="52" rx="8" fill="#55557f"/>
+<text x="80" y="74" text-anchor="middle" font-size="13" font-weight="bold" fill="#ffffff">Form masuk</text>
+<text x="80" y="92" text-anchor="middle" font-size="11" fill="#d9d9e8">nama + sandi</text>
+<line x1="140" y1="76" x2="158" y2="76" stroke="#55557f" stroke-width="2"/>
+<polygon points="158,70 170,76 158,82" fill="#55557f"/>
+<rect x="172" y="50" width="130" height="52" rx="8" fill="#f4f4f4" stroke="#55557f" stroke-width="1.5"/>
+<text x="237" y="74" text-anchor="middle" font-size="13" font-weight="bold" fill="#2c2c2c">password_verify</text>
+<text x="237" y="92" text-anchor="middle" font-size="11" fill="#55557f">cocokkan hash</text>
+<line x1="302" y1="76" x2="320" y2="76" stroke="#55557f" stroke-width="2"/>
+<polygon points="320,70 332,76 320,82" fill="#55557f"/>
+<rect x="334" y="50" width="72" height="52" rx="8" fill="#55557f"/>
+<text x="370" y="74" text-anchor="middle" font-size="13" font-weight="bold" fill="#ffffff">Session</text>
+<text x="370" y="92" text-anchor="middle" font-size="11" fill="#d9d9e8">id pengguna</text>
+<line x1="370" y1="102" x2="370" y2="130" stroke="#55557f" stroke-width="2"/>
+<polygon points="364,130 370,142 376,130" fill="#55557f"/>
+<rect x="250" y="144" width="150" height="52" rx="8" fill="#f4f4f4" stroke="#55557f" stroke-width="1.5"/>
+<text x="325" y="168" text-anchor="middle" font-size="13" font-weight="bold" fill="#2c2c2c">Halaman catatan</text>
+<text x="325" y="186" text-anchor="middle" font-size="11" fill="#55557f">hanya miliknya</text>
+<rect x="20" y="144" width="200" height="52" rx="8" fill="#1e1e2e"/>
+<text x="120" y="168" text-anchor="middle" font-size="12" font-family="monospace" fill="#7ee787">sandi asli tidak</text>
+<text x="120" y="186" text-anchor="middle" font-size="12" font-family="monospace" fill="#7ee787">pernah disimpan</text>
+<text x="210" y="240" text-anchor="middle" font-size="13" fill="#55557f">cookie membawa id session ke tiap halaman</text>
+<text x="210" y="276" text-anchor="middle" font-size="13" fill="#55557f">keluar = session_destroy()</text>
+</svg>
