@@ -12,8 +12,8 @@
   --ink: #1b1f24;
   --muted: #57606a;
   --border: #d8dee4;
-  --accent: #2563eb;
-  --accent-soft: #e8effe;
+  --accent: #15803d;
+  --accent-soft: #dcfce7;
   --accent-ink: #ffffff;
   --code-bg: #0d1117;
   --code-ink: #e6edf3;
@@ -34,8 +34,9 @@
   --ink: #e6edf3;
   --muted: #9aa7b4;
   --border: #2a3340;
-  --accent: #5b8cff;
-  --accent-soft: #1a2740;
+  --accent: #3fb950;
+  --accent-ink: #06130b;
+  --accent-soft: #12291a;
   --tip-bg: #12241a;
   --tip-border: #2ea043;
   --warn-bg: #2b1d0c;
@@ -923,7 +924,7 @@ body.drawer-open { overflow: hidden; }
 .term-out { color: #c9d1d9; }
 .term-dim { color: #8b949e; }
 .term-prompt { color: #3fb950; font-weight: 600; }
-.term-body a { color: #58a6ff; }
+.term-body a { color: #3fb950; }
 .term-body a:hover { text-decoration: underline; }
 .term-form { display: flex; gap: 8px; align-items: center; padding: 2px 14px 12px; }
 .term-form[hidden] { display: none; }
